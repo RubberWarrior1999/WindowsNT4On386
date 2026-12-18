@@ -1,0 +1,20 @@
+from v59_common import *
+
+def main():
+    assert not(OUT/'session.json').exists()
+    OUT.mkdir(exist_ok=True)
+    request=Path(r'C:\Users\user\.codex\attachments\996aac66-7e30-4710-aa1b-13715e335d84\Texto pegado.txt');put(OUT/'REQUEST-v59-ES.md',request.read_bytes())
+    for name in ['AGENTS.md','CURRENT-STATE.md','INTERRUPTIONS.md']:put(OUT/('parent-'+name),(ROOT/name).read_bytes())
+    start=datetime.fromisoformat('2026-12-11T11:37:36+00:00');end=start+timedelta(hours=5);close=end-timedelta(minutes=30)
+    receipt=PARENT/'FINAL-RECEIPT-20261211.json';assert sha(receipt)=='f827966c0bd004ad987bbe3938e01afb787a4579e2628a62961c4711b4ccab82'
+    mutable('session.json',dict(status='ACTIVE',start_UTC=start.isoformat(),deadline_UTC=end.isoformat(),close_experiments_UTC=close.isoformat(),latest_native_start_UTC=(close-timedelta(minutes=20)).isoformat(),duration_seconds=18000,timezone='America/Caracas',start_local='2026-12-11T07:37:36-04:00',deadline_local='2026-12-11T12:37:36-04:00',closing_local='2026-12-11T12:07:36-04:00',request_sha256=sha(request),parent_receipt_sha256=sha(receipt),storage_cap_bytes=15000000000,reserve_bytes=25000000000,Performance_R53_unchanged=True,Strict_unchanged=True,ISO_v25_unchanged=True,single_WORK_and_shared_lock=True,previous_runner_deadlines_unchanged=True,no_accepted_campaign_replay_without_new_obligation=True,no_new_game_tests=True,periodic_clock_checks_before_after_each_block=True,all_research_offline_and_native_stops_at_closure_window=True))
+    tasks=[('V5901',0,'Verify v58 receipt2218/checkpoint693/WORK/protected sources','PENDING'),('V5902',1,'PrepareWrite zero23/ENTER20 bounded deployment and necessary-consumer closure; private variant when eligible','READY_AFTER_PARENT'),('V5903',2,'Active XADD integration/compatibility and gap4 first qualification/timing','READY_AFTER_PARENT'),('V5904',3,'Exact per-module recoverable PE space, references and top10 inline opportunities','READY'),('V5905',4,'AddLarge/PFN/Compare64 compact-space value, preserve measurements and UNKNOWN','READY'),('V5906',5,'MDL128 identity/lifetime censor causes, no forced joins','READY'),('V5907',6,'OR/Pareto and architectural methods for W2k/XP only','READY'),('V5908',99,'Final30min integrity/report/ledger/space inventory/checkpoint/receipt','QUEUED')]
+    mutable('research-queue.json',dict(updated_UTC=utcnow(),continue_after_milestone=True,active_coordinator=None,eligible_binary_optimization_set=[],tasks=[dict(id=i,priority=p,title=t,state=s)for i,p,t,s in tasks]))
+    put(OUT/'NEXT-ACTIONS.md',b'# Continuidad v59\n\nVerify v58 receipt and exact WORK before native preparation. Close zero23/ENTER deployment obligations first; reuse accepted banks. One native coordinator and shared WORK/lock. Check clock before/after every block; closure16:07:36UTC, final16:37:36UTC.\n')
+    marker='NT4 Performance v59: nueva autorizacion autonoma de cinco horas'
+    body='Ventana absoluta11:37:36-16:37:36UTC11dic2026(07:37:36-12:37:36Caracas); desde16:07:36UTC SOLOcierre,ultimo inicio nativo15:47:36UTC. Comprobar reloj antes/despues de cada bloque,incluidooffline; no ampliarplazo. Retomarrecibov58f827966c... con2218artefactos ycheckpoint693; conservarpadrev58ylasreferencias. PrioridadintegracionprivadaPrepareWritecuandoadmisible, XADDactivo yespacioreutilizableparainline/top10. No repetir60helper/60subsetXADD/TF952/PITaceptadossinobligacionnueva. UnaWORKperformance-v53/DDRAW-debug386-r1/vm/uncoordinador/lockcompartido;15GB/reserva25GB/noimagenesbajo35GBlibres;noagentesniprocesosajenos. R53/Strict/ISOv25/negativos/UNKNOWNintactos. Pasos/temporalesdistintospermitidossifuncionanFLAGS,atomicidad,sincronizacion,interrupciones,memoria,permisos yrecuperacion. Anexarsinreescribirprefijos;padresrootexactosenperformance-v59/parent-*.md. Continuarsiguientetarea tras cada hito hasta cierre, concheckpoints15-30min.'
+    for name in ['AGENTS.md','CURRENT-STATE.md','INTERRUPTIONS.md']:append_bytes(ROOT/name,marker,body)
+    require_work_window('bootstrap-complete',60)
+    print('V59 initialized; final absolute deadline',end.isoformat())
+
+if __name__=='__main__':main()

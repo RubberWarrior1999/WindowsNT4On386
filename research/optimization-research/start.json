@@ -1,0 +1,23 @@
+{
+  "start": "2026-12-13T18:02:18+00:00",
+  "research_ends": "2026-12-13T18:52:18+00:00",
+  "deadline": "2026-12-13T19:02:18+00:00",
+  "latest_native": "2026-12-13T18:47:18+00:00",
+  "checked": "2026-12-13T18:03:30.001901+00:00",
+  "prior_verified": 198,
+  "parent_receipt": "9f525767c3b0d81f3876ac550ee8d48efad8edc5053013efae313b355ba651e0",
+  "prior_manifest": "23e2f5733358aeddfc784db3786d04fe0dd0849458e9d8a7df3671f9ae5041de",
+  "budget": {
+    "parent_v58_bound": 6431404709,
+    "v59_physical_bytes": 70328384,
+    "combined_bound": 6718375452,
+    "free_bytes": 181756923904,
+    "estimate": 0,
+    "budget_bytes": 15000000000,
+    "reserve_bytes": 25000000000,
+    "freeze_large_below_bytes": 35000000000,
+    "S30_bytes": 209642359
+  },
+  "lock_observed": false,
+  "disks_to_modify": 0
+}

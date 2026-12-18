@@ -1,0 +1,12 @@
+Windows NT 4 en Am386DX40 + 387 + 32 MiB: v10, etapa de diagnostico
+
+El reinicio sin BSOD era una llamada normal de Winlogon a NtShutdownSystem(ShutdownReboot), despues de fracasar el lanzamiento del instalador. Una sonda temporal en un clon del disco encontro RegOpenKeyW = 6 (ERROR_INVALID_HANDLE), comando vacio y CreateProcessW = 0 con LastError 2. Los datos cacheados de ADVAPI32 estaban en la misma pagina fisica COW en CSRSS, Winlogon, services y lsass: el kernel del 386 podia escribir sin provocar la proteccion de escritura necesaria para privatizar la pagina.
+
+v10 envuelve la llamada nativa de KiPageFault a MmAccessFault. Tras un acceso resuelto a una pagina de usuario COW en una CPU 386, pide al mismo gestor una copia privada escribible antes de reintentar. No modifica PTE/PDE directamente. Conserva las restricciones de direccion, paginas y CPU, y propaga los errores nativos. Puede aumentar el consumo de RAM y no emula por completo la proteccion de escritura de supervisor del 486.
+
+7119 casos de pruebas UP/MP pasados. La ISO conserva la imagen de arranque; los alias ISO/Joliet fueron verificados. La prueba real confirma paginas ADVAPI distintas y escribibles, identificadores HKLM correctos, dos trabajadores CSR y setup.exe iniciado. Sin embargo, despues aparece STOP 1E en ntoskrnl!InterlockedCompareExchange (8013E3C8), llamado por WIN32K con una direccion valida del TEB de usuario (7FFDF0C4), fuera de la antigua admision exclusiva de operandos de supervisor.
+
+No utilizar v10 como resultado validado del arranque grafico. La ampliacion v11 aborda ese rechazo de operandos. La sonda de Winlogon solo estuvo en disk-386-v9-diag.img: v10 y v11 salen de disk-386-v8.img y contienen el Winlogon original.
+
+Evidencia: reports/386-cow-reboot-diagnosis.json, reports/winlogon-api-diagnosis.json, reports/kernel-v10-stop-diagnosis.json y reports/kernel-v10-runtime.json.
+ISO SHA256: 6f3cab26b328cc6fa188ff40b247df4c854416774e02f54468e894040dc3a20c

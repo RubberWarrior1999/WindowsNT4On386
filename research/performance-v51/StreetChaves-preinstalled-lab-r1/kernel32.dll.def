@@ -1,0 +1,24 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+CreateProcessA@40
+ExitProcess@4
+FlushFileBuffers@4
+GetDiskFreeSpaceA@20
+GetExitCodeProcess@8
+GetLastError@0
+GetSystemDirectoryA@8
+GetTickCount@0
+GetWindowsDirectoryA@8
+MapViewOfFileEx@24
+OpenFileMappingA@12
+ReadFile@20
+SetErrorMode@4
+Sleep@4
+TerminateProcess@8
+WaitForSingleObject@8
+WriteFile@20
+lstrcatA@8
+lstrcmpA@8
+lstrcpyA@8

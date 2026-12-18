@@ -1,0 +1,1411 @@
+{
+  "bindings_sha256": "df58410f28fb6fb4895ade2d981a57c2f25725b47a74544ebaffa511f06cc668",
+  "counts": {
+    "baseline_pair": 40,
+    "if1_before": 176,
+    "if1_after": 102,
+    "forced_if0_during": 180
+  },
+  "ordinary_serializable_one_writer_pairs": 278,
+  "forced_IF0_nonserializable_pairs": 180,
+  "note": "IF1 is an overapproximation of legal maskable arrivals. A host hook updates only the data word. No real exception delivery, NT dispatcher, DMA, MP or real MM implementation. No exploitation or image modification.",
+  "scope": "Five selected sites, original 529-byte helper, ordinary fast IF0/IF1 and simulated successful MM resolution with IF0/IF1 at callee return. One full-word update at each observed IF1 boundary, or as negative control inside RMW with IF0.",
+  "rows": [
+    {
+      "site": "0xc3494",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 160,
+      "commit_indices": [
+        147,
+        151
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280b6"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 162,
+      "commit_indices": [
+        147,
+        152
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280af",
+        "0xa01280b2"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 160,
+      "commit_indices": [
+        147,
+        151
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0xa01280cd",
+        "0xa01280d4"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0xa01280c9",
+        "0xa01280d4"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280b6"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 162,
+      "commit_indices": [
+        147,
+        152
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0xa01280cd",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0xa01280c9",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280af",
+        "0xa01280b2"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": false,
+      "observed_boundaries": 209,
+      "commit_indices": [
+        196,
+        200
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01280cd",
+        "0xa01280d4"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01280c9",
+        "0xa01280d4"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280b6"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": true,
+      "observed_boundaries": 211,
+      "commit_indices": [
+        196,
+        201
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01280cd",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01280c9",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280af",
+        "0xa01280b2"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": false,
+      "observed_boundaries": 209,
+      "commit_indices": [
+        196,
+        200
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01280cd",
+        "0xa01280d4"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01280c9",
+        "0xa01280d4"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280b6"
+      ]
+    },
+    {
+      "site": "0xc3494",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": true,
+      "observed_boundaries": 211,
+      "commit_indices": [
+        196,
+        201
+      ],
+      "IF1_original": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01280cd",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "IF1_candidate": [
+        "0xa00c3494",
+        "0xa012807a",
+        "0xa012807b",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01280c9",
+        "0xa01280d4",
+        "0xa01280da"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01280ab",
+        "0xa01280ac",
+        "0xa01280ad",
+        "0xa01280af",
+        "0xa01280b2"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128137"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128130",
+        "0xa0128133"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128137"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128130",
+        "0xa0128133"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128137"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128130",
+        "0xa0128133"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128137"
+      ]
+    },
+    {
+      "site": "0xc34f2",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012814e",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "IF1_candidate": [
+        "0xa00c34f1",
+        "0xa01280e0",
+        "0xa01280e1",
+        "0xa01280fb",
+        "0xa01280fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012814a",
+        "0xa0128156",
+        "0xa00c34f6",
+        "0xa00c34f8"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012812c",
+        "0xa012812d",
+        "0xa012812e",
+        "0xa0128130",
+        "0xa0128133"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b7"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b0",
+        "0xa01281b3"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b7"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b0",
+        "0xa01281b3"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b7"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b0",
+        "0xa01281b3"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b7"
+      ]
+    },
+    {
+      "site": "0xc35db",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01281ce",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "IF1_candidate": [
+        "0xa00c35da",
+        "0xa0128160",
+        "0xa0128161",
+        "0xa012817b",
+        "0xa012817c",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa01281ca",
+        "0xa01281d6",
+        "0xa00c35df",
+        "0xa00c35e1"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa01281ac",
+        "0xa01281ad",
+        "0xa01281ae",
+        "0xa01281b0",
+        "0xa01281b3"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128237"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128230",
+        "0xa0128233"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 164,
+      "commit_indices": [
+        149,
+        153
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128237"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 165,
+      "commit_indices": [
+        149,
+        154
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128230",
+        "0xa0128233"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128237"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128230",
+        "0xa0128233"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": false,
+      "observed_boundaries": 213,
+      "commit_indices": [
+        198,
+        202
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128237"
+      ]
+    },
+    {
+      "site": "0xc369f",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": true,
+      "observed_boundaries": 214,
+      "commit_indices": [
+        198,
+        203
+      ],
+      "IF1_original": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012824e",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "IF1_candidate": [
+        "0xa00c369e",
+        "0xa01281e0",
+        "0xa01281e1",
+        "0xa01281fb",
+        "0xa01281fc",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012824a",
+        "0xa0128256",
+        "0xa00c36a3",
+        "0xa00c36a5"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012822c",
+        "0xa012822d",
+        "0xa012822e",
+        "0xa0128230",
+        "0xa0128233"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 160,
+      "commit_indices": [
+        147,
+        151
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa0128036"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 0,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 162,
+      "commit_indices": [
+        147,
+        152
+      ],
+      "IF1_original": [],
+      "IF1_candidate": [],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa012802f",
+        "0xa0128032"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": false,
+      "observed_boundaries": 160,
+      "commit_indices": [
+        147,
+        151
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0xa012804d",
+        "0xa0128054"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0xa0128049",
+        "0xa0128054"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa0128036"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": null,
+      "equality": true,
+      "observed_boundaries": 162,
+      "commit_indices": [
+        147,
+        152
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0xa012804d",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0xa0128049",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa012802f",
+        "0xa0128032"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": false,
+      "observed_boundaries": 209,
+      "commit_indices": [
+        196,
+        200
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012804d",
+        "0xa0128054"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa0128049",
+        "0xa0128054"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa0128036"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": 0,
+      "equality": true,
+      "observed_boundaries": 211,
+      "commit_indices": [
+        196,
+        201
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa012804d",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0xa0128049",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa012802f",
+        "0xa0128032"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": false,
+      "observed_boundaries": 209,
+      "commit_indices": [
+        196,
+        200
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012804d",
+        "0xa0128054"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa0128049",
+        "0xa0128054"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa0128036"
+      ]
+    },
+    {
+      "site": "0xc3470",
+      "entry_IF": 1,
+      "MM_return_IF": 1,
+      "equality": true,
+      "observed_boundaries": 211,
+      "commit_indices": [
+        196,
+        201
+      ],
+      "IF1_original": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa012804d",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "IF1_candidate": [
+        "0xa00c3470",
+        "0xa0127ffa",
+        "0xa0127ffb",
+        "0x801f2de0",
+        "0x8012cb0a",
+        "0x801f2de5",
+        "0xa0128049",
+        "0xa0128054",
+        "0xa012805a"
+      ],
+      "forced_nonserializable_PC": [
+        "0xa012802b",
+        "0xa012802c",
+        "0xa012802d",
+        "0xa012802f",
+        "0xa0128032"
+      ]
+    }
+  ]
+}

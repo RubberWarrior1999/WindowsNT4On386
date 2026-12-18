@@ -1,0 +1,5 @@
+# Preserve historical bytes and SHA-256 identities on Windows and Unix clones.
+research/** -text
+archives/** -text
+catalog/** -text
+tools/nt4-iso-builder/** -text

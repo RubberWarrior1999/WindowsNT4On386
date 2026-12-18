@@ -1,0 +1,4 @@
+LIBRARY gdi32.dll
+EXPORTS
+GetDeviceCaps@8
+TextOutA@20

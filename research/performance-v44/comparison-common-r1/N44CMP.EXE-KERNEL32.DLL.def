@@ -1,0 +1,19 @@
+LIBRARY KERNEL32.DLL
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+DeleteFileA@4
+ExitProcess@4
+FlushFileBuffers@4
+GetTempFileNameA@16
+GetTempPathA@8
+GetVersionExA@4
+GlobalMemoryStatus@4
+QueryPerformanceCounter@4
+QueryPerformanceFrequency@4
+ReadFile@20
+SetErrorMode@4
+SetFilePointer@16
+VirtualAlloc@16
+VirtualFree@12
+WriteFile@20

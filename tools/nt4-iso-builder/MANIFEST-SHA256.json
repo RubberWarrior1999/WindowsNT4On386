@@ -1,0 +1,133 @@
+{
+  "format": "nt4on386-source-manifest-v1",
+  "files": {
+    ".gitignore": {
+      "bytes": 118,
+      "sha256": "87c417b3da3509692151fbeff78a27db31e258600094a714337b2c85f368b807"
+    },
+    "Abrir-WindowsNT4On386.cmd": {
+      "bytes": 92,
+      "sha256": "47005b4453a4158027f1f3b2a32fad0e64f43e23f94ea325cc14018cce4441d5"
+    },
+    "build_exe.py": {
+      "bytes": 2293,
+      "sha256": "57615d721ec7e95f483990fed2aac2d301593fac11659996e32cdbaf41f5b422"
+    },
+    "build_iso.py": {
+      "bytes": 558,
+      "sha256": "37c3b81d64659258f4d79286960ca1618cde34d9e23fd6125692efa5c8bb3b84"
+    },
+    "CREDITS.md": {
+      "bytes": 1410,
+      "sha256": "f51c0283f183de970b14fa181a805ff7b64bbf3e4336d9a78c4df15bb71580ad"
+    },
+    "EDITION-READINESS.md": {
+      "bytes": 3714,
+      "sha256": "06fba630217c802a0b2b4a79771b9a993ce1b46611e2090c305ce4dd37dbb91b"
+    },
+    "LICENSE": {
+      "bytes": 1074,
+      "sha256": "edfcc9628085628a5353a6e97baf0129cf74cfd1b8e30ad9f26745eb3bd01fa4"
+    },
+    "make_resource.py": {
+      "bytes": 3679,
+      "sha256": "eb5d6b2b4fac32e293cfb0ac74ecb9bd3d644a7b3b9c9bf787796497e318ae6e"
+    },
+    "nt4iso/__init__.py": {
+      "bytes": 43,
+      "sha256": "725338329e6c9393cef1a50aa8214192edef25d03899d34d19bec8e51bfa689d"
+    },
+    "nt4iso/cli.py": {
+      "bytes": 2426,
+      "sha256": "72ab41a6a4a93d13b7f7f56b6c05e56835df01cf005eb01bba00035fbda562db"
+    },
+    "nt4iso/engine.py": {
+      "bytes": 13524,
+      "sha256": "5bf2308536bb315fca04668da60e448260a175531d89c38934a9fd4e444aa5d9"
+    },
+    "nt4iso/gui.py": {
+      "bytes": 9657,
+      "sha256": "872c34af9d205d61a1bb5fe357a1872e47bbabea272a5c01a6aa63df998bdea5"
+    },
+    "nt4iso/selftest.py": {
+      "bytes": 2772,
+      "sha256": "e6806df3fde7adc1588bae3dc243538329648f11142f75055618de4dfda8eb77"
+    },
+    "nt4iso/synthetic.py": {
+      "bytes": 2095,
+      "sha256": "f03062bf6daf347197d3df3b537694837212ac89bf29ab197405d0c0e4049090"
+    },
+    "profiles/editions.json": {
+      "bytes": 1573,
+      "sha256": "b58e6ecf7e58cca8781ba99bceac222b7b2009605fa17d155978fb842a9a2c82"
+    },
+    "profiles/nt4-v25.json": {
+      "bytes": 1831,
+      "sha256": "f618dd530bf68946a60164e214ec166ad83daf649df0a4782d00f793b5133b29"
+    },
+    "README.es.md": {
+      "bytes": 1425,
+      "sha256": "feeb68d45c828868b1ff3aef6dc12d1e3eb17113aff6e5aabcd964daaa647de4"
+    },
+    "README.md": {
+      "bytes": 4341,
+      "sha256": "f6041a5a1303456345cfdf569077abecec700ed4cfac8a2b2bba0d9fef1355ba"
+    },
+    "RELEASE-NOTES.md": {
+      "bytes": 1538,
+      "sha256": "934885014b425ded9e46c04cb7b0aaa266c7ccea18a7e0cf009186383abcb956"
+    },
+    "release_assets.py": {
+      "bytes": 2944,
+      "sha256": "2e2370a2ca611d8c4e15c0a7df95d52e0c165126ca62390b7a46ef313dbc18bd"
+    },
+    "requirements-build.txt": {
+      "bytes": 147,
+      "sha256": "2e87f775c9cd970754a4f9052d5e5f3bbc8621afcc86e119e54042b42544d19e"
+    },
+    "resources/nt4-v25.nt4patch": {
+      "bytes": 15661675,
+      "sha256": "77995c412ed9c77aacd459c7b6dd15aaab258d59e83f49f5a4228e45f0e3204d"
+    },
+    "STANDALONE.md": {
+      "bytes": 2589,
+      "sha256": "afe827a420ccaa6341d962ca5b4f850138da4dd73f829c33239b8fda2587ba5b"
+    },
+    "STATUS.json": {
+      "bytes": 1087,
+      "sha256": "15c9f315b8391418f8046e0030fb9972289f907212e24954d384ef5ec0928836"
+    },
+    "test_builder.py": {
+      "bytes": 5533,
+      "sha256": "bc891e63643ba4c617bbb152d942d4305fd5e9050d68e622987a69dd5cde85fc"
+    },
+    "test_editions.py": {
+      "bytes": 3768,
+      "sha256": "b4b0e983c123e366a92019f95bcd8d58e52d3a1739df9c7acb8d31c1bdbdf44e"
+    },
+    "test_integrated.py": {
+      "bytes": 3903,
+      "sha256": "e818978bec07bd2b5ea195bfa7fdd7649aef9da52f1643855ecffc99dd0782eb"
+    },
+    "test_standalone.py": {
+      "bytes": 2198,
+      "sha256": "37b1ec75051734c4d32bcf481d06349da6de57eb2d6fda185cb0a2d714997f2c"
+    },
+    "verify_delivery.py": {
+      "bytes": 938,
+      "sha256": "cb4f2442dec16e79a612a319f9bc736db3cfe3947610c46c6a6d8533f04b3f33"
+    },
+    "verify_exe.py": {
+      "bytes": 1818,
+      "sha256": "b6ba5a35241d2e16fac743d359ec3a3091012e6fcc79c575c42a07d7392f8d22"
+    },
+    "version_info.txt": {
+      "bytes": 748,
+      "sha256": "2b66c8fe9cf192f3e3bcdd4a979d3a58db87d15344e777633cada4c34efc4d21"
+    },
+    "WindowsNT4On386.pyw": {
+      "bytes": 93,
+      "sha256": "4b7582f99304b07970d45419d812cdf25881fdeb1e0af0ae4bfc7d32a85f3ab1"
+    }
+  }
+}

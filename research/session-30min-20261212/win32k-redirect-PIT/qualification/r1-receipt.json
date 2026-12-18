@@ -1,0 +1,30 @@
+{
+  "time_UTC": "2026-12-12T23:02:40.162764+00:00",
+  "result_sha256": "d4bfc6d8311b711864ac4ab8a3554229d1637dcacb30dcb4fcaf40f9fce6db30",
+  "plan_sha256": "2c24db28e4be0d68e8b14ab46991474b64fee46da0afe39eef0e037e9e1b0682",
+  "CPU": {
+    "status": "OBSERVED",
+    "family": "am386dx",
+    "CPU_name": "40",
+    "CPU_type": 13,
+    "hz": 40000000,
+    "multiplier": 1.0,
+    "bus_hz": 40000000.0,
+    "integer_multiplier": 1,
+    "effective_table_index": 2,
+    "exe_sha256": "80285e27728a3f9f382668e5938e470305cb5d5cc20059eb4b1c81b1c5e57a20",
+    "module_base": 140694638231552,
+    "two_consecutive_reads_agree": true,
+    "bus_read_directly_from_model": true,
+    "host_or_guest_memory_written": false,
+    "cpu_debug_regs_486": 0,
+    "cpu_use_dynarec": 0,
+    "cpu_exec_symbols": [
+      "exec386_2386"
+    ]
+  },
+  "complete": true,
+  "records_completed": 48,
+  "no_OS_or_disks": true,
+  "no_admission": true
+}

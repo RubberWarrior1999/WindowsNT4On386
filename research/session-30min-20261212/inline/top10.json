@@ -1,0 +1,675 @@
+{
+  "script_sha256": "9f56a2b5413425dd567af254439cb562b63a844faee4f7a11ede2c7cde7fe5c0",
+  "ranking_sha256": "6e2fe72877c7b2f1e0336ecd0bc73906002711cda5ae257b3cffc7137116b5f5",
+  "catalogs": {
+    "performance-v58\\atomic-FLAG-merge\\bounded-occurrences-and-frequency.json": "e6caa42793184cd769bb3d070c7ef83c4db6874982fd3fbb13f4f58775f43f0a",
+    "performance-v58\\atomic-EA-fold\\multi-module-schema-and-occurrences.json": "e276cce45d7a35bc1932bf63c40fe2d53a6d17a4f781f73b6c9cdd1e25cdc0ae",
+    "performance-v58\\atomic-EA-fold\\general-displacement-supplement.json": "c1c6dfe899dbae3e47a796236bb0c8cca558dae68993742686c02b865e252f94"
+  },
+  "reference_modules": [
+    {
+      "canonical_path": "performance-v44\\sources\\ntoskrnl.exe",
+      "canonical_sha256": "e0cb67065417b53f1592437855a877bf36d78b11c26492e40b003b1732acff07",
+      "historical_codegen_path": "kernel-386-v15\\ntoskrnl.exe.static.json",
+      "historical_codegen_sha256": "29390149def26853458fedde8cc1d107730ac6b8ecccc9ba2cc8b293b0cbb4ac",
+      "historical_whole_image_identity_not_assumed": true
+    },
+    {
+      "canonical_path": "performance-v44\\sources\\win32k.sys",
+      "canonical_sha256": "138e98368fb796e9a88aaa5d6ca6296396e4dcd885d1d1b855c4d94081eb8514",
+      "historical_codegen_path": "kernel-386-v15\\win32k.sys.static.json",
+      "historical_codegen_sha256": "a6dbe55264edf300b374003ae9a0f6cb21472358c8f78e8a400fa260b7b235ba",
+      "historical_whole_image_identity_not_assumed": true
+    }
+  ],
+  "RAM_sha256": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+  "cohort": "v57 context-domain-profile386-r1 ONLY",
+  "total_entries": 201535,
+  "bound_entries": 161854,
+  "top10_entries": 178432,
+  "rows": [
+    {
+      "rank": 1,
+      "module": "ntoskrnl.exe",
+      "site_RVA": 218836,
+      "helper_entries": 42414,
+      "source_span": [
+        218832,
+        218839
+      ],
+      "window_RVA": 218832,
+      "window_original": "8b4c240c0fc101",
+      "source_disk": "e92b1c0c009090",
+      "source_resident": "e92b1c0c009090",
+      "disk_target": 1012480,
+      "resident_target": 1012480,
+      "resident_chain_before_prefix": [
+        "mov ecx, dword ptr [esp + 0xc]",
+        "jmp 0xf731d"
+      ],
+      "selected_prefix_RVA": 1012509,
+      "trampoline_RVA": 1012480,
+      "trampoline_bytes": 116,
+      "disk_RAM_trampoline_diffs": [
+        1012484,
+        1012485,
+        1012486
+      ],
+      "trampoline_sha256_disk": "57f88963d64c1dd52df887f246b2e11dd07dd8f27be739f11acae6fe327b3159",
+      "trampoline_sha256_ram": "bafaf69fe3f5d86bed1e5628cff0f146fe42d0faefb0d96d63fdef8e1ae284ff",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 100,
+        "source_gain": 0,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 93
+      }
+    },
+    {
+      "rank": 2,
+      "module": "ntoskrnl.exe",
+      "site_RVA": 254909,
+      "helper_entries": 27558,
+      "source_span": [
+        254909,
+        254914
+      ],
+      "window_RVA": 254909,
+      "window_original": "0fc10148c3",
+      "source_disk": "e9be930b00",
+      "source_resident": "e9d7930b00",
+      "disk_target": 1013632,
+      "resident_target": 1013657,
+      "resident_chain_before_prefix": [],
+      "selected_prefix_RVA": 1013657,
+      "trampoline_RVA": 1013632,
+      "trampoline_bytes": 114,
+      "disk_RAM_trampoline_diffs": [
+        1013632,
+        1013633,
+        1013634
+      ],
+      "trampoline_sha256_disk": "34bff06c87a0afa5c36d5e0e8bcbcb90f26987cea41f9f2937a0a209ee96255c",
+      "trampoline_sha256_ram": "a53738fcf21e15bca8413678b7a4b919755c3bca86820c1359110c486764ea83",
+      "suffix_jump_after_ret": true,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 98,
+        "source_gain": 0,
+        "capacity_from_original_window_and_neighbor": 5,
+        "additional_bytes_required": 93
+      }
+    },
+    {
+      "rank": 3,
+      "module": "win32k.sys",
+      "site_RVA": 799892,
+      "helper_entries": 25025,
+      "source_span": [
+        799883,
+        799897
+      ],
+      "window_RVA": 799892,
+      "window_original": "0fb1117501",
+      "source_disk": "25ff7fffff8bd04a90e9e14b0600",
+      "source_resident": "25ff7fffff8bd04a90e9e14b0600",
+      "disk_target": 1212538,
+      "resident_target": 1212538,
+      "resident_chain_before_prefix": [],
+      "selected_prefix_RVA": 1212538,
+      "trampoline_RVA": 1212512,
+      "trampoline_bytes": 127,
+      "disk_RAM_trampoline_diffs": [],
+      "trampoline_sha256_disk": "12d45ada91b0cf8e044ea932e6832794ca8d10a52af27e492ab38ecd756bb056",
+      "trampoline_sha256_ram": "12d45ada91b0cf8e044ea932e6832794ca8d10a52af27e492ab38ecd756bb056",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 4,
+        "nominal_inline_bytes": 107,
+        "source_gain": 2,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 100
+      }
+    },
+    {
+      "rank": 4,
+      "module": "win32k.sys",
+      "site_RVA": 799986,
+      "helper_entries": 21439,
+      "source_span": [
+        799974,
+        799990
+      ],
+      "window_RVA": 799985,
+      "window_original": "900fb15904",
+      "source_disk": "25ff7fffff81cb00800000e9ea4b0600",
+      "source_resident": "25ff7fffff81cb00800000e9ea4b0600",
+      "disk_target": 1212640,
+      "resident_target": 1212640,
+      "resident_chain_before_prefix": [
+        "nop",
+        "jmp 0x1280fb"
+      ],
+      "selected_prefix_RVA": 1212667,
+      "trampoline_RVA": 1212640,
+      "trampoline_bytes": 123,
+      "disk_RAM_trampoline_diffs": [],
+      "trampoline_sha256_disk": "d5d390ab5b14f9fc3da15c2f7e0b7e9cb9ec604ac96f09057ad9bbff4095f8ee",
+      "trampoline_sha256_ram": "d5d390ab5b14f9fc3da15c2f7e0b7e9cb9ec604ac96f09057ad9bbff4095f8ee",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 8,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 110,
+        "source_gain": 2,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 103
+      }
+    },
+    {
+      "rank": 6,
+      "module": "ntoskrnl.exe",
+      "site_RVA": 254897,
+      "helper_entries": 14639,
+      "source_span": [
+        254897,
+        254902
+      ],
+      "window_RVA": 254897,
+      "window_original": "0fc10140c3",
+      "source_disk": "e94a930b00",
+      "source_resident": "e963930b00",
+      "disk_target": 1013504,
+      "resident_target": 1013529,
+      "resident_chain_before_prefix": [],
+      "selected_prefix_RVA": 1013529,
+      "trampoline_RVA": 1013504,
+      "trampoline_bytes": 114,
+      "disk_RAM_trampoline_diffs": [
+        1013504,
+        1013505,
+        1013506
+      ],
+      "trampoline_sha256_disk": "82ca375993a17169f1368b953dcd7d55c56b7b481a26fd62f5093bcf49641a05",
+      "trampoline_sha256_ram": "bf2b7fcc969b17374537cddd81219538d6240defeebbcb8d337db5a905e63c27",
+      "suffix_jump_after_ret": true,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 98,
+        "source_gain": 0,
+        "capacity_from_original_window_and_neighbor": 5,
+        "additional_bytes_required": 93
+      }
+    },
+    {
+      "rank": 7,
+      "module": "win32k.sys",
+      "site_RVA": 800219,
+      "helper_entries": 13736,
+      "source_span": [
+        800207,
+        800223
+      ],
+      "window_RVA": 800218,
+      "window_original": "900fb15904",
+      "source_disk": "25ff7fffff81cb00800000e9814b0600",
+      "source_resident": "25ff7fffff81cb00800000e9814b0600",
+      "disk_target": 1212768,
+      "resident_target": 1212768,
+      "resident_chain_before_prefix": [
+        "nop",
+        "jmp 0x12817b"
+      ],
+      "selected_prefix_RVA": 1212795,
+      "trampoline_RVA": 1212768,
+      "trampoline_bytes": 123,
+      "disk_RAM_trampoline_diffs": [],
+      "trampoline_sha256_disk": "cbc19b2c4ead10fda5f5b249fda8963d1e1b304a145e59a045d8f80b1f1a9ea5",
+      "trampoline_sha256_ram": "cbc19b2c4ead10fda5f5b249fda8963d1e1b304a145e59a045d8f80b1f1a9ea5",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 8,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 110,
+        "source_gain": 2,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 103
+      }
+    },
+    {
+      "rank": 8,
+      "module": "ntoskrnl.exe",
+      "site_RVA": 226693,
+      "helper_entries": 6519,
+      "source_span": [
+        226689,
+        226696
+      ],
+      "window_RVA": 226689,
+      "window_original": "8b4c24040fc101",
+      "source_disk": "e97afe0b009090",
+      "source_resident": "e97afe0b009090",
+      "disk_target": 1012736,
+      "resident_target": 1012736,
+      "resident_chain_before_prefix": [
+        "mov ecx, dword ptr [esp + 4]",
+        "jmp 0xf741d"
+      ],
+      "selected_prefix_RVA": 1012765,
+      "trampoline_RVA": 1012736,
+      "trampoline_bytes": 116,
+      "disk_RAM_trampoline_diffs": [
+        1012740,
+        1012741,
+        1012742
+      ],
+      "trampoline_sha256_disk": "fecd29591ed579c35624a7e4c11266faf672c52d446228bb059b6e261415a92b",
+      "trampoline_sha256_ram": "0ddaed562eae32e86e137d6049d4b9e1585c0ce609cb0abae015dc2baacd3ff6",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 100,
+        "source_gain": 0,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 93
+      }
+    },
+    {
+      "rank": 9,
+      "module": "win32k.sys",
+      "site_RVA": 800415,
+      "helper_entries": 5307,
+      "source_span": [
+        800403,
+        800419
+      ],
+      "window_RVA": 800414,
+      "window_original": "900fb15904",
+      "source_disk": "25ff7fffff81cb00800000e93d4b0600",
+      "source_resident": "25ff7fffff81cb00800000e93d4b0600",
+      "disk_target": 1212896,
+      "resident_target": 1212896,
+      "resident_chain_before_prefix": [
+        "nop",
+        "jmp 0x1281fb"
+      ],
+      "selected_prefix_RVA": 1212923,
+      "trampoline_RVA": 1212896,
+      "trampoline_bytes": 123,
+      "disk_RAM_trampoline_diffs": [],
+      "trampoline_sha256_disk": "843e7a92b323a42707c1294e617dbc46ee82097ec816672ba62111370986ff0a",
+      "trampoline_sha256_ram": "843e7a92b323a42707c1294e617dbc46ee82097ec816672ba62111370986ff0a",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 8,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 0,
+        "nominal_inline_bytes": 110,
+        "source_gain": 2,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 103
+      }
+    },
+    {
+      "rank": 10,
+      "module": "win32k.sys",
+      "site_RVA": 799856,
+      "helper_entries": 5217,
+      "source_span": [
+        799847,
+        799861
+      ],
+      "window_RVA": 799856,
+      "window_original": "0fb1117501",
+      "source_disk": "25ff7fffff8bd04290e9854b0600",
+      "source_resident": "25ff7fffff8bd04290e9854b0600",
+      "disk_target": 1212410,
+      "resident_target": 1212410,
+      "resident_chain_before_prefix": [],
+      "selected_prefix_RVA": 1212410,
+      "trampoline_RVA": 1212384,
+      "trampoline_bytes": 127,
+      "disk_RAM_trampoline_diffs": [],
+      "trampoline_sha256_disk": "7ee56a46f31b65798a5f5e89c8e0b9569ff463c5127b91b0638c102f990e49e1",
+      "trampoline_sha256_ram": "7ee56a46f31b65798a5f5e89c8e0b9569ff463c5127b91b0638c102f990e49e1",
+      "suffix_jump_after_ret": false,
+      "retained_model": {
+        "EA_and_FLAGS_potential": 11,
+        "remove_final_JMP_if_adjacent": 5,
+        "restore_short_Jcc_if_possible": 4,
+        "nominal_inline_bytes": 107,
+        "source_gain": 2,
+        "capacity_from_original_window_and_neighbor": 7,
+        "additional_bytes_required": 100
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "rank": 5,
+      "entries": 16578,
+      "reason": "Shared adapter, no individual attribution"
+    }
+  ],
+  "reference_hypotheses": {
+    "ntoskrnl.exe": {
+      "356D4": {
+        "branch_candidates": [],
+        "VA_words": [],
+        "RVA_words": [
+          [
+            901577,
+            218836
+          ],
+          [
+            1012538,
+            218836
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "3E3BD": {
+        "branch_candidates": [],
+        "VA_words": [],
+        "RVA_words": [
+          [
+            901742,
+            254909
+          ],
+          [
+            1013686,
+            254909
+          ],
+          [
+            1026232,
+            254910
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "3E3BD-trailing-jmp": {
+        "branch_candidates": [],
+        "VA_words": [],
+        "RVA_words": [],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "3E3B1": {
+        "branch_candidates": [],
+        "VA_words": [],
+        "RVA_words": [
+          [
+            901731,
+            254897
+          ],
+          [
+            1013558,
+            254897
+          ],
+          [
+            1026208,
+            254898
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "3E3B1-trailing-jmp": {
+        "branch_candidates": [],
+        "VA_words": [],
+        "RVA_words": [],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "37585": {
+        "branch_candidates": [
+          {
+            "pc": 226690,
+            "target": 226690,
+            "bytes": "7afe",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [],
+        "RVA_words": [
+          [
+            901621,
+            226693
+          ],
+          [
+            1012794,
+            226693
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      }
+    },
+    "win32k.sys": {
+      "C3494": {
+        "branch_candidates": [
+          {
+            "pc": 799885,
+            "target": 799886,
+            "bytes": "7fff",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [
+          [
+            1158488,
+            799891
+          ],
+          [
+            1213148,
+            799891
+          ]
+        ],
+        "RVA_words": [
+          [
+            1212567,
+            799892
+          ],
+          [
+            1214196,
+            799893
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [
+          [
+            1158488,
+            799891
+          ],
+          [
+            1213148,
+            799891
+          ]
+        ],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "C34F2": {
+        "branch_candidates": [
+          {
+            "pc": 799976,
+            "target": 799977,
+            "bytes": "7fff",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [
+          [
+            1158492,
+            799985
+          ]
+        ],
+        "RVA_words": [
+          [
+            1212696,
+            799986
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [
+          [
+            1158492,
+            799985
+          ]
+        ],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "C35DB": {
+        "branch_candidates": [
+          {
+            "pc": 800209,
+            "target": 800210,
+            "bytes": "7fff",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [
+          [
+            1158496,
+            800218
+          ]
+        ],
+        "RVA_words": [
+          [
+            1212824,
+            800219
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [
+          [
+            1158496,
+            800218
+          ]
+        ],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "C369F": {
+        "branch_candidates": [
+          {
+            "pc": 800405,
+            "target": 800406,
+            "bytes": "7fff",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [
+          [
+            1158500,
+            800414
+          ]
+        ],
+        "RVA_words": [
+          [
+            1212952,
+            800415
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [
+          [
+            1158500,
+            800414
+          ]
+        ],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      },
+      "C3470": {
+        "branch_candidates": [
+          {
+            "pc": 799849,
+            "target": 799850,
+            "bytes": "7fff",
+            "classification": "interior of bound instruction"
+          }
+        ],
+        "VA_words": [
+          [
+            1158484,
+            799855
+          ],
+          [
+            1213144,
+            799855
+          ]
+        ],
+        "RVA_words": [
+          [
+            1212439,
+            799856
+          ],
+          [
+            1214172,
+            799857
+          ]
+        ],
+        "fixup_fields": [],
+        "fixup_targets": [
+          [
+            1158484,
+            799855
+          ],
+          [
+            1213144,
+            799855
+          ]
+        ],
+        "export_entries": [],
+        "directory_entries": [],
+        "PE_entry": []
+      }
+    }
+  },
+  "limits": [
+    "Conditional compact clone of current template retaining dispatch/native slots, LOCK slots, PrepareWrite, operation, adjacent continuation. Not a minimum over different algorithms. No pooling.",
+    "Raw rel8/32 branches in executable sections, raw dword VA/RVA in sections, PE export, entry, fixup and directory checks. Does not cover arbitrary computed targets, code as data, instruction aliasing, cross-section decoding or debugger recovery.",
+    "Trailing JMP after RET has no return fallthrough. It is not certified reusable."
+  ],
+  "certified_free_PE_bytes": 0,
+  "trampolines_removed": 0
+}

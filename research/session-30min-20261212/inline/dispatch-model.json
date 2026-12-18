@@ -1,0 +1,93 @@
+{
+  "source_sha256": "99b77c51f3dea4541469b69d133faefbfd52c332752bc07caad6c2e016f75c0d",
+  "input_sha256": "f227d88427afae98eeac7863314fd97ab659800dcd15a5a6508bfc3b9eefd0e9",
+  "guarded_UP_template": "boolean-v25\\full\\up-win32k.sys",
+  "template_sha256": "a17dfa3370fdfdc347a15d8903a901669aed41cd5b59c7e76986771d55f9a5b6",
+  "selected_canonical_sha256": "138e98368fb796e9a88aaa5d6ca6296396e4dcd885d1d1b855c4d94081eb8514",
+  "hypothetical_template_sha256": "e0edea3d84e2963cf933ebf6bc4f93f0f549e9170eb11a48b658834fe4c19567",
+  "PE_size": 1260272,
+  "checksum_valid": true,
+  "checksum_offset": 216,
+  "checksum_original": 1266147,
+  "checksum_alternative": 1288133,
+  "table_start_RVA": 1213440,
+  "table_bytes": 2736,
+  "stored_table_sha256": "b9d67d53afeb57c4437ebe0f1829b628206f0bbbadac4f07a4c39f16f5e0cc7a",
+  "preselection_instruction_changes": 0,
+  "changed_PE_bytes_including_checksum": 841,
+  "lock_slots": [
+    799826,
+    799855,
+    799891,
+    1212640,
+    1212768,
+    1212896
+  ],
+  "group_count": 34,
+  "record_count": 97,
+  "group_counts_before_after": {
+    "C3000": [
+      3,
+      6
+    ],
+    "128000": [
+      7,
+      4
+    ]
+  },
+  "native_and_preselection_code_identical": true,
+  "source_displacements": [
+    {
+      "source": 799985,
+      "old_jump": "e9ea4b0600",
+      "new_jump": "e9054c0600",
+      "prefix": 1212667,
+      "changed_displacement_bytes": 2,
+      "entries": 21439
+    },
+    {
+      "source": 800218,
+      "old_jump": "e9814b0600",
+      "new_jump": "e99c4b0600",
+      "prefix": 1212795,
+      "changed_displacement_bytes": 1,
+      "entries": 13736
+    },
+    {
+      "source": 800414,
+      "old_jump": "e93d4b0600",
+      "new_jump": "e9584b0600",
+      "prefix": 1212923,
+      "changed_displacement_bytes": 1,
+      "entries": 5307
+    }
+  ],
+  "old_override_addresses_now_original_cpu_checks": [
+    1212641,
+    1212769,
+    1212897
+  ],
+  "selected_different_code_bytes": [
+    799986,
+    799987,
+    800219,
+    800415,
+    1212641,
+    1212642,
+    1212643,
+    1212769,
+    1212770,
+    1212771,
+    1212897,
+    1212898,
+    1212899
+  ],
+  "shifted_headers": 19,
+  "outside_raw_references_to_old_shifted_headers": [],
+  "scope": "Only the centralized 386 UP selection of the guarded UP template. The three selected local windows before changing dispatch agree byte-for-byte with the canonical PE and sealed guest RAM. Whole-image equivalence with that older template is not claimed.",
+  "limits": [
+    "The actual image has a different entry. This is a model for a future guarded build, not a live change, VM test, or installation.",
+    "Other entrants to previously redirected trampoline starts would encounter the initial CPU guard. Their closure and code consumers remain open. No MP transfer.",
+    "Hardware STEP/RF, exceptions, initialization race and protected deployment remain open. No reusable PE bytes or whole trampoline credited."
+  ]
+}

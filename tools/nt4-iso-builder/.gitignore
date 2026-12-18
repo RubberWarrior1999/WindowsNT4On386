@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.iso
+*.partial
+*.nt4patch
+!resources/nt4-v25.nt4patch
+private-assets/
+work-*/
+build/
+dist/
+*.spec

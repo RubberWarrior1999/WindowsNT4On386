@@ -1,0 +1,40 @@
+{
+  "profile_RAM_sha256": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+  "helper_RVA": "0xf2c40",
+  "helper_SHA256": "bc5ba67bc7d32836d74728caf491fce1bfaa328f564e579176d58d4b9e50a491",
+  "bindings_sha256": "df58410f28fb6fb4895ade2d981a57c2f25725b47a74544ebaffa511f06cc668",
+  "pairs": 440,
+  "boundaries": {
+    "normal": 80,
+    "raise-before-call": 260,
+    "MM-before-call": 60,
+    "before-byte-probe": 40
+  },
+  "cases": {
+    "rw/IF0/normal": 20,
+    "rw/IF1/normal": 20,
+    "split-rw/IF0/normal": 20,
+    "split-rw/IF1/normal": 20,
+    "split-ro/IF0/raise-before-call": 20,
+    "split-ro/IF1/MM-before-call": 20,
+    "pte-ro/IF0/raise-before-call": 20,
+    "pte-ro/IF1/MM-before-call": 20,
+    "pde-ro/IF0/raise-before-call": 20,
+    "pde-ro/IF1/MM-before-call": 20,
+    "missing-pte/IF0/raise-before-call": 20,
+    "missing-pte/IF1/before-byte-probe": 20,
+    "missing-pde/IF0/raise-before-call": 20,
+    "missing-pde/IF1/before-byte-probe": 20,
+    "large-page/IF0/raise-before-call": 20,
+    "large-page/IF1/raise-before-call": 20,
+    "wrong-priv/IF0/raise-before-call": 20,
+    "wrong-priv/IF1/raise-before-call": 20,
+    "out-of-ram/IF0/raise-before-call": 20,
+    "out-of-ram/IF1/raise-before-call": 20,
+    "video-hole/IF0/raise-before-call": 20,
+    "video-hole/IF1/raise-before-call": 20
+  },
+  "matrix": "5 sites x 2 address classes x 11 mappings x 2 IF x 2 compare outcomes",
+  "checked": "Context 128 B while live, PC, all registers, FLAGS, 512 B stack, target and ordered PTE/PDE access. No CAS access on external frontiers.",
+  "limits": "Unicorn mixed NT4 bytes with synthetic RAM and page table words. No MM, SEH, real MMU, CPU interrupt dispatch, boot or native timing."
+}

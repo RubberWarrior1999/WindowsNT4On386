@@ -1,0 +1,24 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+ExitProcess@4
+FlushFileBuffers@4
+FlushInstructionCache@12
+GetCurrentProcess@0
+GetCurrentThread@0
+GetModuleHandleA@4
+GetPriorityClass@4
+GetProcAddress@8
+GetThreadPriority@4
+LoadLibraryA@4
+MapViewOfFileEx@24
+OpenFileMappingA@12
+QueryPerformanceCounter@4
+QueryPerformanceFrequency@4
+SetErrorMode@4
+SetPriorityClass@8
+SetThreadPriority@8
+Sleep@4
+VirtualProtect@16
+WriteFile@20

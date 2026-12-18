@@ -1,0 +1,24 @@
+LIBRARY KERNEL32.DLL
+EXPORTS
+CloseHandle@4
+CreateProcessA@40
+CreateThread@24
+ExitProcess@4
+GetExitCodeProcess@8
+GetLastError@0
+GetModuleHandleA@4
+GetProcAddress@8
+GetSystemDirectoryA@8
+GetWindowsDirectoryA@8
+LoadLibraryA@4
+lstrcatA@8
+MapViewOfFileEx@24
+OpenFileMappingA@12
+QueryPerformanceCounter@4
+QueryPerformanceFrequency@4
+SetErrorMode@4
+Sleep@4
+TerminateProcess@8
+UnmapViewOfFile@4
+WaitForMultipleObjects@16
+WaitForSingleObject@8

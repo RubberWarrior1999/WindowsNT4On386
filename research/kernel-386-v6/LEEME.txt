@@ -1,0 +1,45 @@
+Windows NT 4 en un Am386DX40: parche experimental v6
+
+Amplia el manejador #UD del kernel para las cinco funciones exportadas de
+KERNEL32 de esta build: InterlockedIncrement, InterlockedDecrement,
+InterlockedExchange, InterlockedCompareExchange e InterlockedExchangeAdd.
+Admite los diez sitios exactos de las variantes del CD y uniprocesador
+instalada, ademas de los nueve sitios NTDLL y los de kernel/NTFS anteriores.
+
+La emulacion preserva registros, resultados y flags aritmeticos; mantiene
+interrupciones deshabilitadas durante la operacion y exige una sola CPU.
+Comprueba direccion, bytes y permisos de pagina antes de ejecutar. Las
+paginas COW o ausentes usan el manejador de fallos de pagina original de NT
+y reintentan la instruccion sin cambiar sus operandos primero.
+
+Esta lista depende de las imagenes y bases concretas verificadas. No es
+un emulador general de instrucciones ni soporte para otras builds/SMP.
+Las DLL originales se conservan; el cambio reside en el kernel UP/MP.
+
+Verificacion reproducible:
+  python kernel_386_v6.py
+  python test_kernel_386_v6.py
+  python test_interlocked_v6.py
+  python make_kernel_386_iso.py --v6
+  python install_kernel_v6.py  (solo con la VM apagada)
+
+Pruebas de instrucciones/guardas: 3757 casos, ambos kernels.
+Pruebas de funciones completas: 504 casos, ambos kernels y ambas DLL.
+Las pruebas de funciones ejecutan los exports originales completos contra
+una referencia nativa, incluyendo overflow, stdcall, CompareExchange exitoso
+y fallido, y cambio del operando que fuerza reintento de Exchange.
+Los informes de reports documentan resultados y la verificacion real en 86Box.
+La instalacion completa no queda confirmada por las pruebas sinteticas.
+
+La instalacion v6 usa disk-386-v6.img, una copia de disk-386-v5.img.
+El original y la configuracion previa se conservan para volver atras.
+
+Resultado real en 86Box, Am386DX40 + 387 + 32 MiB:
+La captura estable reports/kernel-v6-live2 contiene el shim v6 exacto.
+CSRSS tiene cargados WINSRV, KERNEL32, USER32 y GDI32: supero el error
+C0000135 cuyo origen era CMPXCHG en InterlockedExchange.
+Despues aparece STOP 50 (FFFFFFF0) en ObReferenceObjectByPointer+10h.
+WIN32K llama a ObOpenObjectByPointer con objeto nulo desde su inicializacion;
+el almacenamiento A0121BB4 contiene cero. Falta rastrear por que quedo nulo.
+Informe y verificacion reproducible: reports/kernel-v6-runtime.json y
+verify_kernel_v6_runtime.py. La fase grafica todavia no esta completada.

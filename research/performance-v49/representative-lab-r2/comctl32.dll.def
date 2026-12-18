@@ -1,0 +1,4 @@
+LIBRARY comctl32.dll
+EXPORTS
+DrawStatusTextA@16
+InitCommonControls@0

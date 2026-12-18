@@ -1,0 +1,23 @@
+Prototipo NT4 para Am386DX40, coprocesador 387 y 32 MiB; una sola CPU.
+
+La revisión v3b conserva la comprobación de CPU corregida y la emulación
+de instrucciones del kernel de v2c. Agrega los siete sitios de XADD/CMPXCHG
+de la NTDLL original, incluido RtlTryEnterCriticalSection+0xE.
+
+Valida instrucciones exactas y permisos de memoria de usuario. Mantiene
+interrupciones deshabilitadas durante cada operación atómica. Las páginas
+de usuario ausentes o de copia al escribir pasan por el manejador de fallos
+de página original de NT, que reintenta la operación después de repararlas.
+No agrega soporte general a otros ejecutables ni a equipos con varias CPU.
+
+Pruebas: 2073 casos, incluidos resultados, flags, todos los registros guardados,
+rechazos de permisos y entrega de fallos de página sin modificar el dato.
+La ISO conserva el arranque El Torito original y modifica los dos kernels.
+La NTDLL original se conserva: su compatibilidad se implementa en el kernel.
+
+ISO: Windows NT 4.0 - 386 kernel v3b experimental.iso
+SHA256: 394d4457dd0b213be2661c89ad15131364745d2fa7d628f8757c1dbcec1ebee9
+
+La instalación completa todavía requiere validación; consultar el informe
+de la prueba de arranque correspondiente. Los discos y la ISO originales
+se conservan. La configuración anterior está guardada en 86box.cfg.before-kernel-v3b.

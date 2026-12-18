@@ -1,0 +1,58 @@
+cli;mov ax,16;mov ds,ax;mov es,ax;mov ss,ax;mov fs,ax;mov gs,ax;mov esp,0x9f000;cld;
+    mov [0x80038],edx;mov dword ptr [0x80000],0x57f10001;mov dword ptr [0x80004],0;
+    mov al,0xff;out 0x21,al;out 0xa1,al;
+    xor eax,eax;mov edi,0x2000;mov ecx,8192;rep stosd;
+    mov edi,0x3000;mov eax,3;mov ecx,1024;identity:stosd;add eax,4096;loop identity;
+    mov edi,0x4000;mov eax,0x100003;mov ecx,1024;kernel:stosd;add eax,4096;loop kernel;
+    mov dword ptr [0x2000],0x3003;mov dword ptr [0x2004],0x5007;
+    mov dword ptr [0x2800],0x4003;mov dword ptr [0x2900],0x7003;
+    mov dword ptr [0x2a00],0x8003;mov dword ptr [0x2a10],0x9003;
+    mov dword ptr [0x2c00],0x2003;mov dword ptr [0x2ffc],0x6003;
+    mov dword ptr [0x5000],0x600007;mov dword ptr [0x67fc],0x800003;
+    mov dword ptr [0x7000],0x803003;mov dword ptr [0x8000],0x802003;mov dword ptr [0x9000],0x801003;
+    xor eax,eax;mov edi,0x800000;mov ecx,4096;rep stosd;
+    mov dword ptr [0x800124],0xa1000000;mov byte ptr [0x800024],0;
+    mov dword ptr [0x801128],0xa0000800;mov byte ptr [0x801137],1;
+    mov dword ptr [0x80286c],0x1b;mov dword ptr [0x802870],0x203;
+    mov byte ptr [0x24b440],1;mov byte ptr [0x2f9c90],1;mov dword ptr [0x250c10],0x7fff0000;
+    mov dword ptr [0x830c],0x320003;mov dword ptr [0x84a0],0x321003;mov eax,0x2000;mov cr3,eax;mov eax,cr0;or eax,0x80000000;mov cr0,eax;
+    jmp paged;paged:mov ax,24;mov fs,ax;
+    mov eax,fs:[0x124];mov [0x80068],eax;mov eax,[0xc0001000];mov [0x8006c],eax;
+    mov eax,[0xc0300004];mov [0x80070],eax;mov eax,[0xa1000128];mov [0x80074],eax;
+    mov eax,cr0;mov [0x80078],eax;mov eax,cr3;mov [0x8007c],eax;
+    mov al,0x34;out 0x43,al;xor al,al;out 0x40,al;out 0x40,al;
+    mov dword ptr [0x80040],0x18000;
+    
+    mov byte ptr [0xa00c34e0],139;mov byte ptr [0xa00c34e1],65;mov byte ptr [0xa00c34e2],4;mov byte ptr [0xa00c34e3],139;mov byte ptr [0xa00c34e4],89;mov byte ptr [0xa00c34e5],4;mov byte ptr [0xa00c34e6],37;mov byte ptr [0xa00c34e7],255;mov byte ptr [0xa00c34e8],127;mov byte ptr [0xa00c34e9],255;mov byte ptr [0xa00c34ea],255;mov byte ptr [0xa00c34eb],129;mov byte ptr [0xa00c34ec],203;mov byte ptr [0xa00c34ed],0;mov byte ptr [0xa00c34ee],128;mov byte ptr [0xa00c34ef],0;mov byte ptr [0xa00c34f0],0;mov byte ptr [0xa00c34f1],233;mov byte ptr [0xa00c34f2],234;mov byte ptr [0xa00c34f3],75;mov byte ptr [0xa00c34f4],6;mov byte ptr [0xa00c34f5],0;mov byte ptr [0xa01280e0],144;mov byte ptr [0xa01280e1],233;mov byte ptr [0xa01280e2],21;mov byte ptr [0xa01280e3],0;mov byte ptr [0xa01280e4],0;mov byte ptr [0xa01280e5],0;mov byte ptr [0xa01280fb],156;mov byte ptr [0xa01280fc],250;mov byte ptr [0xa01280fd],96;mov byte ptr [0xa01280fe],137;mov byte ptr [0xa01280ff],229;mov byte ptr [0xa0128100],97;mov byte ptr [0xa0128101],157;mov byte ptr [0xa0128102],195;mov byte ptr [0xa00c35c9],139;mov byte ptr [0xa00c35ca],65;mov byte ptr [0xa00c35cb],4;mov byte ptr [0xa00c35cc],139;mov byte ptr [0xa00c35cd],89;mov byte ptr [0xa00c35ce],4;mov byte ptr [0xa00c35cf],37;mov byte ptr [0xa00c35d0],255;mov byte ptr [0xa00c35d1],127;mov byte ptr [0xa00c35d2],255;mov byte ptr [0xa00c35d3],255;mov byte ptr [0xa00c35d4],129;mov byte ptr [0xa00c35d5],203;mov byte ptr [0xa00c35d6],0;mov byte ptr [0xa00c35d7],128;mov byte ptr [0xa00c35d8],0;mov byte ptr [0xa00c35d9],0;mov byte ptr [0xa00c35da],233;mov byte ptr [0xa00c35db],129;mov byte ptr [0xa00c35dc],75;mov byte ptr [0xa00c35dd],6;mov byte ptr [0xa00c35de],0;mov byte ptr [0xa0128160],144;mov byte ptr [0xa0128161],233;mov byte ptr [0xa0128162],21;mov byte ptr [0xa0128163],0;mov byte ptr [0xa0128164],0;mov byte ptr [0xa0128165],0;mov byte ptr [0xa012817b],156;mov byte ptr [0xa012817c],250;mov byte ptr [0xa012817d],96;mov byte ptr [0xa012817e],137;mov byte ptr [0xa012817f],229;mov byte ptr [0xa0128180],97;mov byte ptr [0xa0128181],157;mov byte ptr [0xa0128182],195;mov byte ptr [0xa00c368d],139;mov byte ptr [0xa00c368e],65;mov byte ptr [0xa00c368f],4;mov byte ptr [0xa00c3690],139;mov byte ptr [0xa00c3691],89;mov byte ptr [0xa00c3692],4;mov byte ptr [0xa00c3693],37;mov byte ptr [0xa00c3694],255;mov byte ptr [0xa00c3695],127;mov byte ptr [0xa00c3696],255;mov byte ptr [0xa00c3697],255;mov byte ptr [0xa00c3698],129;mov byte ptr [0xa00c3699],203;mov byte ptr [0xa00c369a],0;mov byte ptr [0xa00c369b],128;mov byte ptr [0xa00c369c],0;mov byte ptr [0xa00c369d],0;mov byte ptr [0xa00c369e],233;mov byte ptr [0xa00c369f],61;mov byte ptr [0xa00c36a0],75;mov byte ptr [0xa00c36a1],6;mov byte ptr [0xa00c36a2],0;mov byte ptr [0xa01281e0],144;mov byte ptr [0xa01281e1],233;mov byte ptr [0xa01281e2],21;mov byte ptr [0xa01281e3],0;mov byte ptr [0xa01281e4],0;mov byte ptr [0xa01281e5],0;mov byte ptr [0xa01281fb],156;mov byte ptr [0xa01281fc],250;mov byte ptr [0xa01281fd],96;mov byte ptr [0xa01281fe],137;mov byte ptr [0xa01281ff],229;mov byte ptr [0xa0128200],97;mov byte ptr [0xa0128201],157;mov byte ptr [0xa0128202],195;row_begin:mov esi,[0x80040];mov eax,[esi];mov [0x80044],eax;mov edi,[esi+4];mov [0x80048],edi;
+    mov eax,[esi+12];mov [0x80084],eax;mov eax,[esi+8];mov [0x80064],eax;cmp dword ptr [0x80044],0;jne next0;mov dword ptr [0x800b0],0xa00c34e0;mov edx,412650;test eax,eax;jz install0;mov edx,412677;install0:mov dword ptr [0xa00c34f2],edx;jmp installed;next0:cmp dword ptr [0x80044],1;jne next1;mov dword ptr [0x800b0],0xa00c35c9;mov edx,412545;test eax,eax;jz install1;mov edx,412572;install1:mov dword ptr [0xa00c35db],edx;jmp installed;next1:cmp dword ptr [0x80044],2;jne next2;mov dword ptr [0x800b0],0xa00c368d;mov edx,412477;test eax,eax;jz install2;mov edx,412504;install2:mov dword ptr [0xa00c369f],edx;jmp installed;next2:mov dword ptr [0x80000],0x57f1bad0;hlt;installed:mov esi,[0x80040];mov ecx,[esi+12];mov dword ptr [0x8005c],0;mov edi,8;
+    warm_loop:call invoke;dec edi;jnz warm_loop;mov eax,[0x8005c];mov [0x80094],eax;
+    mov dword ptr [0x80058],0;mov dword ptr [0x8005c],0;
+    call clock;mov [0x8004c],eax;measure_begin:mov edi,[0x80048];
+    hot_loop:call invoke;add [0x80058],eax;dec edi;jnz hot_loop;
+    measure_end:call clock;mov [0x80050],eax;mov edx,[0x8004c];sub edx,eax;and edx,65535;
+    mov edi,[0x80004];shl edi,6;add edi,0x81000;mov [edi],edx;mov eax,[0x80048];mov [edi+4],eax;
+    mov eax,[0x80044];mov [edi+8],eax;mov eax,[0x80064];mov [edi+12],eax;
+    mov eax,[0x80058];mov [edi+16],eax;mov eax,[0x8005c];mov [edi+20],eax;mov eax,[0x80098];mov [edi+24],eax;
+    mov eax,[0x400004];mov [edi+28],eax;mov eax,[0x8004c];mov [edi+32],eax;mov eax,[0x80050];mov [edi+36],eax;
+    mov eax,[0x80088];mov [edi+40],eax;mov eax,[0xc0001000];mov [edi+44],eax;mov eax,[0x8008c];mov [edi+48],eax;mov eax,[0x80090];mov [edi+52],eax;mov eax,[0x8009c];mov [edi+56],eax;mov eax,[0x80094];mov [edi+60],eax;
+    inc dword ptr [0x80004];add dword ptr [0x80040],16;cmp dword ptr [0x80004],48;jb row_begin;
+    mov dword ptr [0x80000],0x57f1d00d;done:hlt;jmp done;
+    invoke:push ebx;push ebp;push esi;push edi;push ecx;mov [0x80060],esp;
+    mov eax,[0x80084];mov [0x400004],eax;
+    mov esp,0x90000800;mov ecx,0x400000;mov edx,0x33445566;mov ebp,0x55667788;mov esi,0x66778899;mov edi,0x778899aa;
+    push 2;popfd;call dword ptr [0x800b0];
+    mov [0x80088],edx;mov [0x80090],esp;mov [0x80098],ecx;mov [0x8009c],eax;pushfd;pop edx;mov [0x8008c],edx;
+    mov edx,[0x80084];or edx,0x8000;pushfd;pop ecx;xor ecx,[0x8008c];and ecx,0xffffffef;or [0x8005c],ecx;
+    xor edx,ebx;or [0x8005c],edx;mov edx,[0x80084];and edx,0xffff7fff;xor edx,eax;or [0x8005c],edx;
+    mov edx,esp;xor edx,0x90000800;or [0x8005c],edx;
+    
+    mov edx,ebp;xor edx,0x55667788;or [0x8005c],edx;
+    mov edx,esi;xor edx,0x66778899;or [0x8005c],edx;
+    mov edx,edi;xor edx,0x778899aa;or [0x8005c],edx;
+    
+    mov edx,[0x80088];xor edx,0x33445566;or [0x8005c],edx;
+    mov edx,[0x80098];xor edx,0x400000;or [0x8005c],edx;
+    mov edx,[0x80084];xor edx,[0x400004];or [0x8005c],edx;
+    mov esp,[0x80060];pop ecx;pop edi;pop esi;pop ebp;pop ebx;ret;
+    clock:xor eax,eax;out 0x43,al;in al,0x40;mov ah,al;in al,0x40;xchg al,ah;movzx eax,ax;ret;
+    

@@ -1,0 +1,1006 @@
+{
+  "time_UTC": "2026-12-12T23:02:42.772227+00:00",
+  "CPU": {
+    "status": "OBSERVED",
+    "family": "am386dx",
+    "CPU_name": "40",
+    "CPU_type": 13,
+    "hz": 40000000,
+    "multiplier": 1.0,
+    "bus_hz": 40000000.0,
+    "integer_multiplier": 1,
+    "effective_table_index": 2,
+    "exe_sha256": "80285e27728a3f9f382668e5938e470305cb5d5cc20059eb4b1c81b1c5e57a20",
+    "module_base": 140694638231552,
+    "two_consecutive_reads_agree": true,
+    "bus_read_directly_from_model": true,
+    "host_or_guest_memory_written": false,
+    "cpu_debug_regs_486": 0,
+    "cpu_use_dynarec": 0,
+    "cpu_exec_symbols": [
+      "exec386_2386"
+    ]
+  },
+  "fixture_header": [
+    2701131776,
+    6291463,
+    20519,
+    2684356608,
+    4294967281,
+    8192
+  ],
+  "passed_integrity": true,
+  "all_rows": [
+    {
+      "id": 0,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 1,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 2,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 3,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 4,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 5,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 6,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 7,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 8,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 9,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 10,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 11,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 12,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 13,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 14,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 15,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 16,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 17,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 18,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 19,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 20,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 21,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 22,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 23,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 24,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 25,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 26,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 27,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 28,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 29,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 30,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 31,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 32,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 33,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 34,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 35,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 36,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 37,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 38,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 39,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 40,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 41,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 42,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896,
+      "ticks": 106,
+      "cycles": 444.1904085043187,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 43,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896,
+      "ticks": 103,
+      "cycles": 431.6189818485361,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 44,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 45,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    },
+    {
+      "id": 46,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767,
+      "ticks": 105,
+      "cycles": 439.9999329523912,
+      "model_cycles_per_call": 432.875
+    },
+    {
+      "id": 47,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767,
+      "ticks": 102,
+      "cycles": 427.4285062966086,
+      "model_cycles_per_call": 420.875
+    }
+  ],
+  "clock_checks": [
+    {
+      "id": 0,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 1,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 2,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 3,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 4,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 5,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 6,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 7,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 8,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 9,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 10,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 11,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 12,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 13,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 14,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 15,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 16,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 17,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 18,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 19,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 20,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 21,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 22,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 23,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 24,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 25,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 26,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 27,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 28,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 29,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 30,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 31,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 32,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 33,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 34,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 35,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 36,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 37,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 38,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 39,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 40,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 41,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 42,
+      "model_cycles": 3463,
+      "PIT_cycles": 3553.52326803455,
+      "error": 90.5232680345498
+    },
+    {
+      "id": 43,
+      "model_cycles": 3367,
+      "PIT_cycles": 3452.951854788289,
+      "error": 85.95185478828898
+    },
+    {
+      "id": 44,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 45,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    },
+    {
+      "id": 46,
+      "model_cycles": 3463,
+      "PIT_cycles": 3519.9994636191295,
+      "error": 56.99946361912953
+    },
+    {
+      "id": 47,
+      "model_cycles": 3367,
+      "PIT_cycles": 3419.4280503728687,
+      "error": 52.42805037286871
+    }
+  ],
+  "source_result_sha256": "d4bfc6d8311b711864ac4ab8a3554229d1637dcacb30dcb4fcaf40f9fce6db30",
+  "boundary_trace_sha256": "b8076f1080bb3cc3d64ffe6fc7d150d1c4a942d9aa38961397a0a2e9d7ebeafc",
+  "plan_sha256": "2c24db28e4be0d68e8b14ab46991474b64fee46da0afe39eef0e037e9e1b0682",
+  "real_paging_target_and_32bit_logic_checked": true,
+  "OR_defined_FLAGS_and8GPR_and_stack_checked_each_call": true,
+  "scope": "MOVs AND OR, direct versus NOP/JMP route with actual 386 PUSHFD CLI PUSHAD MOV EBP,ESP. Synthetic POPAD POPFD RET. IF0, ordinary RAM. CMPXCHG and NT4 workload excluded.",
+  "no_NT4_API_or_OS_speedup_or_admission": true,
+  "qualification_pass": true,
+  "timing_saving_not_assessed": true
+}

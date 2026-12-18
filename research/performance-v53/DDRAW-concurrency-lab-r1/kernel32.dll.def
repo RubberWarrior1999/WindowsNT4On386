@@ -1,0 +1,25 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateEventA@16
+CreateFileA@28
+CreateThread@24
+ExitProcess@4
+FlushFileBuffers@4
+FlushInstructionCache@12
+GetCurrentProcess@0
+GetCurrentThreadId@0
+GetExitCodeThread@8
+GetModuleHandleA@4
+GetProcAddress@8
+GetTickCount@0
+InterlockedIncrement@4
+LoadLibraryA@4
+MapViewOfFileEx@24
+OpenFileMappingA@12
+SetErrorMode@4
+SetEvent@4
+Sleep@4
+VirtualProtect@16
+WaitForSingleObject@8
+WriteFile@20

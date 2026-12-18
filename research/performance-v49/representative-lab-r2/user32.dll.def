@@ -1,0 +1,18 @@
+LIBRARY user32.dll
+EXPORTS
+CreateWindowExA@48
+CreateWindowExW@48
+DefWindowProcA@16
+DestroyWindow@4
+GetClientRect@8
+GetDC@4
+GetWindowTextA@12
+KillTimer@8
+PostMessageA@16
+RedrawWindow@16
+RegisterClassA@4
+ReleaseDC@8
+SendMessageA@16
+SendMessageW@16
+SetRect@20
+SetTimer@16

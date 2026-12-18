@@ -1,0 +1,111 @@
+{
+  "time": "2026-12-13T18:47:07.927510+00:00",
+  "results": [
+    {
+      "group": "nt",
+      "inputs": 768,
+      "variants": [
+        "NT_active",
+        "NT_fused_model",
+        "NT_gap5"
+      ],
+      "execution_count": 2304,
+      "same_helper_entry": {
+        "NT_active": 768,
+        "NT_fused_model": 768,
+        "NT_gap5": 0
+      },
+      "splits": {
+        "XADD": 768
+      },
+      "frame_flags_writes": {
+        "NT_active": 3,
+        "NT_fused_model": 3,
+        "NT_gap5": 2
+      }
+    },
+    {
+      "group": "0xc34f2",
+      "inputs": 768,
+      "variants": [
+        "stock",
+        "direct",
+        "eax11",
+        "both"
+      ],
+      "execution_count": 3072,
+      "same_helper_entry": {
+        "stock": 768,
+        "direct": 768,
+        "eax11": 768,
+        "both": 768
+      },
+      "splits": {
+        "match": 394,
+        "mismatch": 374
+      },
+      "frame_flags_writes": {
+        "stock": 3,
+        "direct": 3,
+        "eax11": 2,
+        "both": 2
+      }
+    },
+    {
+      "group": "0xc35db",
+      "inputs": 768,
+      "variants": [
+        "stock",
+        "direct",
+        "eax11",
+        "both"
+      ],
+      "execution_count": 3072,
+      "same_helper_entry": {
+        "stock": 768,
+        "direct": 768,
+        "eax11": 768,
+        "both": 768
+      },
+      "splits": {
+        "match": 394,
+        "mismatch": 374
+      },
+      "frame_flags_writes": {
+        "stock": 3,
+        "direct": 3,
+        "eax11": 2,
+        "both": 2
+      }
+    },
+    {
+      "group": "0xc369f",
+      "inputs": 768,
+      "variants": [
+        "stock",
+        "direct",
+        "eax11",
+        "both"
+      ],
+      "execution_count": 3072,
+      "same_helper_entry": {
+        "stock": 768,
+        "direct": 768,
+        "eax11": 768,
+        "both": 768
+      },
+      "splits": {
+        "match": 394,
+        "mismatch": 374
+      },
+      "frame_flags_writes": {
+        "stock": 3,
+        "direct": 3,
+        "eax11": 2,
+        "both": 2
+      }
+    }
+  ],
+  "checks": "GPR, six flags and preserved IF/DF, target ordered accesses with IF cleared, exact args, caller stack. Ordinary flat completed RMW. WIN begins at diversion with arbitrary compare/desired operands, ends before first consumer.",
+  "limits": "Success-only abstract RET 16 at PrepareWrite. NT_gap5 can change private state at call. No fault, IRQ injection, scheduling or MP proof."
+}

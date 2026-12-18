@@ -1,0 +1,7 @@
+LIBRARY USER32.DLL
+EXPORTS
+CreateWindowExA@48
+DestroyWindow@4
+MoveWindow@24
+ScrollDC@28
+ScrollWindowEx@32

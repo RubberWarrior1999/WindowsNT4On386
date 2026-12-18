@@ -1,0 +1,10 @@
+{
+  "status": "DEFERRED",
+  "pid": 23380,
+  "birth": 1797187001.9522169,
+  "time": "2026-12-13T18:43:48.351778+00:00",
+  "pending": [
+    "am386-dx40"
+  ],
+  "detail": "resource window ended"
+}

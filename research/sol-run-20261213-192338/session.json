@@ -1,0 +1,18 @@
+{
+  "start": "2026-12-13T19:23:38+00:00",
+  "cutoff": "2026-12-14T01:53:38+00:00",
+  "deadline": "2026-12-14T02:23:38+00:00",
+  "native_latest": "2026-12-14T01:43:38+00:00",
+  "caracas": {
+    "start": "2026-12-13T15:23:38-04:00",
+    "cutoff": "2026-12-13T21:53:38-04:00",
+    "deadline": "2026-12-13T22:23:38-04:00"
+  },
+  "authorization": "User explicit seven hours. Private experimental engineering only. One owner VM. No production.",
+  "prior_2395_verified": true,
+  "prior_121_verified": true,
+  "controls": 220,
+  "timed": 4128,
+  "favorable": 108,
+  "inconclusive": 4
+}

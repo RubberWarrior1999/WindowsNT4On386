@@ -1,0 +1,381 @@
+{
+  "unicorn": "2.1.4",
+  "bindings_sha256": "df58410f28fb6fb4895ade2d981a57c2f25725b47a74544ebaffa511f06cc668",
+  "pairs": 1020,
+  "cases": {
+    "normal": 640,
+    "cross": 320,
+    "read-fault": 20,
+    "write-fault": 10,
+    "pre": 10,
+    "post": 10,
+    "during": 10
+  },
+  "sites": [
+    {
+      "site": "0xc3494",
+      "pairs": 204
+    },
+    {
+      "site": "0xc34f2",
+      "pairs": 204
+    },
+    {
+      "site": "0xc35db",
+      "pairs": 204
+    },
+    {
+      "site": "0xc369f",
+      "pairs": 204
+    },
+    {
+      "site": "0xc3470",
+      "pairs": 204
+    }
+  ],
+  "faults": [
+    {
+      "site": "0xc3494",
+      "mode": "read-fault",
+      "PC": "0x1280a9",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3494",
+      "mode": "write-fault",
+      "PC": "0x1280b2",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3494",
+      "mode": "read-fault",
+      "PC": "0x1280a9",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3494",
+      "mode": "read-fault",
+      "PC": "0x1280a9",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3494",
+      "mode": "write-fault",
+      "PC": "0x1280b2",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3494",
+      "mode": "read-fault",
+      "PC": "0x1280a9",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "read-fault",
+      "PC": "0x12812a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "write-fault",
+      "PC": "0x128133",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "read-fault",
+      "PC": "0x12812a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "read-fault",
+      "PC": "0x12812a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "write-fault",
+      "PC": "0x128133",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc34f2",
+      "mode": "read-fault",
+      "PC": "0x12812a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "read-fault",
+      "PC": "0x1281aa",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "write-fault",
+      "PC": "0x1281b3",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "read-fault",
+      "PC": "0x1281aa",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "read-fault",
+      "PC": "0x1281aa",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "write-fault",
+      "PC": "0x1281b3",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc35db",
+      "mode": "read-fault",
+      "PC": "0x1281aa",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "read-fault",
+      "PC": "0x12822a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "write-fault",
+      "PC": "0x128233",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "read-fault",
+      "PC": "0x12822a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "read-fault",
+      "PC": "0x12822a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "write-fault",
+      "PC": "0x128233",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc369f",
+      "mode": "read-fault",
+      "PC": "0x12822a",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "read-fault",
+      "PC": "0x128029",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "write-fault",
+      "PC": "0x128032",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "read-fault",
+      "PC": "0x128029",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "read-fault",
+      "PC": "0x128029",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "write-fault",
+      "PC": "0x128032",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    },
+    {
+      "site": "0xc3470",
+      "mode": "read-fault",
+      "PC": "0x128029",
+      "target": "0x91000800",
+      "IF": 0,
+      "resumed": true
+    }
+  ],
+  "interference": [
+    {
+      "site": "0xc3494",
+      "initial_accumulator": 3,
+      "initial_memory": 3,
+      "update": 9,
+      "external_store": 7,
+      "returned_EAX": 3,
+      "returned_ZF": 1,
+      "final_memory": 9
+    },
+    {
+      "site": "0xc3494",
+      "initial_accumulator": 3,
+      "initial_memory": 4,
+      "update": 9,
+      "external_store": 3,
+      "returned_EAX": 3,
+      "returned_ZF": 0,
+      "final_memory": 3
+    },
+    {
+      "site": "0xc34f2",
+      "initial_accumulator": 3,
+      "initial_memory": 3,
+      "update": 9,
+      "external_store": 7,
+      "returned_EAX": 3,
+      "returned_ZF": 1,
+      "final_memory": 9
+    },
+    {
+      "site": "0xc34f2",
+      "initial_accumulator": 3,
+      "initial_memory": 4,
+      "update": 9,
+      "external_store": 3,
+      "returned_EAX": 3,
+      "returned_ZF": 0,
+      "final_memory": 3
+    },
+    {
+      "site": "0xc35db",
+      "initial_accumulator": 3,
+      "initial_memory": 3,
+      "update": 9,
+      "external_store": 7,
+      "returned_EAX": 3,
+      "returned_ZF": 1,
+      "final_memory": 9
+    },
+    {
+      "site": "0xc35db",
+      "initial_accumulator": 3,
+      "initial_memory": 4,
+      "update": 9,
+      "external_store": 3,
+      "returned_EAX": 3,
+      "returned_ZF": 0,
+      "final_memory": 3
+    },
+    {
+      "site": "0xc369f",
+      "initial_accumulator": 3,
+      "initial_memory": 3,
+      "update": 9,
+      "external_store": 7,
+      "returned_EAX": 3,
+      "returned_ZF": 1,
+      "final_memory": 9
+    },
+    {
+      "site": "0xc369f",
+      "initial_accumulator": 3,
+      "initial_memory": 4,
+      "update": 9,
+      "external_store": 3,
+      "returned_EAX": 3,
+      "returned_ZF": 0,
+      "final_memory": 3
+    },
+    {
+      "site": "0xc3470",
+      "initial_accumulator": 3,
+      "initial_memory": 3,
+      "update": 9,
+      "external_store": 7,
+      "returned_EAX": 3,
+      "returned_ZF": 1,
+      "final_memory": 9
+    },
+    {
+      "site": "0xc3470",
+      "initial_accumulator": 3,
+      "initial_memory": 4,
+      "update": 9,
+      "external_store": 3,
+      "returned_EAX": 3,
+      "returned_ZF": 0,
+      "final_memory": 3
+    }
+  ],
+  "scoped": "Local execution of original and candidate WIN32K detour with a modeled normal helper RET 10h. Real PC fault interception and restart in Unicorn. Neither hardware delivery nor NT4 SEH tested. No timing."
+}

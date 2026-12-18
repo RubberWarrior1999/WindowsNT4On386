@@ -1,0 +1,19 @@
+{
+  "name": "prefix19",
+  "entry_domain": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\prefix19\\entry-domain.smt2",
+    "sha256": "015cb1f965b8612240142966b53c07f0b1dc44b05f7d5778417e5d8296872970",
+    "status": "sat",
+    "witness": "[S30pic_flags = 2]",
+    "unknown_reason": null
+  },
+  "accepted": true,
+  "violation": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\prefix19\\violation.smt2",
+    "sha256": "746b4903d88d2c1044e59a2dbe4ec82257e54b234d267296f9a08fa1c602d5cc",
+    "status": "unsat",
+    "witness": null,
+    "unknown_reason": null
+  },
+  "status": "PROVED_NONVACUOUS"
+}

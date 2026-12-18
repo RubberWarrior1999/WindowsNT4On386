@@ -1,0 +1,38 @@
+{
+  "db": [
+    {
+      "site": "0xa00c34f1",
+      "via": "0xa01280e0",
+      "dest": "0xa01280fb",
+      "entry": "8b41048b590425ff7fffff81cb00800000e9ea4b0600",
+      "redirect": "e9054c0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 21439
+    },
+    {
+      "site": "0xa00c35da",
+      "via": "0xa0128160",
+      "dest": "0xa012817b",
+      "entry": "8b41048b590425ff7fffff81cb00800000e9814b0600",
+      "redirect": "e99c4b0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 13736
+    },
+    {
+      "site": "0xa00c369e",
+      "via": "0xa01281e0",
+      "dest": "0xa01281fb",
+      "entry": "8b41048b590425ff7fffff81cb00800000e93d4b0600",
+      "redirect": "e9584b0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 5307
+    }
+  ],
+  "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+  "sha256": "f227d88427afae98eeac7863314fd97ab659800dcd15a5a6508bfc3b9eefd0e9",
+  "scope": "control routing at observed virtual addresses only",
+  "no_PE": true
+}

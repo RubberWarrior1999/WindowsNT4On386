@@ -1,0 +1,211 @@
+{
+  "time": "2026-12-13T18:28:15.792055+00:00",
+  "models": [
+    {
+      "name": "domain",
+      "status": "sat",
+      "model": "[old = 1]"
+    },
+    {
+      "name": "minus-six-flags",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "minus-incdec-CF-mismatch",
+      "status": "sat",
+      "model": "[CF_in = True, old = 0]"
+    },
+    {
+      "name": "minus-eax-preserved-invalid",
+      "status": "sat",
+      "model": "[old = 4294967295]"
+    },
+    {
+      "name": "minus-zero-branch",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "add_minus_one_AF_always_opposite",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "sub_without_cmc_CF",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "heap_AL_only_high_EAX_live",
+      "status": "sat",
+      "model": "[old = 1]"
+    },
+    {
+      "name": "plus-six-flags",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "plus-incdec-CF-mismatch",
+      "status": "sat",
+      "model": "[CF_in = True, old = 0]"
+    },
+    {
+      "name": "plus-eax-preserved-invalid",
+      "status": "sat",
+      "model": "[old = 4294967295]"
+    },
+    {
+      "name": "plus-zero-branch",
+      "status": "unsat",
+      "model": null
+    },
+    {
+      "name": "heap_increment_AL_only_high_bits_live",
+      "status": "sat",
+      "model": "[old = 4294967039]"
+    }
+  ],
+  "results": [
+    {
+      "name": "CSRSRV",
+      "site": "0x2179",
+      "image": "69251005fdaaffc218568b585ae28b890cc05bf11be1cdeb23ba86565bc1a2cc",
+      "delta": -1,
+      "old": "f00fc10148",
+      "candidate": "f0832901f5",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x21fe": 255,
+        "0x218f": 1
+      },
+      "intermediate_EAX_differs": true
+    },
+    {
+      "name": "CSRSRV",
+      "site": "0x21c6",
+      "image": "69251005fdaaffc218568b585ae28b890cc05bf11be1cdeb23ba86565bc1a2cc",
+      "delta": 1,
+      "old": "f00fc10140",
+      "candidate": "f083410001",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [
+          [
+            8655,
+            8650
+          ]
+        ],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x21d7": 256
+      },
+      "intermediate_EAX_differs": true
+    },
+    {
+      "name": "CSRSRV",
+      "site": "0x21da",
+      "image": "69251005fdaaffc218568b585ae28b890cc05bf11be1cdeb23ba86565bc1a2cc",
+      "delta": 1,
+      "old": "f00fc10140",
+      "candidate": "f083410001",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x21e4": 256
+      },
+      "intermediate_EAX_differs": true
+    },
+    {
+      "name": "CSRSRV",
+      "site": "0x2211",
+      "image": "69251005fdaaffc218568b585ae28b890cc05bf11be1cdeb23ba86565bc1a2cc",
+      "delta": -1,
+      "old": "f00fc10148",
+      "candidate": "f0832901f5",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [
+          [
+            8730,
+            8725
+          ]
+        ],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x2222": 256
+      },
+      "intermediate_EAX_differs": true
+    },
+    {
+      "name": "NTDLL",
+      "site": "0xcd56",
+      "image": "c2deb1292f08589fd00a7620bd801f154fe0c99169aeecd2b066b487f8efe2b3",
+      "delta": -1,
+      "old": "f00fc10148",
+      "candidate": "f0832901f5",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x2940d": 256
+      },
+      "intermediate_EAX_differs": true
+    },
+    {
+      "name": "NTDLL",
+      "site": "0xcd80",
+      "image": "c2deb1292f08589fd00a7620bd801f154fe0c99169aeecd2b066b487f8efe2b3",
+      "delta": -1,
+      "old": "f00fc10148",
+      "candidate": "f0832901f5",
+      "references": {
+        "overlap_HIGHLOW": [],
+        "pointers_HIGHLOW": [],
+        "export_interiors": [],
+        "lock_entries": [],
+        "raw_direct_interior_hypotheses": [],
+        "indirect_closure": false
+      },
+      "pairs": 256,
+      "stop": {
+        "0x2940d": 256
+      },
+      "intermediate_EAX_differs": true
+    }
+  ],
+  "program": "48c1775c6f73471584420b63338847a0c77b27e9178c29922a7dd89d08b683c0",
+  "scope": "386 valid encoding, private locked 32-bit ordinary RAM, writable mappings and live caller stack. EAX differs until first kill. Atomic RMW in model, not certification of bus/fault/exception behavior, MP scheduling or publication. No PE written."
+}

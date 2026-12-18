@@ -1,0 +1,21 @@
+{
+  "time_UTC": "2026-12-12T22:56:33.104602+00:00",
+  "new_only": [
+    19,
+    5
+  ],
+  "reused_original_controls": "ed9a363da41e22558778d34fba462f4cd2c785d8245a7d9f52d1aae46f8c83ea",
+  "reference": "e14d852064db2a4ad8bb0e19dd203d2d807eebf72ca8a4d50434842e4deeb72a",
+  "exe": "80285e27728a3f9f382668e5938e470305cb5d5cc20059eb4b1c81b1c5e57a20",
+  "shared_lock": "C:\\Users\\user\\Downloads\\nt4-386-audit\\performance-v53\\active-vm.lock",
+  "no_guest_disks": true,
+  "layout": "6bd5c48e4268acb7be0c7211005db61774eb8bb14c3b85f259697055332fb858",
+  "qualified_before_timing": true,
+  "independent_comparisons_to_original": true,
+  "plans": {
+    "atomic-EA-FLAG-gap19-PIT\\measurement\\predeclared.json": "b3050161bc54a175ff74fab7f38e6418f679aaf98f947bb334b649e9fb50b484",
+    "atomic-EA-FLAG-gap19-PIT\\qualification\\predeclared.json": "cfe99cee024aed505f32e6cc8865a94ddfeb22dd4d1aad59a015a20fa66b3a7d",
+    "atomic-EA-FLAG-gap5-PIT\\measurement\\predeclared.json": "34b8fdc8d1310600008fe4096e8403479bd78b92c059531ae5d2e77c84eed97a",
+    "atomic-EA-FLAG-gap5-PIT\\qualification\\predeclared.json": "deca36c85159f9809322e15fbde5834cad7448b25a596b809929d74ba5b414c8"
+  }
+}

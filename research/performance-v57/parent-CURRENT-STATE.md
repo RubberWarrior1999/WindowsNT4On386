@@ -1,0 +1,387 @@
+# NT4 Performance v55 — auditoría activa de Interlocked y sistema386
+
+Actualizado: 2026-12-10. Límite de crecimiento autorizado: **15 GB decimales**.
+Se mantiene una reserva de 25 GB y se suspenden imágenes/capturas extensas por
+debajo de 35 GB libres. Una sola VM privada; discos históricos y evidencias intactos.
+Se leyeron las instrucciones globales de `C:\Users\user\.codex\AGENTS.md`.
+
+## Continuación activa del 2026-12-10
+
+### Sesión autónoma de sistema: prioridad vigente
+
+Petición nueva: cinco horas centradas en Interlocked, contratos arquitectónicos,
+asistencia de instrucciones y rendimiento general del sistema, desde
+2026-12-10 02:23:20 UTC hasta 07:23:20 UTC (03:23:20 de Caracas).
+No concluir por un hito intermedio; seleccionar la siguiente tarea viable.
+La cola persistente está en `performance-v55/research-queue.json` y el plazo en
+`performance-v55/session.json`. Las reglas de sesiones prolongadas están activas
+por petición expresa. Las instrucciones de sesión se guardaron en AGENTS.md local.
+
+La prioridad afinada por el usuario es la procedencia, contrato y frecuencia de
+las rutas Interlocked de respaldo realmente seleccionadas. Se recuperaron los
+kernels UP/MP originales y NTDLL por hashes completos desde datos retenidos en
+la ISO v25, sin restaurar una ISO ni cambiarla. Seis cuerpos nativos de respaldo
+son idénticos a la fuente original NT4. La captura v54 muestra saltos posteriores
+a la inicialización hacia SList y CompareExchange64 nativos UP.
+
+Hay siete relaciones normales nuevas demostradas sobre bytes decodificados y
+1.120 estados comprobados con un motor independiente. Esto no certifica todavía
+ejecución NT4/386, fallos, sincronización global o integración. La ruta de éxito
+CompareExchange64 conservó dos UNKNOWN por timeout del solver. Un método nuevo
+por 48 bytes de regiones disjuntas y un lema independiente de direcciones cerró
+los tres caminos normales, sin borrar esos UNKNOWN. El supuesto inicial de retorno EAX en
+SListPush era incorrecto y se corrigió, preservando SAT y el fallo del oráculo.
+
+El observador agregado pasó fixtures host y control ROM: 17 registros iguales
+a la referencia. La auditoría estática
+terminó normalmente: 642 módulos PE x86, 270 exportaciones relacionadas y 1385
+sitios de instrucciones posteriores al 386 candidatos del decodificador estático.
+El censo no equivale a ejecución dinámica. El lock propio quedó liberado.
+El preflight detectó otro 86Box (PID 3664) y evitó iniciar mientras estuvo
+ocupado. Después quedó libre sin detenerlo y se ejecutó la primera cohorte.
+Terminó con seis fases OS completas y un error del arnés: WaitAll retornó3,
+dentro del rango de éxito documentado; el arnés exigía0. Sus 26 filas y delta
+de 877540 bytes están preservados y reconstruidos/verificados. No se atribuye
+ese falso negativo a NT4 o Interlocked. No se alcanzó A/A ni se guardó historia.
+La cohorte r2 ejecuta sólo concurrencia y A/A pendientes, añade comprobaciones
+individuales de estado/exitcode de hilos y conserva el criterio temporal original.
+No repetir las seis fases OS completadas. La VM r2 usa el mismo juego privado
+y mantiene el coordinador. No iniciar otra hasta cerrar su delta.
+La primera captura registró 67537 entradas Compare64 nativo UP, 33327 PopSList,
+30460 PushSList y 30087 al detector añadido; incluye arranque y fases, no es tasa
+global representativa ni retorno de función certificado. Ocho eventos confirmaron
+las cuatro redirecciones de inicialización originales NT4.
+No inferir ausencia de procesos a partir de consultas PID limitadas por sandbox.
+
+Se verificaron los 275 artefactos del recibo del 9 de diciembre y el último delta
+v54 por reconstrucción SHA-256 completa/CRC; los discos ya coinciden. No se
+restauraron ni duplicaron. No se detectó un 86Box/QEMU activo al iniciar.
+Terminó la auditoría de exportaciones Interlocked y opcodes de los módulos
+exactos de la instalación privada; no instala una optimización ni ejecuta una VM.
+
+DDRAW deja de ser objetivo principal y conserva todas sus obligaciones pendientes,
+certificados y campañas fallidas. No hacer pruebas de Street Chaves en esta sesión.
+Las prioridades DDRAW que aparecen a continuación son el historial anterior,
+no la cola activa de esta sesión.
+
+Se leyó la nueva petición adjunta y el AGENTS.md vigente. El recibo R53 de 412
+artefactos y el último delta de discos se verificaron por hashes, CRC y
+reconstrucción completa; los discos de trabajo ya coinciden con el checkpoint,
+por lo que no se restauraron ni copiaron de nuevo. No se repitieron las pruebas
+aritméticas, funcionales o temporales aceptadas.
+
+Los artefactos nuevos se guardan en `performance-v54`. El contrato sigue siendo
+Performance-R53, sin modificar Strict ni la ISO v25. Terminaron cuatro cohortes:
+`native-contract-profile386-r1`, `native-caller-binding386-r1` y
+`api-one-site386-r1` y `api-second-site386-r1`. Sus deltas compactos tienen
+reconstrucción SHA-256 completa y CRC verificados. DDRAW.DLL sigue canónico.
+Ambos ensayos individuales terminaron con 384 muestras correctas por sitio y
+fallaron la precisión A/A. No queda una VM propia activa: PID propios ausentes,
+locks liberados. Último checkpoint: `api-second-site386-r1-compact-checkpoint.json`.
+Terminó la verificación final de referencias heredadas, del recibo R53 y de la ISO v25.
+No hay una variante de sistema admitida ni integrada.
+
+El perfil nativo verificó píxeles y padding en 24 Blt; ocho operaciones con clave
+de destino devolvieron DDERR_NOCOLORKEYHW. La conversión 32→24 devolvió E_NOTIMPL.
+La presentación no quedó verificada: 0/221 píxeles coincidentes, pese a BitBlt TRUE.
+Los 16 contadores registraron 36 instrucciones retiradas. Se seleccionaron sólo
+tres ventanas adicionales: 1B1B4 (8), 1B1C9 (8), 1B2A5 (2); sin ahorro certificado.
+
+Ocho observaciones enlazaron los sitios prioritarios con buffers, cabeceras y
+llamadores reales de Blt, manteniendo una referencia propia a la superficie.
+La copia HEL identificada copia una tabla de callbacks de datos, no instrucciones.
+Siguen abiertos los escritores completos de callbacks y consumidores necesarios.
+La revisión acotada nueva cerró el sufijo de ambos sitios y su único ayudante:
+193 instrucciones sin llamadas ni saltos indirectos. No demuestra ausencia global
+de alias de código ni cierra consumidores ajenos a ese sufijo.
+Las aplicaciones sólo accedieron a píxeles dentro de Lock/Unlock; no se alteraron
+protecciones de buffers del proveedor ni se extendió el préstamo tras Unlock.
+
+El ensayo COW individual de 1B14A produjo 384 muestras de la API pública, con 1B17C
+original y todos los píxeles/padding correctos. NO pasó el criterio predeclarado:
+N=1024, mediana A−B 19,8557 ciclos, bootstrap95 [14,1592;132,7693], A/A absoluto
+p95 3639,2152 ciclos. El ruido supera el efecto y no hay ahorro API confirmado.
+Se conservan los extremos y no se repetirá para buscar una confirmación positiva.
+No equivale a admisión ni integración de sistema. El ahorro combinado histórico
+de 35,6876/36,2651 ciclos del componente interno permanece separado e intacto.
+
+La exclusión compartida `performance-v53/active-vm.lock` se adquiere antes de
+preparar discos; no lanzar otro NT4 ni editar el juego de trabajo mientras exista.
+La medición de frecuencia es diagnóstica, no temporal. Puede seleccionar como
+máximo tres candidatos adicionales, sin atribuir los 36 ciclos a cada sitio.
+Ver `performance-v54/resume-verification.json` y `native-profile-r2-predeclared.json`.
+
+Prioridad de admisión: 0x1B14A y 0x1B17C, individualmente. Siguen por cerrar la
+composición con el proveedor y los consumidores necesarios de código dentro de
+un dominio explícito. Una relación local o un censo de punteros no equivale a
+esa admisión. La integración y estabilidad de una imagen optimizada son etapas condicionales.
+Street Chaves en NT4 no es objetivo; se conserva la evidencia de IDirectDraw4.
+
+El segundo sitio produjo mediana A−B 16.0826 ciclos en
+N=1024, A/A p95 368.1235; no hay ahorro API confirmado para ninguno.
+Informe nuevo: `performance-v54/INFORME-CONTINUACION-DDRAW-20261209-ES.md`.
+La primera admisión/integración sigue pendiente por los consumidores, callbacks
+y recuperación nativa que constan en las evaluaciones individuales r2.
+
+## Punto de reanudación verificado
+
+- Perfil **Performance-R53 separado autorizado** en `performance-v53/contract-adoption.json`.
+  La autorización del perfil no admite automáticamente ningún parche.
+- Checkpoint `DDRAW-function-debug386-r1`: delta de 779473 bytes,
+  SHA-256 `afe3418b9c1dd59181d2a532b9f3947b583502f74b62371bb09b83c9fd3fcdf3`;
+  recibo con reconstrucción completa y CRC verificados. Se comprobará de nuevo
+  antes de cualquier restauración.
+- `DDRAW-function-debug386-r1-analysis.json`: nueve llamadas, nueve breakpoints,
+  dieciocho pasos y cuatro fallos recuperados; píxeles, padding y contextos
+  excepcionales equivalentes sobre memoria VirtualAlloc propia. Alcance: función
+  interna; no certifica recuperación sobre buffers de superficies del proveedor.
+- `DDRAW-external-debug-analysis.json`: tres pares de API con píxeles iguales,
+  seis breakpoints y doce pasos sobre superficies reales. La protección del buffer
+  del proveedor falló con error 87; se conserva ese resultado negativo.
+
+## Trabajo encontrado en curso
+
+La cohorte `DDRAW-function-timing386-r1` terminó sin errores. Su delta cerrado
+de 806988 bytes quedó reconstruido y verificado antes de reutilizar el único juego
+de discos `performance-v53/DDRAW-debug386-r1/vm` para
+`DDRAW-function-timing386-r2`, ya terminada sin errores. Consultar el lock y su
+proceso antes de iniciar cualquier VM o editar esos discos.
+
+Esta cohorte prueba el paso a paso en RVA 1B14A y mide la **variante combinada**
+1B14A + 1B17C; sus tiempos no demostrarían por sí solos el beneficio de 1B17C aislado.
+La prueba aritmética adicional está en `DDRAW-extra-1B14A-proof.json`.
+
+La primera cohorte cerró nueve breakpoints, 27 pasos y cuatro recuperaciones con
+contextos exactos, píxeles y padding iguales. Se conservaron las 576 muestras.
+En el caso primario, la mediana A−B fue 35.5372 ciclos/modelo/llamada, límite inferior
+bootstrap95 de 20.1503 y A/A absoluto p95 de 7.5461. Sólo 7/8 grupos (87.5 %) fueron
+positivos; por ello **no pasó el criterio predeclarado de al menos 90 %**, aunque
+los otros tres criterios sí pasaron. El segundo arranque no borra ese resultado.
+
+El analizador temporal heredado confundía el campo de fase de un evento kind-20
+con su dirección de código. Se corrigió para leer el campo 6; no se repitió el
+experimento ni se modificaron sus journals. El análisis temporal se publicó en
+`DDRAW-function-timing386-r1-timing-analysis.json`, conservando separado el análisis
+funcional previo. El recibo `DDRAW-analysis-parser-correction.json` documenta la
+corrección y los eventos originales permiten comprobarla.
+
+La segunda cohorte cerró otras 576 muestras. Su caso primario dio mediana
+35.8237 ciclos y 8/8 grupos positivos; el A/A absoluto
+p95 fue 130.7559 ciclos, por encima de la mitad del ahorro. También falló su
+criterio de precisión. `DDRAW-two-boot-timing-decision.json` conserva ambas cohortes
+y 1152 muestras: **la campaña piloto no confirmó ahorro bajo su protocolo**.
+
+El otro chat dejó preparado `DDRAW-concurrency-lab-r1`. Ya se ejecutó como
+`DDRAW-concurrency386-r1`: pasaron 432 Blt de API pública, tres variantes, dos hilos,
+seis superficies independientes por variante, todos sus píxeles y padding,
+retenciones de referencia y joins anteriores a Release. No se probaron todos los
+interleavings ni el acceso simultáneo de dos propietarios a una misma superficie.
+Su checkpoint de 839644 bytes quedó reconstruido y verificado.
+
+## Campaña de precisión actual
+
+Las cohortes **`DDRAW-function-precision386-r1`** y
+**`DDRAW-function-precision386-r2`** terminaron sobre el mismo único juego de
+discos privado, guardando su delta antes de cada reutilización. Protocolo independiente:
+`DDRAW-function-precision-predeclared.json`. El piloto fallido se conserva íntegro.
+Se aumentaron bloques a 4096 y 16384 llamadas y grupos a ocho por orden, con el
+caso primario fijado en 16384 antes de mirar sus resultados. Se eleva solamente
+la prioridad del proceso/hilo invitado a HIGH/HIGHEST, restaurándola al terminar;
+la prioridad del host no cambia. Los cuatro umbrales de aceptación se conservan.
+Se requieren dos arranques independientes, 384 muestras cada uno, sin excluir
+outliers. Se reutilizan las pruebas funcionales, TF y recuperación ya aprobadas;
+no se repiten sólo por este cambio de método temporal.
+
+El primer arranque de precisión cerró sus 384 muestras y pasó el caso principal
+de 16384 llamadas: mediana 35.6876 ciclos, 15/16 grupos positivos y A/A absoluto
+p95 de 14.0804 ciclos. El caso secundario de 4096 no pasó su control A/A y también
+se conserva. El segundo cerró otras 384 muestras: mediana principal 36.2651
+ciclos, 16/16 grupos positivos y A/A absoluto p95 de 9.6925. Ambos arranques
+pasaron los cuatro criterios del caso principal. La mejora queda confirmada
+únicamente para el dominio de componente y prioridad descrito por el protocolo.
+
+Último checkpoint de discos:
+`DDRAW-function-precision386-r2-compact-checkpoint.json` (delta de 865126 bytes).
+Los resultados completos de cada cohorte se analizaron y guardaron antes de volver
+a reutilizar esos discos. No queda una VM propia activa.
+
+Mientras se esperaba se auditó sólo la misma función, sin ampliar una imagen:
+32 multiplicaciones por tres, 16 ventanas con equivalencia aritmética local y
+16 diferidas. Se reutilizó el certificado anterior cuando los bytes coincidían
+y se resolvieron únicamente consultas nuevas. Las catorce ventanas adicionales
+a las dos probadas siguen sin cobertura dinámica, admisión o instalación.
+
+## Cola de cierre y condición de integración
+
+1. Conservar las dos campañas temporales y todos sus outliers; la precisión bajo
+   prioridad alta no cambia el resultado fallido del piloto.
+2. Conservar los certificados de depuración y aritmética local y mantener separado
+   el resultado del componente de un futuro resultado temporal de API completa.
+3. Cerrar propiedad/vida útil, sincronización/concurrencia y consumidores necesarios
+   en un dominio de admisión explícito. Un UNKNOWN dentro del dominio bloquea admisión.
+4. Emitir decisión de admisión por variante, con sus evidencias y obligaciones abiertas.
+5. Sólo si queda admitida una variante: integrar una optimización en la copia privada,
+   verificar diferencias PE/bytes cargados, A/B de API y estabilidad, apagado/reinicio
+   nativos y persistencia. No crear ISO ni tocar discos maestros.
+
+**Estado: no hay parche DDRAW admitido o integrado; no se afirma mejora de NT4.**
+
+## Cierre verificado de la continuación del 2026-12-08
+
+Ambos arranques de precisión terminaron y se analizaron. El ahorro quedó confirmado para el dominio de componente predeclarado.
+La concurrencia de API pasó 432 Blt. Quedaron 16 ventanas con prueba aritmética
+local (dos con validación dinámica) y 16 diferidas. El piloto fallido se conserva.
+No hay nueva admisión o instalación de sistema, ni una ISO promovida.
+
+Último checkpoint: `DDRAW-function-precision386-r2-compact-checkpoint.json`.
+Estado de ejecución: no queda una VM propia activa; consultar siempre el lock y
+su proceso antes de reanudar. Informe: `performance-v53/INFORME-CONTINUACION-DDRAW-20261208-ES.md`.
+Recibo: `performance-v53/DDRAW-CONTINUATION-20261208-RECEIPT.json`. Próximo trabajo: contratos de consumidores
+y llamadores para los dos sitios; luego las catorce ventanas estáticas pendientes,
+sin saltar sus obligaciones de datos, flags, depuración y recuperación.
+
+## Checkpoint v55 después de la segunda cohorte
+
+R2 terminó normalmente: 365 filas, ocho historias con todos los retornos linealizables, 32 comprobaciones individuales de hilos y 192 controles A/A. La precisión falló en N64/1024/4096: p95 absoluto 8.5774/41.4137/14.8887 ciclos frente al umbral predeclarado de1. CAS completo mediano1046.1743 ciclos en N4096, sin ahorro de candidato confirmado. No repetir esta cohorte para buscar aprobación; cambiar de componente/instrumental si hace falta medir efectos pequeños. Delta r2 de875928 bytes reconstruido y verificado; cuatro módulos NTOSKRNL/KERNEL32/NTDLL/HAL sin cambios. No queda una VM propia activa. Último checkpoint válido de discos: performance-v55/system-route-profile386-r2-compact-checkpoint.json. Continúa sesión hasta07:23:20UTC.
+
+
+## Componentes activos: beneficio acotado y negativos de depuración
+
+ROM privada sin discos completó1152 muestras PIT con controles A/A-B/B y reloj contrastado. Cache positivo del detector: ahorro60.0007 ciclos enN4096; cache frío penaliza33.9985. AddLarge sin recarga redundante: ahorro3.9981 ciclos y3 bytes. Ambos tienen relación normal demostrada, pero watchpoints386 cambian los eventos #DB: cache0/1 y argumentoAddLarge2/1 original/candidato. Sustituciones incondicionales rechazadas; no hay integración. Se prepara observador que mide estado real del cache y caminos de Compare64 antes de atribuir beneficios acumulados o proponer disposición de ramas. Informe intermedio: performance-v55/HALLAZGOS-INTERLOCKED-ACTIVOS-ES.md. Un nuevo86Box ajeno PID26032 impidió el control ROM del observador revisado; no se inició ni detuvo otra VM. Continúa trabajo offline autorizado.
+
+
+## Predicados y selección real cerrados
+
+La cohorte branch-route-profile386-r1 terminó y guardó delta872079 bytes verificado. Cache: arranque/sin etiqueta12382 fríos y14315 positivos (53.62%); fase9:267 positivos; fase10:3 positivos. Cero rechazados/otros/no-legibles. Compare64 tuvo65448 entradas, comparaciones bajas/altas, stores de éxito y retornos; cero mismatch/fallos observados. No construir disposición de fallos frecuentes. Cinco Interlocked escalares saltan en RAM directamente al cuerpo compatible por adaptación v25; prefijos de guardar/restaurar/selección del disco están fuera del camino normal y se descartan como objetivo. PrepareWrite200703 entradas,200702 salidas calientes, una activación v25, cero llamadas directas MM y dos lecturas fault-in. El propio activador restauró el epílogo residente. NTDLL:54724 LOCK INC,52966 LOCK DEC finales,1815 recursivos,84 intentos CMPXCHG TryEnter; rama spin CMPXCHG no observada. No extrapolar ausencia global.
+
+La entrada QSI real apunta a otro fast-CAS existente enFA080, idéntico al prototipo conservado y RAM. El contador previo F9D40 mide sólo fallback completo (1), no todos los CAS. Ambos productores de cache mantienen los guardas; ninguna ruta nueva fue instalada por v55. Se preparan sondas de fast/commit/retorno/fallback para resolver su frecuencia antes de optimizarla. Último delta: performance-v55/branch-route-profile386-r1-compact-checkpoint.json. No hay VM propia activa en este checkpoint.
+
+
+## Checkpoint de memoria y cohorte censurada
+
+La cohorte de600000ms quedó censurada por el watchdog heredado240000ms del NT4PERF.DLL original del banco; hash del padre confirmado. Se preservaron RAM/agregados/traza, resultado negativo sin journal completo y delta872727 bytes reconstruido/CRC. No fue un bugcheck ni una atribución de fallo a Interlocked. R2 conserva ese watchdog y reduce inactividad a120000ms, añade journal parcial inicial y espejos del intervalo. Existe un único coordinador wait_for_selected_routes_r2_v55.py (sesión72481); espera al emulador ajeno sin lock ni preparación y arrancará una vez, hasta06:58:20UTC como máximo. Consultar selected-route-steady386-r2-resource-wait.json. No iniciar otro emulador ni duplicar el coordinador mientras esté WAITING/STARTING/RUNNING.
+
+MmSizeOfMdl normal cubre ahora todo ULONG: prueba positiva previa reutilizada y dominios cero/alto añadidos. Longitud cero devuelve0x40001c/0x400020 según alineación; sólo SizeWORD reduce eso a28/32. IoAllocateMdl impone16376 páginas máximo ylookaside fijo23 páginas/120bytes; el origen y los límites NT4 son propios. IoFreeMdl no llama directamente aMmUnlockPages; se encontró un bloque de limpieza parcial deMmProbeAndLockPages, sin cerrar todo SEH. Conteos679alloc/free y416lock/unlock no prueban generaciones por objeto.
+
+MmCreateMdl preasignado tiene relación normal compuesta con todos los GPR,FLAGS ymemoria, más384 estados Unicorn. Quedaron intactos8bytes de cabecera que no inicializa. Se conservó el modelo inicial dePC relativo como NO cualificado para pila física; revisión r2 usaVA0x8011fd92 delCALL y la confirmó el oráculo. CPU/fallos/depuración/capacidadPFN/vida útil siguen separados. Sin parche nuevo admitido ointegrado.
+
+
+## v55: reposo y CAS rápido medidos; cierre de contratos en curso
+
+selected-route-steady386-r2 terminó normalmente. El coordinador72481 quedó cerrado;
+no hay una VM NT4 propia activa. Último delta válido873128bytes, reconstrucción
+SHA256 completa y CRC ZIP verificados. Cache durante120.006s:59entradas positivas,
+0.491642/s; cota de ahorro aislado29.4989ciclos/s, no ahorro integrado.
+CAS:953commits rápidos,1respaldo completo,169consultas QSI públicas. Compare64:
+65356éxitos y0mismatch observados. No repetir esta cohorte aceptada.
+
+Ocho familias con relación normal,1504estados de oráculo. El contrato preasignado
+MDL r2 usa VA real delCALL; el modelo relativo previo se conserva no cualificado.
+Ningún parche admitido/integrado. El observador distingue ausencia deabrt yretiro:
+una entrega síncrona de#UD puede acabar sinabrt. No llamar nativo alCMPXCHG asistido.
+
+Una ROM privada de diez fallos de datos usa copias nativas y no toca discos NT4;
+queda fuera del contrato de datos residentes. Su primer preflight encontró un
+86Box ajenoPID18476. Sólo existe un nuevo waiter75565, hasta07:05UTC, sin detener
+ni modificar ese emulador. Consultar native-fault-frontiers386-r1-resource-wait.json.
+Sesión original continúa hasta07:23:20UTC. Informe yNEXT-ACTIONS actualizados.
+
+## v55: cierre de rangos completos y rechazo de LEA
+
+La revisión native-complete-CFG-extents-r3.json deriva los límites desde instrucciones completas: Pop17, Push15, Compare64 50, AddLarge49, Inc/Dec10 bytes. Corrige el rango previo de Push14, que omitía el último cero de RET imm16. Fuente/disco/RAM y ROM privada completos coinciden. Los contratos normales ya decodificaban RET completo; no se repitieron pruebas aceptadas.
+
+Se rechazó SUB ESP,8→LEA ESP,[ESP-8] por contraejemplos de flags y memoria residual pese a igualdad de GPR. Ledger de162PCs por fase/CPL: Pop32626, Push29823, Compare64 65356, AddLarge5892; Exfi386Inc/Dec0 observados. admission-ledger.json distingue ocho familias normales, seis decisiones focalizadas y cero nuevas admisiones. Cápsula metodológica final disponible con recibo, sin transferir binarios ni layouts.
+
+## v55: cierre offline de obligaciones activas
+
+La ROM adicional no inició antes de07:05:08UTC porque86Box ajeno seguía activo; el waiter75565 terminó y no quedan trabajos propios. native-fault-ROM-not-executed.json conserva ese resultado no ejecutado. PrepareWrite-PFN-liveness.json recorre33estados: tres comparaciones, decisiones unsigned equivalentes y EAX sobrescrito antes de llamadas externas; flags de rechazo aún llegan a excepción. El catálogo arquitectónico liga57sitios de acceso/privilegio de seis funciones, distingue SS/DS y no afirma recuperación deCPU ejecutada. Informe actualizado, referencias locales verificadas; próxima obligación: sellado de integridad y recibo al completar el plazo original.
+
+## Cierre definitivo v55 por plazo de cinco horas
+
+2026-12-10T07:23:34.893925+00:00 UTC. La ROM adicional de fallos no se ejecutó: estado NOT_STARTED_RESOURCE_WINDOW_CLOSED. El recurso permaneció ocupado hasta cerrar su ventana. No se detuvo ningún emulador ajeno; la prueba queda pendiente y no aporta una garantía de recuperación.
+
+Sin VM NT4 propia ni coordinador activo. Último delta válido selected-route-steady386-r2,873128bytes; no restaurar con preparador v54. Ocho familias normales, siete decisiones focalizadas,1504estados de oráculo, cero admisiones o integración nuevas. Reporte: performance-v55/INFORME-INTERLOCKED-SISTEMA-386-20261210-ES.md. Reanudar sólo con nueva autorización; pendientes concretos en NEXT-ACTIONS.md y ledger r2.
+
+## Nueva sesión v56 autorizada
+
+Inicio11:40:35UTC, plazo16:40:35UTC; cierre de experimentos16:20:35UTC. Se retoma v55 sin modificar sus ejecutores ni sus resultados. Verificación de recibos/delta pendiente antes de usar WORK. Instrucciones globales y Descargas leídas.
+
+## v56: primer checkpoint científico
+
+Padre verificado:1006hashes,656blobsCAS,delta completo yCRC; WORK coincide. Un único waiter64786/PID21992 espera emulador ajenoPID24008, sin mutarlo. Cinco leyes/negativos FLAGS ycuatro ventanas nativas ligadas: IF impide LAHF/SAHF directo. AddLargeStatistic normal cerrado,512oráculos nuevos; no lectura64atómica inferida. Variante de máscaraPFN16 conserva EAX exacto y todas las flags trasCMP; SF/ZF intermedias difieren, registradas. Nuevo banco1152muestras preparado, aún no medido. Cero integración; plazo16:40:35UTC.
+
+## v56: controles preparados, integración no admitida
+
+1536estados Unicorn nuevos cualifican bytes del bancoPFN/FLAGS. PFN AND16+CMP conserva estado normal completo; LAHF/SAHF sólo cinco flags, con diferencias OF y memoria residual preservadas; PUSHF16 también cambia residuo. MediciónPIT aún no ejecutada. Variantes originales conservan decisiones y contraejemplos; conjuntoILPelegible vacío, sin coeficientes inventados. No hay parche admitido. Waiter64786 sigue siendo el único coordinador.
+
+## v56: contratos NTDLL y orden de publicación
+
+RtlLeave fast/recursivo cerrado mediante36celdas e inyectividad;512oráculos. Ambas ramas reducenLockCount, flags finales deLOCKDEC conCF0. Primera formulación de arrays inconclusa preservada sin repetirla. RtlEnter libre/recursivo conSpinCount0 yFS=TEB cerrado por52celdas;512oráculos, AFfinal indefinida excluida. Primer oráculo falló porSS de16bits implícito trasGDTR: diagnóstico registraRET leyendo0x800; r2 configuraCS/SS/DS/ES planos32bits yFS TEB, pasó. BinariosNTDLLsin cambios. Modelo dehandoff20órdenes correctos;2contraejemplos reordenandoOwnerstore y16al perderatomicidadRMW. No prueba universal ni composición deWait/Wake/vidaútil/fallos/debug.3072casos deentrada independientes nuevos v56 en total. Waiter64786/PID21992 sigueúnico, sin iniciar aún.
+
+## v56: control CPU de fallos cerrado y nueva cola única
+
+ROM ejecutada13:05UTC:10casos completos enAm386DX40. Primer análisis tuvo4diferencias sólo enDWORDalto no inicializado entrecasos; oráculo r2propaga estadoesperado entrecasos sin sembrarlo desde resultadosmedidos, añadecomparaciónprefallo y mantiene8bytes:10sin discrepancias. Sin repetirCPU. RMWreportaerror0clasedelectura: observación delmodelo, no certificaciónfísica.
+
+Cinco trabajadores kernel despuésdePrepareWrite cerrados con52bytes de regiones, flags deentrada separadasdelasvivas y todosGPR/memoriaresidual;1280oráculos. CASkernelfallo lee2veces ynoescribe target; documentado separado deCASprivado. MáscaraPFN16 tiene contraejemploNMI deSF/ZF guardadas enpila pese a convergencia trasCMP; no admitida. LAHF/SETO/ADD/SAHF conserva6aritméticas siAXdisponible, pero cambiaresiduopila;512oráculos. BancoPITpreferido r2de1536muestras/4hipótesis aúnpendiente. No correrelr1nuncaejecutado.
+
+PerfilOSpreferido sync-desktop-lab-r2/V56S2.BIN,16CSprivados,4hilos,ventana/timer y80capturasInterlocked. Capturadorcompilado cualificado5casos conregistrosalterados; primerfixturefallóunmappedfetch, diagnósticoconhooks pasó y r2usaUc fresco porcaso; causaespecífica deUnicornno afirmada. Veranálisisr2. Un únicocoordinadorCPU followups86403 esperaPID13168paraPITy luegoOS. Estadoen cpu-followups-resource-wait.json; no duplicarlo. RunnerOS run_guest_r2_v56.py verificaWORKcontraultimodelta antesdepreparar; usaobservadorycalificacionesv55sinrepetirlas. Cero integración. Plazov5616:40:35UTC, cerrarensayos16:20:35.
+
+
+## v56: PrepareWrite rápido residente, cuatro ramas normales
+Contrato r5: quince leyes de inyectividad por pares reutilizadas por hash/AST, cuatro caminos usuario/kernel × PFN bajo/alto. Ocho GPR, FLAGS definidas, retorno y248bytes declarados completos; búfer temporal128bytes, no MDL. Oráculo nuevo256casos: pila4KB, contexto4KB y metadatos PDE/PTE, DF inicial0/1. Total lógico nuevo5120entradas; cinco capturas artificiales adicionales separadas. Dominio: una página, ancho1..4, presente/escribible, permisos válidos, regiones disjuntas, IF0; no se certifican paging/fallos/COW/SEH/NMI/DMA/MP/vida útil/depuración. UNKNOWN y errores de instrumental conservados en PrepareWrite/attempt-history.json. Sin candidato admitido. Coordinador86403 sigue siendo único; consultar su estado antes de lanzar.
+
+
+## v56: composición de las cinco funciones escalares completas
+Desde cada exportación seleccionada residente se prueba el prefijo, se descarga la precondición del PrepareWrite rápido ya demostrado, y se prueba el trabajador hastaRET. Cobertura de las cuatro ramas del lema comprobada. Marcos/destino/metadata disjuntos, destino alineado4, páginas presentes escribibles y rangoESP conservador80010100h..FFFE0000h. Fuera de ese dominio no se reclama equivalencia. Oráculo nuevo1280casos ejecuta los bytes residentes reales, con pila4KB completa y ambas ramas de permisos. Exchange conserva su lectura previa aCLI y tiene2lecturas del destino; CAS fallido2lecturas/0escrituras. Total lógico nuevo6400entradas, más5fixtures de captura y1par adversarial separados. AddLargeStatistic:6historias de instrucciones serializadas conservan la suma completa bajoCF por contexto; lector partido negativo y56/70intercalados de mitadesRMW MP negativos. No sustituyen los210/252negativos anteriores. AddLarge candidato existente: editar el argumento tras su primera lectura produce memoriaA/B=0/1 frente1/77, con retornoGPR/FLAGS igual; prueba de intervención abstracta, no entrega#DB nativa. Sin admisión nueva ni integración. PRINCIPIOS-ARQUITECTONICOS-ES.md documenta traslado exclusivo de métodos.
+
+
+## v56: alias de Compare64 y trabajador real de NTDLL TryEnter
+Compare64 añade cuatro particiones de punteros iguales a las ocho familias previas: target=desired, target=comparand, desired=comparand, todosiguales. Se conserva alineación8 y se prueba memoria física única;512casos nuevos verifican pila y snapshots antes deCLI, con escrituras bajoIF0. TryEnter originalNTDLL7708..7754 coincide en disco/original/RAM de7procesos presentes;7ventanas del asistente kernel coinciden disco/RAM. Ruta condicional deCS1B:40B03→F5670→F2B40→F2800→DBE40→EA31D→EA981→EAAA1→3F844, sólo tras guardas pertinentes. Las84tentativas v55 en7716 no se convierten en frecuencia medida de commitsEAAA1: esos sitios no estaban sondeados. El primer trabajador formal/oráculo256 usaba ESP separado deEBP y excluía el marco real; resultados válidos sólo para ese fragmento, conservados. Auditoría del prólogo40AAF/40AE5/40AF5 y revisiónr2: ESP=EBP, IF0/DF0, scratchEBP-4 y framehasta+78;2caminos normales y256casos nuevos con página unificada. Se conservan todos los bits noaritméticos deFLAGS guardadas, incluidoRF/TF como imagen; EIP+5, EAXantiguo. Fallo:2lecturas/0escrituras de destino. No se prueba aún retorno común/IRET ni COW/fallos/depuración/vidaútil. Total7424entradas lógicas nuevas, ámbitos separados, más5fixtures y1par adversarial. Errata de metadatos: campo antiguo accepted_tests_not_replayed era demasiado amplio;15consultas formales se repitieron accidentalmenteuna vez, sin replayCPU/PIT/OS. Ninguna admisión o integración; el coordinador86403 mantiene su cola original y espera al86Boxajeno.
+
+
+## v56: PIT completo, perfil Windows mixto y siguiente banco independiente
+PIT1536muestras completo, fuente/modelo/reloj/checksums y criterios intactos. Ahorro aN4096: AND16−2.001116ciclos/+1byte; LAHF5+2.999628ciclos/0bytes; PUSHF16−4.002232ciclos/−2bytes; LAHF6−2.999628ciclos/−5bytes. SóloLAHF5 pasa beneficio de componente; AH/OF/IF/pila/depuración impiden admisión automática en las ventanas activas. Archivos FLAGS-PIT-r2/compact-summary.json yRESULTADOS-ES.md. Coordinador86403 terminó ambos trabajos14:10:01UTC. Perfil sync-desktop386-r2:16contenciones,4hilos×64 y80capturasAPI pasan, FLAGSsin diferencias; timer15, Paints0, Jerrors1. Resultado funcional globalFALSO yfinal43B0BAD0; no se aprueba escritorio/estabilidad. Eventos:39CreateEvent,39publicacionesCAS,26Wait/26Wake/26SetEvent, cero cierres perdedores/fallosobservados en esta cohorte. Delta cerrado y reconstruidoCRC/SHA; post-sync-profile-integrity verifica4módulos intactos,2referencias protegidas y400referenciasSMT. Retorno común nativo sinAPC/debug hastaIRETD: registros/selectores/memoria explícita demostrados;256casos nuevos,128incluyen trabajadorTry real. Descriptores válidos yaaccedidos asumidos, memoriaGDTcomprobada enfixture; transiciónIRET noejecutada. Total lógico7680entradas, ámbitosseparados. Nuevo Try-assist386-r1 preparado:32CSpropias/96llamadas,185sondas, sin repetir banco previo ni escritorio. Planr1 no se ejecutó por prerrequisito global no cumplido; planr2 independiente preserva negativo y exige integridad/subgrupos aprobados. Único coordinador nuevo sesión20029, run_try_followup_v56.py; espera86Box14480ajeno, no lo altera. EstadoTry-assist386-r1-resource-wait.json. Ningún candidato nuevo admitido, ningunaISO promovida.
+
+
+## v56: política de guardas y propuesta LEA del contexto
+PrepareWrite adaptado:29caminos de clasificación, cobertura y no escrituras demostrados;680casos nuevos con PDE/PTE/permiso/PFN/probe-límite. Resultados:12validados,488rechazos,144necesitanresolverausencia,36necesitanresolverlectura. No se simulan nise certifican traduccioneshardware o éxitoMM/COW. Nueva ventana realmente ubicada trasREP STOSD32, RVA F2C6B: LEA EDI,[EBP-90h]6B frenteLEA EDI,[EDI-80h]3B, bajoEDI=EBP-10h. Igualdad de8GPR/FLAGS/memoria/retorno normal y enlace REPmod32 demostrados,512casos. Contraejemplo por ediciónEDI conservado; noadmisión. PITnuevo384muestras preparado, wrappers64casos; no se haejecutado, no cuantificar ciclos. No confundir conSUBESP→LEA rechazado. Diagnóstico de pintura independiente r2 preparado, dosventanas con señales WM_PAINT/BeginPaint/clip/UpdateWindow/GetDC/píxel; noVM ni coordinadoradicional. Primercompilador rechazó_memset porZeroMemory, conservado; r2usaWNDCLASSestático BSS, sinCRTniimports noverificados. Total lógico8936entradas nuevas en ámbitos separados, más5fixtures y1paradversarial. CoordinadorTry20029espera86Box14480ajeno. Prioridad siguiente: trabajadorfastCAS privado realmenteactivo953commitsv55 yestadoFLAGS/retorno del servicio.
+
+
+## v56: servicio rápido privado, rechazo PFN y TryEnter medido
+Servicio privadoFA080 de346B ypuenteK32 ligados disco/RAM en2cohortes. Cuatro caminos normales completos aRET16,512casos; FLAGSdeentrada delkernel restauradas, FLAGSusuario sóloCFborrado, comparación temporal separada. SufijoK32fast5C13F..RET12: matemático completo y512casos;133salidas devuelvenCF1público aunque se entróconCF0atendido, porCMPComparand−old. Las80capturasWindows previas también conservanbitsnoaritméticosPUSHFD=202h. Nueva variante sólofragmento340B eliminaAND EDX,FFFFF000h enFA17E;6bytespotenciales, saltos mapeados, anclaCALLanterior estable. Cuatro caminos válidos y512casos pasan. Nuevo dominio PFNrechazado: una ruta compartida porVGA/>=32MiB llegaF9F60 conregistros/FLAGS/pila/marco/destino conservados enambasversiones;256paresbyte. No se ejecutó ni simuló éxito delrespaldo nativo. ComponentePITPFN calificado256casos y6consultas; planpreferido native-math-PIT-r2 suma768muestrasnuevas conLEA, sin repetir1152/1536aceptadas ni384noejecutadas. Todo siguefuera deadmisión; ciclos nuevos aúnpendientes. Try terminó14:59:05UTC,32CS/96llamadasexplícitas correctas. Fase24:128tentativasCMP/guardas/trabajadores/avancesEIP/transferenciasretorno,64éxitos/64fallos, retornosfree64/other32/recursive32. Sonconteosdefaseconllamadasinternas/fondo, noemparejamiento96a128. DeltaTry cerradoyverificado. Únicocoordinadoractual sesión66126 run_final_followups_v56.py: PIT768→perfilventanasCAS1024llamadas→diagnósticopinturaR3. Espera86Box14060ajeno. No se ejecutaron planesgráficosr1/r2; r3inicializaRECTantesdeAPIs ycalificóimportssinCRT. Total lógico10984entradas nuevas porámbito, más5fixtures y1paradversarial. Ningúncandidatoadmitido/integrado; máscaras/permisos de validación no debilitados por una clasificación equivalente.
+
+
+## v56: trazas explícitas y límite arquitectónico de la máscaraPFN
+Cuatro pares normales y un rechazo conservan orden, anchura, dirección lineal y valor de accesos de datos explícitos bajo mapeoPC. Prefijo público/desconocido conserva estado y cuatro eventos hasta588C2;128pares nuevos, cuerpo nativo no simulado. Total11112entradas lógicas porámbito,5fixtures y2pares adversariales separados. NMIabstracta dejaFLAGSresiduales87h frente83h en pila aunque retornoGPR/FLAGS/destino coincida; no entregaNMIhardware certificada ni admisión. MEMORY-MODEL-SCOPE-ES distingue byteslineales de alias físicos/pagewalk/COW/MMIO. Coordinador66126 sigueúnico esperando86Box14060; otros dos terminados. NEXT-ACTIONS ycola corregidos; instrucciones globales/Descargas/proyecto releídas sin cambios de contrato.
+
+
+## v56: segunda medición PIT, auxiliarLEA completo y XADD real
+PITnuevo768completo: LEAcompactaN4096ahorro0, puerta falsa; máscaraPFNprivadaahorro2.005208ciclos agregado, IC95[2.001116,3.001674], controlp95.004092, puerta componente verdadera. DesgloseexploratorioaltoPFNválidoronda4, otrosrondan2; no mezclaWindowsmedida ni rendimiento integrado. TotalPITnuevo2304,1152padreconservados. LEA auxiliar529→526Bcuatrocaminos completos normalesy256oráculos nuevos; cero beneficio temporal. Tres trabajadoresK32XADD activoscondicionalesEB739/EB880/EBC63 ligadosdisco/RAM2cohortes, relaciónnormalmarco realESP=EBPy768oráculos nuevos,1lectura/1escritura. Guardas/IRET/fallos no certificados. MDLcompone solicitudpositiva/capacidadencabezadohasta16376páginas; no propiedadreal; negativo120Bfuera23páginasconservado. Ledger12136entradasofflineporámbito,5fixturesy2paresadversariales. Ceroelegibles/admisiones/integración/bytesrecuperados. Coordinador66126ahoraejecutaCAS-window386-r1trascerrarPIT; no inspeccionardiscosmutablemientraslock.
+
+
+## v56: frecuencia directa CAS ya medida
+CAS-window386-r1 completado15:47:55UTC:1024llamadas privadas,512match/512mismatch, todascomprobacionespasan. Cadafase27/28: máscaraPFN512/resta512/CMPhigh512/commit512/retorno512,fallos0/bytemismatch0; CMPlow0 yLEA0. Fase0:LEA201365 yPFN855. Intervaloalto válido concuerda con loscaminos observados, sinPTEporhit ni extrapolación de ahorro completo. Delta789537bytes cerradoCRC/SHA, últimoWORKválidoahoraCAS-window386-r1. Coordinador66126esperapinturaR3sobre86Box7448ajeno, noalterado. Reporte enpreparación, plazo16:40:35UTC/cierredesde16:20:35.
+
+
+## v56: corrección del alcance NMI y cierre del último coordinador
+66126terminó16:00:36UTC: PIT768yCAS1024completos; paintR3NOT_STARTED_RESOURCE_WINDOW_CLOSED por86Box7448ajeno. Sinplazoampliado,nuevocoordinadorniVMpropia. ÚltimoWORKdeltaCAS789537Bverificado. AuditoríaNMI nueva2capturas: IDTvector2tipo5taskgate58→TSS8014B308→EIP801400EC, originalNT4/disco/RAMiguales; HalHandleNMI80012CF2. CFGHALnormal323BsinRET/terminal2E33,condicionesbugcheck/debugger. NegativosabstractosNMI misma-pila preservadosperoNOinstancianvector2real ni demuestran residuopila/retornoNMIdeNT4. DiferenciasEDX/FLAGSrequierencontinuidadTSS/consumidores; CPUhiddenTRyentrega/cambio/fallosno certificados. Revisar native-NMI/ALCANCE-Y-CORRECCION-ES.md antesdeusarcualquierconclusiónNMIanterior. Ningunaadmisión; quedan16mininvestigaciónofflineantesdelcierre20min.
+
+
+## v56: revisión de referencias y fronteras excepcionales
+Comprobaciónprevia8200referenciasSHA/1748archivos/0problemas,6160referenciasCAShistóricas; no solucionadorteoremas ni replayCPU/PIT/OS. Documentosde alcance/métodosversionadosr2concorrecciónNMI, originalesconhashesdelledgerconservados. #DB8014004C/#UD801406FC/#PF8014208C: tresinterruptgatesCS8 yventanas96Boriginal/disco/RAMiguales2capturas; noentrega/recuperacióncertificada. CeroVM/coordinadorpropiospendientes. Investigaciónofflinehasta16:20:35UTC, luegoselladode20min, plazo16:40:35.
+
+
+## v56: último checkpoint de investigación antes del cierre
+Resultadosactuales:12136entradasoffline porámbito,5fixtures/2paresabstractos separados,2304PITnuevos/1152reutilizados,10controlesCPUfallos,80capturasAPI/96Try/1024CASprivadas. Frecuencia máscara1024,LEA201365fase0/0faseCAS; LEA0ciclos, PFNalto~4componente,sinmedidaintegrada. VectorNMI2taskgate yHALnormalnoRETcorregidos; tresventanasentradaDB/UD/PForiginal/disco/RAMiguales. PinturaR3noejecutadaventanacerrada;perfilglobalPaints0siguefallido. Se preparanrecibo/verificaciónlinaje sinrestaurarWORK alpadre. Plazo16:40:35UTC, reservarcierre16:20:35UTC. Ceroelegibles/admisiones/integración/ISO.
+
+
+## v56: cierre reservado iniciado
+Desde16:20:35UTC no se inicianexperimentoscientíficos. Coordinadorescerrados ysalidasrecogidas;últimoWORKdeltaCAS789537B. Se verificanlinaje/CRC/SHA/módulos/presupuesto yse sellaelrecibofinalalagotarseventana16:40:35UTC.
+
+
+## v56: cierre verificado antes del sellado final
+Linajecompleto:1005artefactospadre inmutables,656CAS,3copiasexactasdecontinuidad,3flujosdeltareconstruidos igualesWORK. MódulosNTOSKRNL/K32/NTDLL/HALysusfuentesiguales,ISOv25/recibov54intactos,806referenciasSMT. Auditoría9127referencias/1778archivos/0problemas. Cota4.174.678.524Bde15GB, libres318.540.410.880Balcierredeintegridad. Ledgerfinal12136inputs/2304PITnuevos,0elegibles/0integración. Pinturaglobalfallo yR3noejecutadopreservados. Verificadorreadonlydelrecibo preparado; finalesperaalplazo16:40:35UTC. NoVM/coordinadorpropiosni trabajosfuturosprogramados.
+
+
+## v56: cierre definitivo por plazo autorizado
+2026-12-10T16:40:47.630857+00:00UTC. Cincohoras autorizadas agotadas;0admisiones/0integración/0ISO. 12136entradasoffline conámbitos,2304PITnuevos,1024CASprivadas pasan;sinmejoraintegrada. PFNcomponentealto~4ciclos,agregado~2.005;LEA0. NMIrealusa taskgate/TSS, negativosde misma-pila sóloabstractos;consumidores/fallos/lifetimependientes. Perfilglobalpintura fallido;diagnósticor3noejecutadoporventana. WORK coincide con deltaCAS789537B;4módulos/ISO protegidos intactos. NoVM/coordinadorpropiosni trabajo futuro. Informe/ledger/recibofinal enperformance-v56; reanudación requiere nuevaautorización yno sobrescribir divergencias.

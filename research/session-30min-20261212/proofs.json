@@ -1,0 +1,19 @@
+{
+  "status": [
+    "PROVED_NONVACUOUS",
+    "PROVED_NONVACUOUS",
+    "PROVED_NONVACUOUS",
+    "PROVED_NONVACUOUS"
+  ],
+  "solver": "5.4.1",
+  "guard": "a1efac256f829a3cf52f623ebcf9d8ab3a74f16d2c00f685577d16746a98bbb0",
+  "engine": "4db71b2ce3a9a6aa75863ee8f2e5b3737388e432e78aecdc88330f8a75d9d14f",
+  "hardware_exceptions": false,
+  "integrated": false,
+  "saved_EBX_and_return_PC_are_distinct_for_gap19": true,
+  "domain": "prefix before helper CALL, suffix from helper return with common memory; ordinary flat successful accesses. No claim on arbitrary aliases into changed helper spills.",
+  "gap5_prefix_reused": "f57381373e014f45fff1d15d4e72007908b046ab2fb260407579e6defcb8a042",
+  "tail_target_events": 6,
+  "one_private_write_eliminated": true,
+  "passed": true
+}

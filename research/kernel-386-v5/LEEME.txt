@@ -1,0 +1,11 @@
+Windows NT 4 para Am386 DX40, 387 y 32 MiB — versión experimental v5
+
+Añade las variantes CMPXCHG de NTDLL instalada en un solo procesador (RVA 768E y 7717). Conserva las 7 formas del CD, la emulación del kernel, el manejo nativo COW/paginación y los 62 casos NTFS.
+Pruebas semánticas y de restricciones: 2897 casos aprobados, ambos kernels.
+ISO: C:\Users\user\Downloads\Windows NT 4.0 - 386 kernel v5 experimental.iso
+SHA256: 1c41b299b42db6e751ffcd505588e70aaae684253ae65adc80a8f50af457ad8d
+Disco de prueba: vm/original-386/disk-386-v5.img
+El disco previo disk.img y la configuración previa se conservan.
+La segunda fase debe verificarse en 86Box; estas pruebas no garantizan una instalación completa.
+
+Prueba real: el shim v5 cargado coincide íntegramente con el binario construido. Supera el fallo CMPXCHG de SMSS, pero se detiene después con C0000135 al cargar winsrv. Segunda fase gráfica todavía pendiente.

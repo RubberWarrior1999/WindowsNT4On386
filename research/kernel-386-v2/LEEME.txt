@@ -1,0 +1,50 @@
+Parche experimental NT4 para Am386DX40 + 387, una CPU y 32 MiB
+
+ISO vigente: Windows NT 4.0 - 386 kernel v2c experimental.iso
+Las versiones v2 y v2b conservan intentos anteriores con integración
+incorrecta de la rutina añadida. No utilizarlas para la prueba final.
+
+Cambios:
+- Omitir la comprobación explícita de CPU 386 en NTOSKRNL.EXE y
+  NTKRNLMP.EXE, conservando la detección real del tipo de procesador.
+- Atender instrucciones XADD y CMPXCHG de 32 bits e INVLPG mediante
+  la entrada existente de instrucción ilegal (#UD) de cada kernel.
+- Verificar dirección y bytes originales de cada instrucción antes
+  de admitirla. Mantener registros y banderas mediante el marco NT.
+- Para accesos a memoria, admitir solo páginas de RAM presentes,
+  escribibles y de supervisor, dentro de 32 MiB; excluir vídeo y
+  accesos que atraviesan páginas. Una sola CPU, interrupciones
+  deshabilitadas durante la operación; sin soporte multiprocesador.
+- Conservar la rutina antes de las reubicaciones que SETUPLDR
+  excluye de la imagen cargada. Los bloques de reubicación siguen
+  teniendo exactamente las mismas entradas y direcciones de destino.
+- Mantener la imagen de arranque El Torito y el parche del instalador
+  anterior. Actualizar las dos rutas ISO9660/Joliet de cada kernel.
+
+Validación:
+1469 casos semánticos, comparados con las instrucciones originales
+en Unicorn; registros, memoria, banderas y rechazo de accesos no
+admitidos. 8 casos de la comprobación de CPU. Validación estructural
+de las reubicaciones y extracción de ambos kernels por ISO y Joliet.
+
+Alcance:
+Solo los dos kernels exactos de esta ISO. No incluye emulación de
+instrucciones en HAL, controladores o aplicaciones. El parche no
+establece por sí solo que la instalación completa o NT4 funcionen
+en un 386. El resultado de arranque real se registra por separado.
+
+Resultado real (86Box 5.2, Am386DX40 + 387 + 32 MiB):
+La revisión v2c supera el rechazo 0x5D / 0x386. La rutina está presente
+en RAM física 0x1E0300; las cabeceras y el código del kernel permanecen
+intactos. NT muestra su inicio normal y, más adelante, un pantallazo
+azul legible: STOP 0x00000071, argumentos 0, 0, 0, 0. El procesamiento
+de ese error ya puede ejecutar el XADD de KeBugCheckEx mediante el
+parche, sin la cascada 0x1E / instrucción ilegal que destruía la RAM.
+La instalación todavía no finaliza. La causa del nuevo STOP 0x71
+no se ha establecido; no atribuirlo a un componente sin otra prueba.
+
+Reproducción, desde Downloads:
+python nt4-386-audit/kernel_386_v2.py
+python nt4-386-audit/test_kernel_386_v2.py
+python nt4-386-audit/make_kernel_386_iso.py --before-reloc
+El generador de ISO rechaza sobrescribir un archivo existente.

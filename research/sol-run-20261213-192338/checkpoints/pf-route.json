@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-13T19:26:05.816548+00:00",
+  "files": {
+    "pagefault.json": "9570d7f2d0bf172733a8b5a510e9592743e16cfdc20080bc1ddc08aa565c2cc9",
+    "pagefault.py": "e0a953cfe752b18771d3bd4761a7203ed0e030c7308399022eeb6207a2575b99",
+    "queue.json": "f01186b57505e3ae57c787479aa1ffb23fa213fc188a6cac079e5f33ad10d588",
+    "session.json": "69dc75aa281afe3c3ea1f7dd912f36718c47ed044d4efd3c82ea629a56e3eaa9",
+    "session.py": "30116ac16e8cc177dafa5c3534d95d5581bee81763f3a9278b2373f7387504ee",
+    "parent/AGENTS.md": "0e6616d4c9b789959260cfbb0d8ad035483dd433b564e5a472ffc6d03b3b2f35",
+    "parent/CURRENT-STATE.md": "4f9fac91af3a77bc7188cea2de4b3387088f766cfcb67a6c5ef5e2ebce135553",
+    "parent/INTERRUPTIONS.md": "44d86687dd4f53b56d2714e727b7349004867b24813b7a393b6ba1f5a13ac49c"
+  },
+  "summary": "W1 page fault IF0 predicate bound to current resident bytes. Ordinary IF0 faults route toward bugcheck if special flags zero. Read pagefault.json before assuming recoverability."
+}

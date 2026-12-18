@@ -1,0 +1,5 @@
+LIBRARY ntoskrnl.exe
+EXPORTS
+ZwClose@4
+ZwCreateFile@44
+ZwWriteFile@36

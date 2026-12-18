@@ -1,0 +1,134 @@
+{
+  "script_sha256": "0e3cf8ab948365f30360f9dcb5ef6919dada6103934685e47d6f1b17c95e8e05",
+  "dispatch_report_sha256": "960770d76895de3fe85c366f0ab4374f8bf7f00c73f285046206c9f23a58875b",
+  "original_PE_sha256": "a17dfa3370fdfdc347a15d8903a901669aed41cd5b59c7e76986771d55f9a5b6",
+  "repacked_hypothetical_PE_sha256": "0aa4885984390e33b41562b003cab0c1873df196bae7b3de4fdfbb8a4298a2b0",
+  "table_sha256": "cab99049153cb3533517fbd82aab01e007995f9e8f7489d4c3edbb5c2f1977cd",
+  "same_PE_size": 1260272,
+  "table_bytes": 2736,
+  "change_count_in_table": 156,
+  "PE_bytes_changed": 158,
+  "PE_checksum_valid": true,
+  "all_LOCK_slots_unchanged": true,
+  "logical_order_identical_to_contiguous_model": true,
+  "templates_examined": 30,
+  "search_space": "All contiguous physical triples of eligible page counts {1,1,3} plus all six permutations of tail slots {1,1,4}. Minimize table-byte differences only within that family.",
+  "run": [
+    524288,
+    536576,
+    540672
+  ],
+  "tail": [
+    524288,
+    536576,
+    1212416
+  ],
+  "shifted": [
+    {
+      "page": 524288,
+      "old_header": 1213764,
+      "new_header": 1215996
+    },
+    {
+      "page": 536576,
+      "old_header": 1213800,
+      "new_header": 1216032
+    },
+    {
+      "page": 540672,
+      "old_header": 1213836,
+      "new_header": 1214136
+    },
+    {
+      "page": 798720,
+      "old_header": 1214136,
+      "new_header": 1213764
+    },
+    {
+      "page": 1212416,
+      "old_header": 1215996,
+      "new_header": 1216068
+    }
+  ],
+  "outside_raw_references_to_displaced_headers": [],
+  "trace": {
+    "original": [
+      {
+        "selector_EAX": 0,
+        "final_state": 2,
+        "executed_pages": 0,
+        "executed_records": 0,
+        "ordered_target_byte_writes": 0,
+        "ordered_writes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      },
+      {
+        "selector_EAX": 1,
+        "final_state": 1,
+        "executed_pages": 34,
+        "executed_records": 97,
+        "ordered_target_byte_writes": 294,
+        "ordered_writes_sha256": "8ee2772e92eb776f1e4f151786aa72b96a7f9d7dd369d6796d388e703fa25dac",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      }
+    ],
+    "contiguous": [
+      {
+        "selector_EAX": 0,
+        "final_state": 2,
+        "executed_pages": 0,
+        "executed_records": 0,
+        "ordered_target_byte_writes": 0,
+        "ordered_writes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      },
+      {
+        "selector_EAX": 1,
+        "final_state": 1,
+        "executed_pages": 34,
+        "executed_records": 97,
+        "ordered_target_byte_writes": 289,
+        "ordered_writes_sha256": "446f49b5b397f239f82672692fbde13ecddd07584841bd149fd165e6ed657974",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      }
+    ],
+    "repacked": [
+      {
+        "selector_EAX": 0,
+        "final_state": 2,
+        "executed_pages": 0,
+        "executed_records": 0,
+        "ordered_target_byte_writes": 0,
+        "ordered_writes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      },
+      {
+        "selector_EAX": 1,
+        "final_state": 1,
+        "executed_pages": 34,
+        "executed_records": 97,
+        "ordered_target_byte_writes": 289,
+        "ordered_writes_sha256": "446f49b5b397f239f82672692fbde13ecddd07584841bd149fd165e6ed657974",
+        "all_mapped_bytes_match_model": true,
+        "stack_balanced": true,
+        "termination_RVA": 1216379
+      }
+    ]
+  },
+  "unicorn": "2.1.4",
+  "limits": [
+    "Execution starts at TEST EAX,EAX after the CPU compatibility call and stops before final POPAD/POPFD. No actual detection or operating-system admission.",
+    "All original entry addresses, PE size, LOCK metadata, 34 groups and 97 initialization records preserved; 3 record targets differ in the model. Header locations may be nonmonotonic. External parsers and callers into old starts require review.",
+    "The host emulator uses a flat memory test map; native permissions, MM exceptions and asynchronous events remain outside this result. No executable persisted."
+  ]
+}

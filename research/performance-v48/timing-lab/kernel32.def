@@ -1,0 +1,19 @@
+LIBRARY KERNEL32.DLL
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+ExitProcess@4
+FlushFileBuffers@4
+GetModuleHandleA@4
+GetProcAddress@8
+GetSystemInfo@4
+GetTickCount@0
+MapViewOfFileEx@24
+OpenFileMappingA@12
+QueryPerformanceCounter@4
+QueryPerformanceFrequency@4
+SetErrorMode@4
+Sleep@4
+VirtualLock@8
+VirtualUnlock@8
+WriteFile@20

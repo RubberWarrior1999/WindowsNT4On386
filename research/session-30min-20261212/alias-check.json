@@ -1,0 +1,118 @@
+{
+  "source": "207d01f5af402e752d8a8f53a36b99663a5d5f2289484fa73580e6112abf68ef",
+  "time_UTC": "2026-12-12T23:07:05.488150+00:00",
+  "engine": "2.1.4",
+  "profile": {
+    "source_sha256": "8074b9b18da47c396c8909cf5dd52d25d0442520e676a2f8cba1a3e71ea0c817",
+    "examples": [
+      {
+        "phase": 0,
+        "hits": 42083,
+        "first_SP": "0x8014ac74",
+        "first_target": "0xff0e5748",
+        "both_spills_excluded_even_with_4KiB_synonyms_for_this_example": true
+      },
+      {
+        "phase": 40,
+        "hits": 160,
+        "first_SP": "0xfc8c3e08",
+        "first_target": "0xff0497b0",
+        "both_spills_excluded_even_with_4KiB_synonyms_for_this_example": true
+      },
+      {
+        "phase": 41,
+        "hits": 171,
+        "first_SP": "0xfc8c3e08",
+        "first_target": "0xff04bab0",
+        "both_spills_excluded_even_with_4KiB_synonyms_for_this_example": true
+      }
+    ],
+    "unrecorded_individual_addresses": 42411
+  },
+  "counts": {
+    "rw-0x480758": 64,
+    "rw-0x480ffe": 64,
+    "rw-0x91002880": 64,
+    "0xf2e42": 64,
+    "0xf2de0": 32,
+    "0xf2e34": 32
+  },
+  "counterexamples": [
+    {
+      "T_minus_H": 0,
+      "input_EBX": "0xac23885c",
+      "old_EAX": "0x801f7348",
+      "gap5_EAX": "0x801f7348",
+      "gap19_EAX": "0x801f733a",
+      "old_target": "0x801f7349",
+      "gap19_target": "0x801f733b"
+    },
+    {
+      "T_minus_H": 0,
+      "input_EBX": "0x9f5ec18f",
+      "old_EAX": "0x801f7348",
+      "gap5_EAX": "0x801f7348",
+      "gap19_EAX": "0x801f733a",
+      "old_target": "0x801f7349",
+      "gap19_target": "0x801f733b"
+    },
+    {
+      "T_minus_H": 0,
+      "input_EBX": "0x65a97756",
+      "old_EAX": "0x801f7348",
+      "gap5_EAX": "0x801f7348",
+      "gap19_EAX": "0x801f733a",
+      "old_target": "0x801f7349",
+      "gap19_target": "0x801f733b"
+    },
+    {
+      "T_minus_H": 0,
+      "input_EBX": "0x912dfac7",
+      "old_EAX": "0x801f7348",
+      "gap5_EAX": "0x801f7348",
+      "gap19_EAX": "0x801f733a",
+      "old_target": "0x801f7349",
+      "gap19_target": "0x801f733b"
+    },
+    {
+      "T_minus_H": -168,
+      "input_EBX": "0xb5d4981a",
+      "old_EAX": "0x80100000",
+      "gap5_EAX": "0x80100000",
+      "gap19_EAX": "0xb5d4981a",
+      "old_target": "0x80100001",
+      "gap19_target": "0xb5d4981b"
+    },
+    {
+      "T_minus_H": -168,
+      "input_EBX": "0xca81e5b5",
+      "old_EAX": "0x80100000",
+      "gap5_EAX": "0x80100000",
+      "gap19_EAX": "0xca81e5b5",
+      "old_target": "0x80100001",
+      "gap19_target": "0xca81e5b6"
+    },
+    {
+      "T_minus_H": -168,
+      "input_EBX": "0x173811d1",
+      "old_EAX": "0x80100000",
+      "gap5_EAX": "0x80100000",
+      "gap19_EAX": "0x173811d1",
+      "old_target": "0x80100001",
+      "gap19_target": "0x173811d2"
+    },
+    {
+      "T_minus_H": -168,
+      "input_EBX": "0xb7bdea73",
+      "old_EAX": "0x80100000",
+      "gap5_EAX": "0x80100000",
+      "gap19_EAX": "0xb7bdea73",
+      "old_target": "0x80100001",
+      "gap19_target": "0xb7bdea74"
+    }
+  ],
+  "triple_comparisons": 328,
+  "gap5_equals_original_including_stack": true,
+  "gap19_requires_private_disjoint_spills": true,
+  "limits": "Flat Unicorn, synthetic page-table words. Stop before MM, probe and raise. No hardware fault injection. Alias negatives deliberately outside ordinary owned stack. Examples do not cover a bucket."
+}

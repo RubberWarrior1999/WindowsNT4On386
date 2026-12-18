@@ -1,0 +1,35 @@
+{
+  "format": "nt4on386-qualification-v4",
+  "revision": "integrated-v0.1.0",
+  "tests_passed": 30,
+  "patch_integrated": true,
+  "patch_resource": {
+    "bytes": 15661675,
+    "sha256": "77995c412ed9c77aacd459c7b6dd15aaab258d59e83f49f5a4228e45f0e3204d",
+    "resource": "resources/nt4-v25.nt4patch",
+    "format": "nt4on386-iso-xor-v2"
+  },
+  "only_original_ISO_required": true,
+  "automatic_work_and_output_paths": true,
+  "Python_installation_required": false,
+  "local_frozen_runtime_verified": true,
+  "local_full_ISO_build_verified": true,
+  "source_identity": {
+    "bytes": 516427776,
+    "sha256": "e2717fd1182c7a00c32001ebb0f769b49fdf66a72a2b3984c2198ad4de719a2a"
+  },
+  "output_identity": {
+    "bytes": 554196992,
+    "sha256": "09288cce5a0bb1740696f112a55bfe95eb7682df040ebeb06170c07365ec0606"
+  },
+  "new_guest_boot_test": false,
+  "new_clean_install_test": false,
+  "Performance_R53_integrated": false,
+  "other_editions_pending": [
+    "server",
+    "enterprise",
+    "terminal-server"
+  ],
+  "Windows_ISO_included": false,
+  "prior_versions_preserved_privately": true
+}

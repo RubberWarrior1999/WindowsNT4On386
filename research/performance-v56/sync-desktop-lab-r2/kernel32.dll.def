@@ -1,0 +1,24 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateEventA@16
+CreateFileA@28
+CreateThread@24
+DeleteCriticalSection@4
+EnterCriticalSection@4
+ExitProcess@4
+FlushFileBuffers@4
+GetCurrentThreadId@0
+GetExitCodeThread@8
+GetModuleHandleA@4
+GetProcAddress@8
+GetTickCount@0
+InitializeCriticalSection@4
+LeaveCriticalSection@4
+MapViewOfFileEx@24
+OpenFileMappingA@12
+SetErrorMode@4
+SetEvent@4
+Sleep@4
+WaitForSingleObject@8
+WriteFile@20

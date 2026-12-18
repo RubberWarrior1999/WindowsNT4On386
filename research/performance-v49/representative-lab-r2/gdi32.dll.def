@@ -1,0 +1,5 @@
+LIBRARY gdi32.dll
+EXPORTS
+GetTextExtentPoint32A@16
+PolyTextOutA@12
+SetBkColor@8

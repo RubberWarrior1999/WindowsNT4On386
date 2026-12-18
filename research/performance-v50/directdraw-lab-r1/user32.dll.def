@@ -1,0 +1,9 @@
+LIBRARY user32.dll
+EXPORTS
+CreateWindowExA@48
+DefWindowProcA@16
+DestroyWindow@4
+EnumDisplaySettingsA@12
+GetDC@4
+RegisterClassA@4
+ReleaseDC@8

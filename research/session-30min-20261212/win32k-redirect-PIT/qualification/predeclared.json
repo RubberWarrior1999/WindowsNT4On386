@@ -1,0 +1,616 @@
+{
+  "time_UTC": "2026-12-12T23:01:03.958841+00:00",
+  "kind": "qualification",
+  "rows": [
+    {
+      "id": 0,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0
+    },
+    {
+      "id": 1,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0
+    },
+    {
+      "id": 2,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647
+    },
+    {
+      "id": 3,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647
+    },
+    {
+      "id": 4,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295
+    },
+    {
+      "id": 5,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295
+    },
+    {
+      "id": 6,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648
+    },
+    {
+      "id": 7,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648
+    },
+    {
+      "id": 8,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610
+    },
+    {
+      "id": 9,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610
+    },
+    {
+      "id": 10,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896
+    },
+    {
+      "id": 11,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896
+    },
+    {
+      "id": 12,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768
+    },
+    {
+      "id": 13,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768
+    },
+    {
+      "id": 14,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767
+    },
+    {
+      "id": 15,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767
+    },
+    {
+      "id": 16,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0
+    },
+    {
+      "id": 17,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0
+    },
+    {
+      "id": 18,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647
+    },
+    {
+      "id": 19,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647
+    },
+    {
+      "id": 20,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295
+    },
+    {
+      "id": 21,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295
+    },
+    {
+      "id": 22,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648
+    },
+    {
+      "id": 23,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648
+    },
+    {
+      "id": 24,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610
+    },
+    {
+      "id": 25,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610
+    },
+    {
+      "id": 26,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896
+    },
+    {
+      "id": 27,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896
+    },
+    {
+      "id": 28,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768
+    },
+    {
+      "id": 29,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768
+    },
+    {
+      "id": 30,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767
+    },
+    {
+      "id": 31,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767
+    },
+    {
+      "id": 32,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 0,
+      "variant": 0,
+      "seed": 0
+    },
+    {
+      "id": 33,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0
+    },
+    {
+      "id": 34,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483647
+    },
+    {
+      "id": 35,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 1,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647
+    },
+    {
+      "id": 36,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 0,
+      "variant": 0,
+      "seed": 4294967295
+    },
+    {
+      "id": 37,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 2,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295
+    },
+    {
+      "id": 38,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 0,
+      "variant": 0,
+      "seed": 2147483648
+    },
+    {
+      "id": 39,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 3,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483648
+    },
+    {
+      "id": 40,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 0,
+      "variant": 0,
+      "seed": 1431677610
+    },
+    {
+      "id": 41,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 4,
+      "part": 1,
+      "variant": 1,
+      "seed": 1431677610
+    },
+    {
+      "id": 42,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 0,
+      "variant": 0,
+      "seed": 305419896
+    },
+    {
+      "id": 43,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 5,
+      "part": 1,
+      "variant": 1,
+      "seed": 305419896
+    },
+    {
+      "id": 44,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 0,
+      "variant": 0,
+      "seed": 32768
+    },
+    {
+      "id": 45,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 6,
+      "part": 1,
+      "variant": 1,
+      "seed": 32768
+    },
+    {
+      "id": 46,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 0,
+      "variant": 0,
+      "seed": 32767
+    },
+    {
+      "id": 47,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 7,
+      "part": 1,
+      "variant": 1,
+      "seed": 32767
+    }
+  ],
+  "expected_records": 48,
+  "case_names": [
+    "0xa00c34f1",
+    "0xa00c35da",
+    "0xa00c369e"
+  ],
+  "sources": [
+    {
+      "site": "0xa00c34f1",
+      "via": "0xa01280e0",
+      "dest": "0xa01280fb",
+      "entry": "8b41048b590425ff7fffff81cb00800000e9ea4b0600",
+      "redirect": "e9054c0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 21439
+    },
+    {
+      "site": "0xa00c35da",
+      "via": "0xa0128160",
+      "dest": "0xa012817b",
+      "entry": "8b41048b590425ff7fffff81cb00800000e9814b0600",
+      "redirect": "e99c4b0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 13736
+    },
+    {
+      "site": "0xa00c369e",
+      "via": "0xa01281e0",
+      "dest": "0xa01281fb",
+      "entry": "8b41048b590425ff7fffff81cb00800000e93d4b0600",
+      "redirect": "e9584b0600",
+      "via_bytes": "90e915000000",
+      "prefix": "9cfa6089e5",
+      "entries": 5307
+    }
+  ],
+  "real_paging": true,
+  "frozen_warm_cache_one_processor": true,
+  "IRQ_disabled": true,
+  "PIC_masked": true,
+  "ROM_sha256": "09d3ce6b5954e7c35fa9db4a3a9d1fb374385932da75ef9cbb985199ccb912b5",
+  "payload_sha256": "d6207611c2bfd1139d73efb6dcaf204186fdb9f0c7e6574f04a00c4949a3abba",
+  "boundaries": [
+    {
+      "pc": 67001,
+      "bytes": "8b3d48000800"
+    },
+    {
+      "pc": 67021,
+      "bytes": "e8d1010000"
+    }
+  ],
+  "lengths": [
+    8
+  ],
+  "frequency": 1193182,
+  "bootstrap_seed": 5844,
+  "bootstrap_draws": 10000,
+  "groups_per_order": 8,
+  "orders": [
+    "ABBA",
+    "BAAB"
+  ],
+  "pairs": [
+    "A/B",
+    "A/A",
+    "B/B"
+  ],
+  "gate": {
+    "median_saving_over_cycles": 1,
+    "lower_bootstrap95_over_cycles": 1,
+    "positive_fraction_at_least": 0.9,
+    "AA_BB_absolute_p95_below_half_AB": true
+  },
+  "clock_gate": "Boundary model delta positive below one full PIT turn, agrees PIT within max250 cycles or2pct",
+  "scope": "MOVs AND OR, direct versus NOP/JMP route with actual 386 PUSHFD CLI PUSHAD MOV EBP,ESP. Synthetic POPAD POPFD RET. IF0, ordinary RAM. CMPXCHG and NT4 workload excluded.",
+  "qualification_must_pass_before_measurement": true,
+  "protected_disks_or_OS_used": false,
+  "no_old_campaign_replay_new_whole_function_method": true,
+  "no_admission": true
+}

@@ -1,0 +1,17 @@
+LIBRARY user32.dll
+EXPORTS
+ChangeDisplaySettingsA@8
+EnumChildWindows@12
+EnumWindows@8
+GetClassNameA@12
+GetDC@4
+GetWindowRect@8
+GetWindowTextA@12
+GetWindowThreadProcessId@8
+IsWindowVisible@4
+MapVirtualKeyA@8
+PostMessageA@16
+ReleaseDC@8
+SendMessageTimeoutA@28
+SetForegroundWindow@4
+keybd_event@16

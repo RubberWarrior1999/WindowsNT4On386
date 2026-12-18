@@ -1,0 +1,37 @@
+{
+  "format": "nt4on386-editions-v1",
+  "editions": [
+    {
+      "id": "workstation",
+      "display_name": "Windows NT 4.0 Workstation",
+      "state": "image-build-verified",
+      "profile": "nt4-v25",
+      "status_text": "Disponible: perfil v25 experimental",
+      "note": "Edición inglesa NT4ALIVE SP6 exacta. Salida idéntica a v25; Performance-R53 y experimentos posteriores no incluidos."
+    },
+    {
+      "id": "server",
+      "display_name": "Windows NT Server 4.0",
+      "state": "awaiting-media-and-validation",
+      "profile": null,
+      "status_text": "Pendiente de medios y validación",
+      "note": "Necesita su ISO original, identificación de versión y Service Pack, perfil propio y pruebas. No utiliza el delta de Workstation."
+    },
+    {
+      "id": "enterprise",
+      "display_name": "Windows NT Server 4.0 Enterprise Edition",
+      "state": "awaiting-media-and-validation",
+      "profile": null,
+      "status_text": "Pendiente de medios y validación",
+      "note": "Necesita los medios propios de Enterprise, incluidos sus discos complementarios cuando correspondan, y la validación de sus componentes y servicios."
+    },
+    {
+      "id": "terminal-server",
+      "display_name": "Windows NT Server 4.0 Terminal Server Edition",
+      "state": "awaiting-media-and-validation",
+      "profile": null,
+      "status_text": "Pendiente de medios y validación",
+      "note": "Necesita su ISO y actualizaciones específicas, un perfil propio y pruebas de funcionamiento de sesiones. No hereda el parche de Workstation."
+    }
+  ]
+}

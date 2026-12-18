@@ -1,0 +1,1 @@
+lea edi,[esp+28];xor eax,eax;mov ecx,21;rep stosd;lea edi,[edi+36];stosd;stosd;mov esi,[ebp+12];lea edi,[edi-128];

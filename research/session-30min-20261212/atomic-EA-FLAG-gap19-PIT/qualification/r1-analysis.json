@@ -1,0 +1,126 @@
+{
+  "time_UTC": "2026-12-12T22:57:39.642579+00:00",
+  "CPU": {
+    "status": "OBSERVED",
+    "family": "am386dx",
+    "CPU_name": "40",
+    "CPU_type": 13,
+    "hz": 40000000,
+    "multiplier": 1.0,
+    "bus_hz": 40000000.0,
+    "integer_multiplier": 1,
+    "effective_table_index": 2,
+    "exe_sha256": "80285e27728a3f9f382668e5938e470305cb5d5cc20059eb4b1c81b1c5e57a20",
+    "module_base": 140694638231552,
+    "two_consecutive_reads_agree": true,
+    "bus_read_directly_from_model": true,
+    "host_or_guest_memory_written": false,
+    "cpu_debug_regs_486": 0,
+    "cpu_use_dynarec": 0,
+    "cpu_exec_symbols": [
+      "exec386_2386"
+    ]
+  },
+  "fixture_header": [
+    2701131776,
+    6291463,
+    20519,
+    2684356608,
+    4294967281,
+    8192
+  ],
+  "passed_integrity": true,
+  "all_rows": [
+    {
+      "id": 0,
+      "case": 0,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 0,
+      "ticks": 241,
+      "cycles": 1009.9046080145359,
+      "model_cycles_per_call": 1001.875
+    },
+    {
+      "id": 1,
+      "case": 1,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 1,
+      "ticks": 241,
+      "cycles": 1009.9046080145359,
+      "model_cycles_per_call": 1001.875
+    },
+    {
+      "id": 2,
+      "case": 2,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 2147483647,
+      "ticks": 241,
+      "cycles": 1009.9046080145359,
+      "model_cycles_per_call": 1001.875
+    },
+    {
+      "id": 3,
+      "case": 3,
+      "n": 8,
+      "pair": 0,
+      "order": 0,
+      "group": 0,
+      "part": 1,
+      "variant": 1,
+      "seed": 4294967295,
+      "ticks": 241,
+      "cycles": 1009.9046080145359,
+      "model_cycles_per_call": 1001.875
+    }
+  ],
+  "clock_checks": [
+    {
+      "id": 0,
+      "model_cycles": 8015,
+      "PIT_cycles": 8079.2368641162875,
+      "error": 64.2368641162875
+    },
+    {
+      "id": 1,
+      "model_cycles": 8015,
+      "PIT_cycles": 8079.2368641162875,
+      "error": 64.2368641162875
+    },
+    {
+      "id": 2,
+      "model_cycles": 8015,
+      "PIT_cycles": 8079.2368641162875,
+      "error": 64.2368641162875
+    },
+    {
+      "id": 3,
+      "model_cycles": 8015,
+      "PIT_cycles": 8079.2368641162875,
+      "error": 64.2368641162875
+    }
+  ],
+  "source_result_sha256": "a1739c483d63bd1e89ff290528d901accfac3a56c51c5bae6ae1a891abd4eb8d",
+  "boundary_trace_sha256": "e945dfe134f728d8bd14acc35b8dce29533b069cdce8ce5ce90e582442df61de",
+  "plan_sha256": "cfe99cee024aed505f32e6cc8865a94ddfeb22dd4d1aad59a015a20fa66b3a7d",
+  "real_paging_target_and_32bit_addition_checked": true,
+  "original_XADD_defined_FLAGS_and8GPR_and_stack_checked_each_call": true,
+  "scope": "Complete original87byte versus combined87byte with19B unreachable island selected XADD fallback at original virtualPC plus unchanged529byte PrepareWrite, real paging, own target and stack. Harness maps original continuation to RET. Same writable4byte RAM domain only; inclusive common init/checks; not an NT4 API or system performance result.",
+  "no_NT4_API_or_OS_speedup_or_admission": true,
+  "qualification_pass": true,
+  "timing_saving_not_assessed": true
+}

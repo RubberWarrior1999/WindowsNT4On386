@@ -1,0 +1,282 @@
+{
+  "time": "2026-12-13T18:38:21.544033+00:00",
+  "source": "8f1a27277eec32616c6f452f2a21a03848bcf6ca11af9873ba7a42991c4ad7cf",
+  "audit": "65bf024de35656bc9800ba228b0f5cc6a231e12ee6eb58e279740fba21c3e318",
+  "stock_hashes": [
+    "183a4fc39c70fd03e781debd290b64c28ffccab536b575de63855f3da2b04a59",
+    "19ee83afadc5ad87ca41a390e55718520236a136af94f011a245bfbc3382c55d"
+  ],
+  "bound_fallbacks": [
+    "0x3e368",
+    "0x3e37c",
+    "0x3e3ec",
+    "0x3e428"
+  ],
+  "schedules": [
+    {
+      "mutual_exclusion": true,
+      "complete_schedules": 2,
+      "nonserial": 0,
+      "two_successes": 0,
+      "torn": 0,
+      "witnesses": []
+    },
+    {
+      "mutual_exclusion": false,
+      "complete_schedules": 68,
+      "nonserial": 56,
+      "two_successes": 54,
+      "torn": 20,
+      "witnesses": [
+        {
+          "linearizable": false,
+          "result": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "schedule": [
+            [
+              0,
+              "test_lo",
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              0,
+              "test_hi",
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              1,
+              "test_lo",
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              0,
+              "write_lo",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              1,
+              "test_hi",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              0,
+              "write_hi",
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              1,
+              "write_lo",
+              [
+                5,
+                4
+              ]
+            ],
+            [
+              1,
+              "write_hi",
+              [
+                5,
+                6
+              ]
+            ]
+          ]
+        },
+        {
+          "linearizable": false,
+          "result": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "schedule": [
+            [
+              0,
+              "test_lo",
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              0,
+              "test_hi",
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              0,
+              "write_lo",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              1,
+              "test_lo",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              1,
+              "read_lo",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              1,
+              "read_hi",
+              [
+                3,
+                2
+              ]
+            ],
+            [
+              0,
+              "write_hi",
+              [
+                3,
+                4
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "zf": [
+    {
+      "old": 0,
+      "success": 0,
+      "up_return": 0,
+      "cx8_return": 0
+    },
+    {
+      "old": 0,
+      "success": 1,
+      "up_return": 0,
+      "cx8_return": 1
+    },
+    {
+      "old": 1,
+      "success": 0,
+      "up_return": 1,
+      "cx8_return": 0
+    },
+    {
+      "old": 1,
+      "success": 1,
+      "up_return": 1,
+      "cx8_return": 1
+    }
+  ],
+  "sequence": {
+    "initial": 1114115,
+    "UP_after_one_pair": 1114115,
+    "CX8_first_same_tag_and_depth_after_pairs": 32768,
+    "not_a_reachability_or_real_lifetime_claim": true
+  },
+  "counterexamples": [
+    {
+      "kind": "published_pointer",
+      "events": [
+        "writer replaces public A by sentinel",
+        "reader loads sentinel and loses valid node A",
+        "writer restores A"
+      ],
+      "violation": "Reader outside protocol sees neither allowed endpoint; restoration cannot undo the read."
+    },
+    {
+      "kind": "reuse",
+      "events": [
+        "R reads address A with generation 1",
+        "T detaches and recycles A",
+        "T publishes A generation 2",
+        "R uses cached Next from generation 1"
+      ],
+      "violation": "Same address not a reference. Need lifetime and link stability before reading Next."
+    },
+    {
+      "kind": "shared_lock_reentry",
+      "events": [
+        "owner acquires L",
+        "reentrant path waits on L",
+        "owner cannot run until return"
+      ],
+      "violation": "Cycle. Progress differs from nonblocking CAS."
+    },
+    {
+      "kind": "lock_holder_descheduled",
+      "events": [
+        "owner holds L",
+        "contender spins N times",
+        "owner remains descheduled"
+      ],
+      "violation": "No finite bound under an unfair scheduler. Not lock-free."
+    },
+    {
+      "kind": "partial_commit",
+      "events": [
+        "CLI",
+        "low store at 3E40A succeeds",
+        "high store at 3E40D faults on different page"
+      ],
+      "violation": "A split store is not restartable as a unit by assumption. Require full residency, permissions and recovery. This is a negative abstract input, not an observed Windows fault."
+    },
+    {
+      "kind": "mixed_protocol",
+      "events": [
+        "first writer holds local lock",
+        "another DLL or native writer uses a different protocol",
+        "both observe the original pair"
+      ],
+      "violation": "See enumerated histories. Lock ownership must be shared by every participant, including reentrant accesses."
+    }
+  ],
+  "limits": "Two callers compare stable 64-bit pairs, model independent 32-bit accesses, no alias, no bus arbitration, no physical fault delivery. Covers a shared exclusion abstraction, not fairness or actual MP certification. No equivalence of raw CMPXCHG8B, specialized kernel APIs or lookaside generation."
+}

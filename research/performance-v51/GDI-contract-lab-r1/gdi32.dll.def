@@ -1,0 +1,14 @@
+LIBRARY gdi32.dll
+EXPORTS
+CreateCompatibleDC@4
+CreateDIBSection@24
+DeleteDC@4
+DeleteObject@4
+GdiFlush@0
+GetStockObject@4
+IntersectClipRect@20
+SelectClipRgn@8
+SelectObject@8
+SetBkMode@8
+SetTextAlign@8
+SetTextColor@8

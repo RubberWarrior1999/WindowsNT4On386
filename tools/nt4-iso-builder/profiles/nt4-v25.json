@@ -1,0 +1,53 @@
+{
+  "format": "nt4on386-profile-v1",
+  "id": "nt4-v25",
+  "display_name": "Windows NT 4.0 / 386 — v25 experimental",
+  "source_name": "WinNT4EN_SP6.NT4ALIVE.iso",
+  "source": {
+    "bytes": 516427776,
+    "sha256": "e2717fd1182c7a00c32001ebb0f769b49fdf66a72a2b3984c2198ad4de719a2a"
+  },
+  "target": {
+    "bytes": 554196992,
+    "sha256": "09288cce5a0bb1740696f112a55bfe95eb7682df040ebeb06170c07365ec0606"
+  },
+  "package": {
+    "bytes": 15661675,
+    "sha256": "77995c412ed9c77aacd459c7b6dd15aaab258d59e83f49f5a4228e45f0e3204d",
+    "resource": "resources/nt4-v25.nt4patch",
+    "format": "nt4on386-iso-xor-v2"
+  },
+  "source_iso": {
+    "volume_bytes": 516427776,
+    "namespace_descriptors": 2,
+    "volume_label": "NT4_WKST",
+    "boot": {
+      "catalog_lba": 20,
+      "catalog_sha256": "7b54aa5a3fe6568e9383fc975d5b9226157be4406996a1aef5874b4147dab22c",
+      "media": 0,
+      "load_segment": 1984,
+      "sector_count": 4,
+      "load_rba": 1478,
+      "loaded_sha256": "04132d0aa22f2465ef0613b3313b19a9920ddd75fc21ae81ec1f6cb2caef278e"
+    }
+  },
+  "target_iso": {
+    "volume_bytes": 554196992,
+    "namespace_descriptors": 2,
+    "volume_label": "NT4_WKST",
+    "boot": {
+      "catalog_lba": 20,
+      "catalog_sha256": "7b54aa5a3fe6568e9383fc975d5b9226157be4406996a1aef5874b4147dab22c",
+      "media": 0,
+      "load_segment": 1984,
+      "sector_count": 4,
+      "load_rba": 1478,
+      "loaded_sha256": "04132d0aa22f2465ef0613b3313b19a9920ddd75fc21ae81ec1f6cb2caef278e"
+    }
+  },
+  "scope": "Exact v25 installation ISO. Performance-R53 and later installed-system experiments are not included.",
+  "input_note": "Exact English NT4ALIVE SP6 edition used by this project. Not a generic retail NT4 or SP6a profile.",
+  "private_patch_asset": false,
+  "edition": "workstation",
+  "integrated_patch_resource": true
+}

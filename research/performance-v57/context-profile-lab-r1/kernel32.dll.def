@@ -1,0 +1,22 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+DeleteFileA@4
+ExitProcess@4
+FlushFileBuffers@4
+GetCurrentThreadId@0
+GetDriveTypeA@4
+GetLastError@0
+GetLogicalDrives@0
+GetTickCount@0
+GetVolumeInformationA@32
+MapViewOfFileEx@24
+OpenFileMappingA@12
+ReadFile@20
+SetErrorMode@4
+SetFilePointer@16
+Sleep@4
+VirtualAlloc@16
+VirtualFree@12
+WriteFile@20

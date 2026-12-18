@@ -1,0 +1,40 @@
+Windows NT 4 en Am386DX40 + 387 + 32 MiB: parche experimental v9
+
+La pantalla de fondo sin asistente se debia a CSRSRV.DLL. El primer hilo
+de solicitudes CSR fallaba en 5FF922EE: LOCK XADD [ECX],EAX. La captura
+conserva una excepcion C000001E en esa direccion. Los contadores de hilos
+CSR quedaron a cero, mientras Winlogon esperaba NtConnectPort hacia
+\Windows\ApiPort. Un control 486 tiene dos hilos CSR y setup.exe activo.
+
+v9 conserva v8 y admite los once sitios inline LOCK XADD de esa build de
+CSRSRV. Se verifican el hash del archivo fuente, RVAs y bytes exactos;
+durante la emulacion se conservan los controles de CPU unica, direccion,
+paginas de usuario y permisos, flags y paginacion/COW nativa. No se modifica
+CSRSRV ni se omite la conexion: la operacion atomica se ejecuta con su
+semantica original mediante instrucciones compatibles con el 386.
+
+Validacion: 6439 casos pasados para kernels UP/MP, incluyendo regresiones
+del kernel, NTFS, NTDLL, KERNEL32, WIN32K y CSRSRV. Las cinco funciones
+Interlocked de KERNEL32 tambien se prueban completas, incluyendo su ABI.
+La ISO conserva la imagen de arranque y comprueba ambos alias ISO/Joliet.
+Se instala el kernel en disk-386-v9.img, clon de v8, verificando que los
+bytes ajenos al kernel no cambian. Se preservan el disco v8 y su configuracion.
+
+La comprobacion de arranque real se registra en reports/kernel-v9-runtime.json.
+No debe confundirse un fondo visible o ausencia de BSOD con instalacion
+terminada. El verificador exige hilos de solicitudes CSR y setup.exe activo;
+la finalizacion del asistente sigue siendo una etapa distinta.
+
+Reproduccion (instalador de disco solo con VM apagada):
+ python diagnose_csrsrv_background.py
+ python kernel_386_v9.py
+ python test_kernel_386_v9.py
+ python test_interlocked_v9.py
+ python make_kernel_386_iso.py --v9
+ python install_kernel_v9.py
+ python verify_csr_v9_runtime.py [etiqueta-de-captura]
+
+ISO: Windows NT 4.0 - 386 kernel v9 experimental.iso
+SHA256: 9f162d3cee484c2d1a023492fc54c21fdc083d12742b75590a700ab45d469530
+Kernel UP: df3abce5ae91aabcad749bb087b4ea6c63741dd0345d8de76dc318e76997025a
+Esta cobertura es para las builds exactas verificadas y una sola CPU.

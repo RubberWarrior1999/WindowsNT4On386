@@ -1,0 +1,21 @@
+Windows NT 4.0: copia experimental con la comprobación del instalador corregida.
+
+ISO: C:\Users\user\Downloads\Windows NT 4.0 - 386 installer experimental.iso
+La VM original-386 ya utiliza esta copia con Am386DX40, FPU 387 y 32 MiB.
+Su disco auxiliar conserva el arreglo de GRUB para leer CD en el 386.
+
+Cambio: SETUPLDR.BIN, offset de archivo 0x17E2B, byte 74 -> EB.
+La detección original permanece: se omite únicamente el salto a la pantalla
+que exige un procesador 80486. Se verificaron las rutas de 386 y >=486.
+La comparación completa de las dos ISO comprobó una única diferencia de byte.
+Se conservaron las rutas ISO/Joliet, el catálogo y el código de arranque.
+
+La ISO original no se modificó. El kernel y los controladores todavía no
+tienen soporte de instrucciones 386 agregado en esta copia.
+El mensaje de CPU fue superado en la prueba. Después apareció una pantalla
+corrupta, también observada anteriormente con RapidCAD. Su causa todavía
+no está identificada; no se ha demostrado una instalación completa.
+
+Script: ..\patch_386_installer.py
+Manifiesto: ..\reports\installer-386-patch.json
+Configuración anterior: ..\vm\original-386\before-installer-patch.cfg

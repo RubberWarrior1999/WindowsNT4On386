@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.iso
+*.img
+*.vhd
+*.vhdx
+*.qcow2
+*.hdd
+*.dmp
+*.exe
+*.dll
+*.sys
+*.rom
+*.key
+*.pem

@@ -1,0 +1,1866 @@
+{
+  "time": "2026-12-13T18:26:15.418333+00:00",
+  "checker": "4a727fb27302e95c6fef785c4af3b0c5b178bd97b5d53564fd476f3d1a110877",
+  "census": "6155fd4fbf5d5583a4235140272d3cdb80afc70bd43fb4fe7edb651e5f55acc7",
+  "history": "be6b8ad845b76d3948bd1a12e6e043952e5516685d8886dc2ef44479e4093f26",
+  "history_case": "am386-dx40-performance-v43-B6",
+  "reconciled": [
+    {
+      "module": "csrsrv.dll",
+      "rva": 8569,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 8646,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 8666,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 8721,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 8741,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 9986,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 41149,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 41197,
+      "old_bytes": "f00fc101",
+      "old": "xadd_dead_output_candidate",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 41245,
+      "old_bytes": "f00fc101",
+      "old": "xadd_dead_output_candidate",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 41293,
+      "old_bytes": "f00fc101",
+      "old": "xadd_dead_output_candidate",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": 41341,
+      "old_bytes": "f00fc101",
+      "old": "xadd_dead_output_candidate",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "d3drm32f.dll",
+      "rva": 69877,
+      "old_bytes": "0fb16710",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "d3drm32f.dll",
+      "rva": 69881,
+      "old_bytes": "0fb167c1",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "d3drm32f.dll",
+      "rva": 69985,
+      "old_bytes": "0fb16700",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "d3drm32f.dll",
+      "rva": 70065,
+      "old_bytes": "0fb16700",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 20762,
+      "old_bytes": "0fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 20782,
+      "old_bytes": "0fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 20803,
+      "old_bytes": "0fb111",
+      "old": "exchange_loop_candidate",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 20825,
+      "old_bytes": "0fb111",
+      "old": "not_an_immediate_retry_loop",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 20841,
+      "old_bytes": "0fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": 377041,
+      "old_bytes": "0fb111",
+      "old": "exchange_loop_candidate",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 23551,
+      "old_bytes": "0fc10409",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 24095,
+      "old_bytes": "0fc70c09",
+      "old": "64_bit_requires_separate_proof",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 24531,
+      "old_bytes": "0fb01409",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 24535,
+      "old_bytes": "0fc01409",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 25399,
+      "old_bytes": "0fb021",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 25511,
+      "old_bytes": "0fb023",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 25847,
+      "old_bytes": "0fc028",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 25903,
+      "old_bytes": "0fb129",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 26011,
+      "old_bytes": "0fb12b",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 26491,
+      "old_bytes": "0fc13409",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 26735,
+      "old_bytes": "0fc038",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 26843,
+      "old_bytes": "0fc03a",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 27163,
+      "old_bytes": "0fb04009",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 27507,
+      "old_bytes": "0fb14509",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 28927,
+      "old_bytes": "0fb05d09",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 29303,
+      "old_bytes": "0fc16309",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 30487,
+      "old_bytes": "0fc17709",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 31627,
+      "old_bytes": "0fc18a090fd48a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 31783,
+      "old_bytes": "0fb14505",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 35867,
+      "old_bytes": "0fc0cb",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 37115,
+      "old_bytes": "0fc0df",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 37231,
+      "old_bytes": "0fb0e0",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 37455,
+      "old_bytes": "0fb0e4",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 37563,
+      "old_bytes": "0fb0e6",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 38695,
+      "old_bytes": "0fc0fa",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 38803,
+      "old_bytes": "0fc0fc",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 50743,
+      "old_bytes": "0fc0c5",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 52575,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 52583,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 52791,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 52799,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 53151,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 53159,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 53863,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 53871,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 54135,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 54143,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 67139,
+      "old_bytes": "0fb0e4",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 67151,
+      "old_bytes": "0fb0e6",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 67199,
+      "old_bytes": "0fb0e2",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 72567,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 72575,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 72687,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 72695,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 114139,
+      "old_bytes": "0fc0b9010fa3b9",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 158215,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 158223,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 176567,
+      "old_bytes": "0fc0b1020f6182",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 196815,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 196823,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 199807,
+      "old_bytes": "0fc70b",
+      "old": "64_bit_requires_separate_proof",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 203727,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 203735,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 205015,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 205023,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 241779,
+      "old_bytes": "0fc0de",
+      "old": "unsupported_width_or_register_destination",
+      "new": "inside_other_instruction"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 244285,
+      "old_bytes": "0fc0b6030fe4b6",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 244305,
+      "old_bytes": "0fc092070f13b6",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 277987,
+      "old_bytes": "0fc0de",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 278003,
+      "old_bytes": "0fc03d040fe4e0",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 284439,
+      "old_bytes": "0fc1460b",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 330519,
+      "old_bytes": "0fc0b9010fa3b9",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 419167,
+      "old_bytes": "0fc026",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 961703,
+      "old_bytes": "0fc01c11",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 961715,
+      "old_bytes": "0fb0ab0e0f681d",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 961847,
+      "old_bytes": "0fb0590a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 961871,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 961879,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 964691,
+      "old_bytes": "0fb07a0b",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 965375,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 965383,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 966575,
+      "old_bytes": "0fb1700a",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 966583,
+      "old_bytes": "0fc1700a",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 966827,
+      "old_bytes": "0fc1ed",
+      "old": "unsupported_width_or_register_destination",
+      "new": "inside_other_instruction"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 980119,
+      "old_bytes": "0fb0f1",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 980519,
+      "old_bytes": "0fc0f2",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 981295,
+      "old_bytes": "0fb0f7",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 981515,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 981527,
+      "old_bytes": "0fc0f8",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 982615,
+      "old_bytes": "0fb0f7",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 982827,
+      "old_bytes": "0fb0f8",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 982835,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 984191,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 984219,
+      "old_bytes": "0fc003",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 984227,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 985827,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 985919,
+      "old_bytes": "0fc007",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 986079,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 986131,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 986851,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 987263,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 987299,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 987539,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 987591,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988031,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988091,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988399,
+      "old_bytes": "0fb0140f",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988443,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988483,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988703,
+      "old_bytes": "0fb0150f0fd015",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988747,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 988783,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989187,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989231,
+      "old_bytes": "0fc0e1",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989263,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989743,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989779,
+      "old_bytes": "0fc0e1",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 989795,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990135,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990187,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990399,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990435,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990799,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990851,
+      "old_bytes": "0fc0e1",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 990879,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 991635,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 991675,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992031,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992067,
+      "old_bytes": "0fc0e1",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992099,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992455,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992491,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 992759,
+      "old_bytes": "0fb0ee",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 993835,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 993903,
+      "old_bytes": "0fb027",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 993907,
+      "old_bytes": "0fc027",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 993931,
+      "old_bytes": "0fb028",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 994699,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 994731,
+      "old_bytes": "0fc02b",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 995459,
+      "old_bytes": "0fb0ed",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 996235,
+      "old_bytes": "0fb031",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1000065,
+      "old_bytes": "0fc1dd",
+      "old": "unsupported_width_or_register_destination",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1001039,
+      "old_bytes": "0fb126",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1001043,
+      "old_bytes": "0fb126",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1001695,
+      "old_bytes": "0fc17f0e",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1001711,
+      "old_bytes": "0fc17f0e",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1043983,
+      "old_bytes": "0fc04010",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1044191,
+      "old_bytes": "0fc03d100face4",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1044943,
+      "old_bytes": "0fb15510",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1045579,
+      "old_bytes": "0fc15210",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1046283,
+      "old_bytes": "0fc04010",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1046919,
+      "old_bytes": "0fb05c100f",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1047375,
+      "old_bytes": "0fb1d7",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1048939,
+      "old_bytes": "0fb06510",
+      "old": "not_an_immediate_retry_loop",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1050408,
+      "old_bytes": "0fc07010",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm50.dll",
+      "rva": 1050416,
+      "old_bytes": "0fc07010",
+      "old": "unsupported_width_or_register_destination",
+      "new": "unresolved"
+    },
+    {
+      "module": "msvbvm60.dll",
+      "rva": 184887,
+      "old_bytes": "660fc70e",
+      "old": "64_bit_requires_separate_proof",
+      "new": "unresolved"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 21568,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 21673,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 30349,
+      "old_bytes": "f00fb14a04",
+      "old": "not_a_local_backward_retry",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 30486,
+      "old_bytes": "f00fb15104",
+      "old": "not_a_local_backward_retry",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 52566,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 52608,
+      "old_bytes": "f00fc101",
+      "old": "xadd_output_or_adjusted_flags_live",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 52676,
+      "old_bytes": "f00fb111",
+      "old": "not_an_immediate_retry_loop",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 226804,
+      "old_bytes": "f00fc74d00",
+      "old": "64_bit_requires_separate_proof",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": 226838,
+      "old_bytes": "f00fc74d00",
+      "old": "64_bit_requires_separate_proof",
+      "new": "export_or_entry"
+    },
+    {
+      "module": "vdmredir.dll",
+      "rva": 22434,
+      "old_bytes": "0fb051f8",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    },
+    {
+      "module": "wow32.dll",
+      "rva": 66203,
+      "old_bytes": "0fb000",
+      "old": "not_an_immediate_retry_loop",
+      "new": "relocated_pointer"
+    }
+  ],
+  "not_matched": [],
+  "phase": [
+    {
+      "module": "ntdll.dll",
+      "rva": "0x7716",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 93,
+      "UD": 93,
+      "rows": 70
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0xcdc4",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 26,
+      "UD": 26,
+      "rows": 25
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": "0x2179",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 167,
+      "UD": 167,
+      "rows": 2
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": "0x21c6",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 1,
+      "UD": 1,
+      "rows": 1
+    },
+    {
+      "module": "csrsrv.dll",
+      "rva": "0x21da",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 1,
+      "UD": 1,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x511a",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 1321,
+      "UD": 1321,
+      "rows": 23
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x7716",
+      "phase": "STARTUP_WAIT",
+      "attempts": 3,
+      "UD": 3,
+      "rows": 3
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x5440",
+      "phase": "STARTUP_WAIT",
+      "attempts": 135,
+      "UD": 135,
+      "rows": 1
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x54a9",
+      "phase": "STARTUP_WAIT",
+      "attempts": 135,
+      "UD": 135,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x511a",
+      "phase": "STARTUP_WAIT",
+      "attempts": 1,
+      "UD": 1,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x512e",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 1889,
+      "UD": 1889,
+      "rows": 14
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5169",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 13,
+      "UD": 13,
+      "rows": 7
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x5440",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 386,
+      "UD": 386,
+      "rows": 9
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x54a9",
+      "phase": "UNTAGGED_PROCESS_OR_BOOT",
+      "attempts": 386,
+      "UD": 386,
+      "rows": 9
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5169",
+      "phase": "DIAGNOSTIC_BENCHMARK_0",
+      "attempts": 8224,
+      "UD": 8224,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5169",
+      "phase": "DIAGNOSTIC_BENCHMARK_1",
+      "attempts": 16448,
+      "UD": 16448,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5159",
+      "phase": "DIAGNOSTIC_BENCHMARK_2",
+      "attempts": 8224,
+      "UD": 8224,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5143",
+      "phase": "DIAGNOSTIC_BENCHMARK_3",
+      "attempts": 8224,
+      "UD": 8224,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x511a",
+      "phase": "DIAGNOSTIC_BENCHMARK_7",
+      "attempts": 8224,
+      "UD": 8224,
+      "rows": 1
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x512e",
+      "phase": "DIAGNOSTIC_BENCHMARK_8",
+      "attempts": 8224,
+      "UD": 8224,
+      "rows": 1
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x7716",
+      "phase": "INTERLOCKED_CONCURRENCY",
+      "attempts": 4,
+      "UD": 4,
+      "rows": 4
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x5169",
+      "phase": "INTERLOCKED_CONCURRENCY",
+      "attempts": 4096,
+      "UD": 4096,
+      "rows": 4
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x511a",
+      "phase": "INTERLOCKED_CONCURRENCY",
+      "attempts": 4096,
+      "UD": 4096,
+      "rows": 4
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x512e",
+      "phase": "INTERLOCKED_CONCURRENCY",
+      "attempts": 4096,
+      "UD": 4096,
+      "rows": 4
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x511a",
+      "phase": "VB5_RUNTIME",
+      "attempts": 1,
+      "UD": 1,
+      "rows": 1
+    }
+  ],
+  "unbound": [
+    [
+      "UNKNOWN",
+      null,
+      1,
+      1
+    ],
+    [
+      "UNKNOWN",
+      null,
+      5,
+      5
+    ],
+    [
+      "UNKNOWN",
+      null,
+      2,
+      2
+    ],
+    [
+      "UNKNOWN",
+      null,
+      19,
+      19
+    ],
+    [
+      "UNKNOWN",
+      null,
+      1,
+      1
+    ],
+    [
+      "UNKNOWN",
+      null,
+      1,
+      1
+    ],
+    [
+      "UNKNOWN",
+      null,
+      2,
+      2
+    ],
+    [
+      "UNKNOWN",
+      null,
+      2,
+      2
+    ],
+    [
+      "UNKNOWN",
+      null,
+      1,
+      1
+    ],
+    [
+      "UNKNOWN",
+      null,
+      1,
+      1
+    ]
+  ],
+  "gates": [
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "smss.exe",
+      "cr3": 10792960,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "smss.exe",
+      "cr3": 10792960,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "csrss.exe",
+      "cr3": 20230144,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": null,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "csrss.exe",
+      "cr3": 20230144,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": null,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "winlogon.exe",
+      "cr3": 23920640,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "winlogon.exe",
+      "cr3": 23920640,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "services.exe",
+      "cr3": 29253632,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "services.exe",
+      "cr3": 29253632,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "lsass.exe",
+      "cr3": 30060544,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "lsass.exe",
+      "cr3": 30060544,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "spoolss.exe",
+      "cr3": 9125888,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "atomic-kernel-TF386-r1",
+      "ram": "abf42c8ac2a40b394e33991f969a62fce35017808b62546354b9036529aa461b",
+      "process": "spoolss.exe",
+      "cr3": 9125888,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "smss.exe",
+      "cr3": 10792960,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "smss.exe",
+      "cr3": 10792960,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "csrss.exe",
+      "cr3": 20230144,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": null,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "csrss.exe",
+      "cr3": 20230144,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": null,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "winlogon.exe",
+      "cr3": 23920640,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "winlogon.exe",
+      "cr3": 23920640,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "services.exe",
+      "cr3": 29253632,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "services.exe",
+      "cr3": 29253632,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "lsass.exe",
+      "cr3": 30060544,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "lsass.exe",
+      "cr3": 30060544,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "spoolss.exe",
+      "cr3": 9125888,
+      "site": "0x375f4",
+      "flag": "00",
+      "branch": "0x2f4cb",
+      "skip": "0x2f4fe",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    },
+    {
+      "source": "context-domain-profile386-r1",
+      "ram": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+      "process": "spoolss.exe",
+      "cr3": 9125888,
+      "site": "0x37616",
+      "flag": "00",
+      "branch": "0x2f54f",
+      "skip": "0x2f58e",
+      "source_match": true,
+      "callee_match": true,
+      "skip_match": true,
+      "predicted_skip": true
+    }
+  ],
+  "limits": "CPL3 historical snapshots and short opcode samples; no universal lifetime or allocation identity. Zero shared byte predicts JE only if reached from these entries. No counter for a pruned path."
+}

@@ -1,0 +1,264 @@
+{
+  "script_sha256": "9a24850ab15ea204bfca7d59971a59d2d90005192a3816cc26d9a183acbf7903",
+  "input_sha256": "f227d88427afae98eeac7863314fd97ab659800dcd15a5a6508bfc3b9eefd0e9",
+  "z3": "5.4.1",
+  "unicorn": "2.1.4",
+  "solver": [
+    {
+      "test": "dword mask versus high-byte mask",
+      "result": "unsat",
+      "witness": null
+    },
+    {
+      "test": "end of block -1",
+      "result": "unsat",
+      "witness": null
+    },
+    {
+      "test": "end of block 0",
+      "result": "unsat",
+      "witness": null
+    },
+    {
+      "test": "end of block 1",
+      "result": "unsat",
+      "witness": null
+    },
+    {
+      "test": "intermediate SF may differ",
+      "result": "sat",
+      "witness": "[a = 2147483648]"
+    },
+    {
+      "test": "coalesced reads unsafe",
+      "result": "sat",
+      "witness": "[b = 1, a = 0]"
+    },
+    {
+      "test": "OR BH would change SF",
+      "result": "sat",
+      "witness": "[b = 0]"
+    }
+  ],
+  "sites": [
+    {
+      "site_RVA": 799892,
+      "entries": 25025,
+      "instructions": {
+        "original": "25ff7fffff8bd04a90e9e14b0600",
+        "mask_and_direct_with_two_fillers": "80e47f8bd04a909090e9e14b0600"
+      },
+      "paths": {
+        "original": [
+          799881,
+          799883,
+          799888,
+          799890,
+          799891,
+          799892
+        ],
+        "mask_and_direct_with_two_fillers": [
+          799881,
+          799883,
+          799886,
+          799888,
+          799889,
+          799890,
+          799891,
+          799892
+        ]
+      },
+      "matched_vectors": 512,
+      "IF0_IF1": [
+        256,
+        256
+      ],
+      "reads_per_vector": 1,
+      "compacted_mask_bytes": 2,
+      "certified_unused_bytes": 0,
+      "removed_effective_JMPs_per_selected_execution": 0
+    },
+    {
+      "site_RVA": 799986,
+      "entries": 21439,
+      "instructions": {
+        "original": "25ff7fffff81cb00800000e9ea4b0600",
+        "mask_and_direct_with_two_fillers": "80e47f81cb008000009090e9054c0600",
+        "direct_only": "25ff7fffff81cb00800000e9054c0600"
+      },
+      "paths": {
+        "original": [
+          799968,
+          799971,
+          799974,
+          799979,
+          799985,
+          1212640,
+          1212641
+        ],
+        "mask_and_direct_with_two_fillers": [
+          799968,
+          799971,
+          799974,
+          799977,
+          799983,
+          799984,
+          799985
+        ],
+        "direct_only": [
+          799968,
+          799971,
+          799974,
+          799979,
+          799985
+        ]
+      },
+      "matched_vectors": 512,
+      "IF0_IF1": [
+        256,
+        256
+      ],
+      "reads_per_vector": 2,
+      "compacted_mask_bytes": 2,
+      "certified_unused_bytes": 0,
+      "removed_effective_JMPs_per_selected_execution": 1
+    },
+    {
+      "site_RVA": 800219,
+      "entries": 13736,
+      "instructions": {
+        "original": "25ff7fffff81cb00800000e9814b0600",
+        "mask_and_direct_with_two_fillers": "80e47f81cb008000009090e99c4b0600",
+        "direct_only": "25ff7fffff81cb00800000e99c4b0600"
+      },
+      "paths": {
+        "original": [
+          800201,
+          800204,
+          800207,
+          800212,
+          800218,
+          1212768,
+          1212769
+        ],
+        "mask_and_direct_with_two_fillers": [
+          800201,
+          800204,
+          800207,
+          800210,
+          800216,
+          800217,
+          800218
+        ],
+        "direct_only": [
+          800201,
+          800204,
+          800207,
+          800212,
+          800218
+        ]
+      },
+      "matched_vectors": 512,
+      "IF0_IF1": [
+        256,
+        256
+      ],
+      "reads_per_vector": 2,
+      "compacted_mask_bytes": 2,
+      "certified_unused_bytes": 0,
+      "removed_effective_JMPs_per_selected_execution": 1
+    },
+    {
+      "site_RVA": 800415,
+      "entries": 5307,
+      "instructions": {
+        "original": "25ff7fffff81cb00800000e93d4b0600",
+        "mask_and_direct_with_two_fillers": "80e47f81cb008000009090e9584b0600",
+        "direct_only": "25ff7fffff81cb00800000e9584b0600"
+      },
+      "paths": {
+        "original": [
+          800397,
+          800400,
+          800403,
+          800408,
+          800414,
+          1212896,
+          1212897
+        ],
+        "mask_and_direct_with_two_fillers": [
+          800397,
+          800400,
+          800403,
+          800406,
+          800412,
+          800413,
+          800414
+        ],
+        "direct_only": [
+          800397,
+          800400,
+          800403,
+          800408,
+          800414
+        ]
+      },
+      "matched_vectors": 512,
+      "IF0_IF1": [
+        256,
+        256
+      ],
+      "reads_per_vector": 2,
+      "compacted_mask_bytes": 2,
+      "certified_unused_bytes": 0,
+      "removed_effective_JMPs_per_selected_execution": 1
+    },
+    {
+      "site_RVA": 799856,
+      "entries": 5217,
+      "instructions": {
+        "original": "25ff7fffff8bd04290e9854b0600",
+        "mask_and_direct_with_two_fillers": "80e47f8bd042909090e9854b0600"
+      },
+      "paths": {
+        "original": [
+          799845,
+          799847,
+          799852,
+          799854,
+          799855,
+          799856
+        ],
+        "mask_and_direct_with_two_fillers": [
+          799845,
+          799847,
+          799850,
+          799852,
+          799853,
+          799854,
+          799855,
+          799856
+        ]
+      },
+      "matched_vectors": 512,
+      "IF0_IF1": [
+        256,
+        256
+      ],
+      "reads_per_vector": 1,
+      "compacted_mask_bytes": 2,
+      "certified_unused_bytes": 0,
+      "removed_effective_JMPs_per_selected_execution": 0
+    }
+  ],
+  "mask_vectors": 2560,
+  "direct_only_vectors": 1536,
+  "dynamic_mask_coverage": 70724,
+  "dynamic_direct_coverage": 40482,
+  "limits": [
+    "Conditional on normal UP path in the sealed capture. Stop immediately before PUSHFD/CLI/PUSHAD. No claims about re-executing the atomic operation, OS interrupts or cycles.",
+    "Input reads independently controlled by the test harness. No memory writes by the tested code. No assumption that two reads of an address are equal.",
+    "AND AH changes intermediate SF/ZF/PF. Final INC/DEC resets arithmetic flags except CF=0; OR overwrites them except undefined AF, which is compared empirically only. No AF universality inferred.",
+    "The two fillers keep the original JMP and LOCK positions for the semantic test. These bytes are still executed. No PE space reclaimed."
+  ]
+}

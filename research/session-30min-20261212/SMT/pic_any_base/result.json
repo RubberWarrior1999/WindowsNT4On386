@@ -1,0 +1,19 @@
+{
+  "name": "pic_any_base",
+  "entry_domain": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\pic_any_base\\entry-domain.smt2",
+    "sha256": "78b50bbc67b6de2b5ff29ec650f8ab98362bf8c76ef0b03aeb0b9e115824ab74",
+    "status": "sat",
+    "witness": "[]",
+    "unknown_reason": null
+  },
+  "accepted": true,
+  "violation": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\pic_any_base\\violation.smt2",
+    "sha256": "aafbe0670cb1eb02fb9be96fede9d1438939fa1e91a1044f160e757b08588a79",
+    "status": "unsat",
+    "witness": null,
+    "unknown_reason": null
+  },
+  "status": "PROVED_NONVACUOUS"
+}

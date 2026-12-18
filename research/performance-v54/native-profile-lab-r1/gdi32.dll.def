@@ -1,0 +1,4 @@
+LIBRARY gdi32.dll
+EXPORTS
+BitBlt@36
+GetPixel@12

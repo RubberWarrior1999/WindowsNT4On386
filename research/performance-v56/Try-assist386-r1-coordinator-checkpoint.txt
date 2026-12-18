@@ -1,0 +1,1 @@
+Closed checkpoint verified: closed-checkpoint-delta.zip 875128 bytes; working disks may be reused

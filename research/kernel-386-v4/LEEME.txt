@@ -1,0 +1,30 @@
+NT4 experimental para Am386DX40 + 387 + 32 MiB, una CPU.
+
+Cambios de v4:
+- Conserva la corrección del filtro de CPU y la emulación del kernel de v2c.
+- Emula los siete sitios XADD/CMPXCHG de la NTDLL original en modo usuario.
+- Usa el manejador de fallos de página de NT para copia al escribir y memoria
+  de usuario ausente; reintenta sin cambiar los datos ni registros antes del fallo.
+- Emula los 62 sitios XADD del NTFS original. Localiza el controlador mediante
+  la lista de módulos cargados y verifica nombre, checksum, RVA y bytes exactos.
+  No depende de una dirección fija de carga del controlador.
+
+Todas las operaciones atómicas se ejecutan con interrupciones deshabilitadas
+y una sola CPU. Se validan permisos y límites de memoria antes de escribir.
+Otros binarios y formas de instrucción permanecen fuera del soporte experimental.
+
+Pruebas: 2725 casos, incluyendo flags, memoria, registros, rechazos, COW/paginación,
+distintas direcciones de carga de NTFS y rechazo de módulos con nombre/checksum
+diferente. Se preservan todas las entradas de relocación de los dos kernels.
+El código agregado queda antes de la sección que SETUPLDR elimina al cargar.
+
+ISO: Windows NT 4.0 - 386 kernel v4 experimental.iso
+SHA256: 47175f52e7ef1943718922e16149dfa857c20b2498717e69da06ea8b52929593
+
+Evidencia de la evolución: reports/bsod-71-diagnosis.json,
+reports/kernel-v3-first-test.json y reports/kernel-v3b-result.json.
+Prueba de arranque final: consultar reports/kernel-386-v4-result.json.
+No se afirma que la instalación completa esté terminada.
+
+La VM original-386 apunta a esta ISO. Su configuración previa se conserva
+en vm/original-386/86box.cfg.before-kernel-v4. Las ISOs originales se conservan.

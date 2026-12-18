@@ -1,0 +1,24 @@
+LIBRARY KERNEL32.DLL
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+ExitProcess@4
+FlushFileBuffers@4
+GetCurrentProcess@0
+GetCurrentProcessId@0
+GetCurrentThreadId@0
+GetLastError@0
+GetModuleHandleA@4
+GetProcAddress@8
+GetTickCount@0
+GetWindowsDirectoryA@8
+GlobalMemoryStatus@4
+LoadLibraryA@4
+lstrcatA@8
+lstrcmpiA@8
+lstrcpyA@8
+ReadFile@20
+SetErrorMode@4
+SetFilePointer@16
+Sleep@4
+WriteFile@20

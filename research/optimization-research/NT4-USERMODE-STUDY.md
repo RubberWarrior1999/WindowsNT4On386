@@ -1,0 +1,2 @@
+# Modo usuario
+397 DLL de System32, 368 PE. Ver dll.json y user-coverage.json. KERNEL32 conserva retorno vivo en 511A,512E,5169. CSRSRV 2179 registró 167 #UD históricos. LOCK SUB y CMC conserva seis banderas al final, EAX transitorio difiere. 1536 pares privados en seis puntos. CX8 NTDLL 375F4/37616 omitido según 24 guardas en capturas. No implica frecuencia cero.

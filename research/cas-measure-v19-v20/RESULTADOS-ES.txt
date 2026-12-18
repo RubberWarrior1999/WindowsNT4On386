@@ -1,0 +1,11 @@
+MEDICION DE INTERLOCKEDCOMPAREEXCHANGE: v20 FRENTE A v19 - 2026-12-02
+
+success: v19 33.399054 us/llamada; v20 31.087043 us/llamada.
+Relacion v19/v20 1.074372x; reduccion de tiempo 6.922%; cambio de rendimiento 7.437%.
+
+mismatch: v19 33.304643 us/llamada; v20 30.945558 us/llamada.
+Relacion v19/v20 1.076233x; reduccion de tiempo 7.083%; cambio de rendimiento 7.623%.
+
+Metodo: Am386 DX40 + 387, 32 MiB, 86Box 5.2, dynarec desactivado. Dos arranques consecutivos invisibles, mismo disco base y ejecutable de prueba; solo cambia el kernel/KERNEL32 de cada publicacion. 4096 llamadas de calentamiento por caso, ocho bloques de 30000 llamadas por caso: 480000 medidas por version. Orden alternado exito/fallo y fallo/exito. NtQueryPerformanceCounter a 1193182 Hz. Lectura de RAM retrasada hasta que los bloques terminaron; datos fijados en memoria. Binarios de publicacion exactos sin contadores de diagnostico.
+
+Tiempo por llamada incluye el mismo bucle (reiniciar dato, argumentos y salto). Memoria alineada y residente, sin contencion ni fallos de pagina/acceso. Son tiempos de emulacion, no hardware fisico ni aceleracion global de Windows. Ocho bloques en un arranque por version; no se presenta como ocho arranques independientes. Valores completos y rangos: results.json y blocks.csv. El disco v20 activo y el respaldo v19 quedaron intactos.

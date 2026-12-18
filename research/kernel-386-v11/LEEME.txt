@@ -1,0 +1,34 @@
+Windows NT 4 en Am386DX40 + 387 + 32 MiB: parche experimental v11
+
+Estado: llega a Setup is initializing, pero encuentra STOP 1E en VGA.DLL+7E26 (BSWAP EDX). La version v12 amplia la cobertura del controlador VGA.
+
+El reinicio sin BSOD de v9 era solicitado por Winlogon al fallar el lanzamiento del instalador. Una sonda temporal en un clon mostro RegOpenKeyW = ERROR_INVALID_HANDLE. La pagina COW con los identificadores cacheados de ADVAPI32 era compartida entre procesos; los accesos de escritura del kernel en el 386 no disparaban la privatizacion prevista. v10 pide una copia privada a MmAccessFault antes de reintentar un acceso que haya traido una pagina COW de usuario. Las capturas de v10 confirman paginas privadas, identificadores HKLM correctos y setup.exe iniciado.
+
+Despues, WIN32K llamaba a ntoskrnl!InterlockedCompareExchange en 8013E3C8 con ECX=7FFDF0C4, un campo valido del TEB de usuario. El antiguo filtro de atomicos del kernel admitia solo operandos con direcciones de supervisor y producia STOP 1E. v11 admite tambien operandos de usuario dentro de MmUserProbeAddress, comprobando U/S y escritura en PDE/PTE. Mantiene los sitios y bytes exactos, la CPU 386 unica, los limites de RAM y pagina, las comprobaciones de modulo, flags y los reintentos de paginacion/COW nativos. Las direcciones de kernel conservan su politica de paginas de supervisor.
+
+Validacion: 8600 casos UP/MP pasados: 5935 regresiones de instrucciones, 1481 accesos desde kernel a paginas de usuario, 504 casos de las cinco funciones Interlocked completas de KERNEL32 y 680 casos de la envoltura nativa COW/ABI. Unicorn es referencia de semantica, no prueba de soporte fisico 386. ISO/Joliet y la imagen de arranque fueron verificados. El disco v11 es una copia de v8 con el kernel actualizado; los bytes ajenos a la asignacion del kernel, tamanos y FAT se verifican sin cambios. Winlogon es el original, sin sondas ni bloqueo de reinicio.
+
+Disco activo: vm/original-386/disk-386-v11.img
+Configuracion previa: vm/original-386/86box.cfg.before-kernel-v11
+Se conservan el disco de origen v8 y las capturas de fallos anteriores.
+
+Limites: para las builds exactas comprobadas y una CPU 386. La privatizacion anticipada de COW puede consumir mas RAM. No implementa por completo la proteccion de escritura de supervisor del 486. Abrir el asistente no acredita haber completado la instalacion.
+
+Evidencia: reports/386-cow-reboot-diagnosis.json, reports/kernel-v10-stop-diagnosis.json, reports/kernel-386-v11-tests.json, reports/kernel-386-v11-user-operand-tests.json, reports/kernel-386-v11-cow-tests.json, reports/kernel-v11-installed.json. El resultado de arranque se documentara en reports/kernel-v11-runtime.json.
+
+Reproduccion (instalar kernel en disco solo con la VM apagada):
+ python kernel_386_v11.py
+ python test_kernel_386_v11.py
+ python test_interlocked_v11.py
+ python test_cow_v11.py
+ python make_kernel_386_iso.py --v11
+ python install_kernel_v11.py
+ python verify_cow_v11_runtime.py [etiqueta-de-captura]
+Los creadores de ISO/disco rechazan sobrescribir resultados existentes.
+
+Referencia Microsoft sobre las comprobaciones historicas de escritura del kernel:
+https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-probeforwrite
+
+ISO: Windows NT 4.0 - 386 kernel v11 experimental.iso
+SHA256: f71d0633b553c3089321b2cefa0b52088c82ca7db650d673b34917b94075aca1
+Kernel UP SHA256: 38ee95fe0d093ad97c3909f9155f6ace7f923ce1b409739b81675c5059d2a8ee

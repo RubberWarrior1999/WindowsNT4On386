@@ -1,0 +1,15 @@
+cli;mov ax,16;mov ds,ax;mov es,ax;mov ss,ax;mov fs,ax;mov gs,ax;mov esp,0x90000;mov [0x80038],edx;
+    mov dword ptr [0x80000],0x45f10001;xor ecx,ecx;
+    mov word ptr [0x71000],31;mov dword ptr [0x71002],0x70000;
+    lea eax,[dbhandler];mov word ptr [0x70008],ax;shr eax,16;mov word ptr [0x7000e],ax;mov word ptr [0x7000a],8;mov word ptr [0x7000c],0x8e00;
+    lea eax,[bphandler];mov word ptr [0x70018],ax;shr eax,16;mov word ptr [0x7001e],ax;mov word ptr [0x7001a],8;mov word ptr [0x7001c],0x8e00;lidt [0x71000];
+    pushfd;or dword ptr [esp],0x10000;push 8;lea eax,[first];push eax;iretd;first:nop;int3;
+    pushfd;and dword ptr [esp],0xfffeffff;push 8;lea eax,[second];push eax;iretd;second:nop;int3;
+    mov dword ptr [0x80030],0;lea eax,[probe0];mov dr0,eax;mov eax,0x401;mov dr7,eax;
+    pushfd;and dword ptr [esp],0xfffeffff;push 8;lea eax,[probe0];push eax;iretd;probe0:nop;
+    xor eax,eax;mov dr7,eax;mov dword ptr [0x80030],1;lea eax,[probe1];mov dr0,eax;mov eax,0x401;mov dr7,eax;mov edi,2;
+    pushfd;or dword ptr [esp],0x10000;push 8;lea eax,[probe1];push eax;iretd;probe1:nop;dec edi;jnz probe1;
+    xor eax,eax;mov dr7,eax;mov dword ptr [0x80030],2;pushfd;or dword ptr [esp],0x100;popfd;nop;
+    mov ecx,3000000;flush:dec ecx;jnz flush;mov dword ptr [0x80000],0x45f1d00d;stop:hlt;jmp stop;
+    bphandler:push eax;mov eax,[esp+12];mov [0x80010+ecx*4],eax;inc ecx;pop eax;iretd;
+    dbhandler:pushad;mov ebx,[0x80030];inc dword ptr [0x80020+ebx*4];mov eax,dr6;mov [0x80040+ebx*4],eax;xor eax,eax;mov dr7,eax;and dword ptr [esp+40],0xfffffeff;popad;iretd;

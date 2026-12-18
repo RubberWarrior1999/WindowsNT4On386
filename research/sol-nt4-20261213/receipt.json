@@ -1,0 +1,14 @@
+{
+  "revision": 2,
+  "time": "2026-12-13T19:16:38.484158+00:00",
+  "manifest": "manifest.json",
+  "sha256": "79df3643a85512b8fa4b7764ad740d7f168a88b93a79502f408ab8097bf23863",
+  "count": 14,
+  "parent_receipt": "832141544ef50eb9914abaa471050e4a3afb02511c28ad64ee930571fd827d2a",
+  "parent_manifest": "154ec0042ba2495f68e26f54db85df3a7eb913628ef3c8cca88540e44e80197a",
+  "indexed": 121,
+  "minutes_prepared": 420,
+  "first": "W1",
+  "authorized": false,
+  "experiments_started": 0
+}

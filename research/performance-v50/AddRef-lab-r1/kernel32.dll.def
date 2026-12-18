@@ -1,0 +1,21 @@
+LIBRARY kernel32.dll
+EXPORTS
+CloseHandle@4
+CreateFileA@28
+CreateThread@24
+ExitProcess@4
+FlushFileBuffers@4
+GetModuleHandleA@4
+GetProcAddress@8
+MapViewOfFileEx@24
+OpenFileMappingA@12
+QueryPerformanceCounter@4
+QueryPerformanceFrequency@4
+SetErrorMode@4
+Sleep@4
+VirtualAlloc@16
+VirtualFree@12
+VirtualLock@8
+VirtualUnlock@8
+WaitForMultipleObjects@16
+WriteFile@20

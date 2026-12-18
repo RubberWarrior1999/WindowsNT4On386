@@ -1,0 +1,14 @@
+{
+  "time_UTC": "2026-12-12T23:33:09.176120+00:00",
+  "manifest": "S30-FINAL-20261212.json",
+  "manifest_sha256": "23e2f5733358aeddfc784db3786d04fe0dd0849458e9d8a7df3671f9ae5041de",
+  "report_sha256": "ce8fc79d40b007dcc0f03a1a3837638f52863ea24317e6ad9e876e61368722e7",
+  "count": 198,
+  "checkpoint_valid": true,
+  "coordinators_closed": true,
+  "root_log_hashes": {
+    "CURRENT-STATE.md": "2ca0ec977c3d68588ff48c0a83e54173b1a192ab0942686ce3d3256a6b5791c8",
+    "INTERRUPTIONS.md": "78b69ca3599fcae3fe144a2f9aa0d3d3b67287b7cb0947220d3438e4d3546554"
+  },
+  "deadline_met": false
+}

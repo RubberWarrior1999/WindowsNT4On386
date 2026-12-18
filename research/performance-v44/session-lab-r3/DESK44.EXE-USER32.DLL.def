@@ -1,0 +1,19 @@
+LIBRARY USER32.DLL
+EXPORTS
+BeginPaint@8
+CreateWindowExA@48
+DefWindowProcA@16
+DestroyWindow@4
+DispatchMessageA@4
+EndPaint@8
+FillRect@12
+GetClientRect@8
+GetProcessWindowStation@0
+GetThreadDesktop@4
+InvalidateRect@12
+LoadCursorA@8
+PeekMessageA@20
+RegisterClassA@4
+ShowWindow@8
+TranslateMessage@4
+UpdateWindow@4

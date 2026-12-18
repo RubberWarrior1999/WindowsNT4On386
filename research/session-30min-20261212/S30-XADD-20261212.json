@@ -1,0 +1,553 @@
+{
+  "time_UTC": "2026-12-12T23:02:27.773317+00:00",
+  "label": "S30-XADD-20261212",
+  "files": [
+    {
+      "path": "analyze_gap19.py",
+      "sha256": "c23b933c2d2ba63b86007bb16a3d6af66a13ac4f49318f907f5c3fb4091bfb00",
+      "size": 5265
+    },
+    {
+      "path": "analyze_gap5.py",
+      "sha256": "102270d59ad37f71bdda883edb0a737d75bb97774c985b1a9815b965f2aeb9b4",
+      "size": 5263
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/ANALYZING.log",
+      "sha256": "c421c3cbc80c6a0f7f9fc82d882c12a966a7d45def03ded9ece3a718c3398321",
+      "size": 301
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/boundaries.txt",
+      "sha256": "fbcc7e1c7b328d39b5c6c4c30d663871d3fc818ae6dc375dcd8156515f3c7cf2",
+      "size": 54
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/payload.bin",
+      "sha256": "88af34901443a137ed029dd25e1eb54a8122eed8dc1bcf4b5a3de78d317a594e",
+      "size": 57376
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/predeclared.json",
+      "sha256": "b3050161bc54a175ff74fab7f38e6418f679aaf98f947bb334b649e9fb50b484",
+      "size": 70080
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/boundaries.jsonl",
+      "sha256": "20900ad1df9f9b159092681f835bdc53c7a568c2bd2fddc2d1fca4e7250d9071",
+      "size": 414957
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/console.txt",
+      "sha256": "ab345576e2130e2e9e7d3f421a07baee7b27a05e2ec92608a2a29c19054c0836",
+      "size": 90812
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/reports/rom/86box.log",
+      "sha256": "461b2544a0c3433727463fc5d69e219c7c9175d98bcca94e01ed6ab264da5bd2",
+      "size": 1120
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/reports/rom/checkpoint-30.json",
+      "sha256": "5c254ebd7697a4e96b41a7563fc4622d148d824f79f909d2dc4b22a4c90a788e",
+      "size": 79204
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/reports/rom/checkpoint-60.json",
+      "sha256": "13efa23386f3ee6d20f30117defe0ad796d77f5149a140171b45c43fde4231f5",
+      "size": 90202
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/reports/rom/guest-ram.bin",
+      "sha256": "8cc088278e2446ad49156bf4cb204df0a1b4cb4de8d19a64430719cca4584c1a",
+      "size": 33554432
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/reports/rom/result.json",
+      "sha256": "a19631b9508125ffec77631dfb69bcc569aa3c6f0867c55c9832a7daba764eed",
+      "size": 90605
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/vm/86box.cfg",
+      "sha256": "43e5791e7d5dc73dc2f73e4b7f9dcdd93dc83cd041106095339295b0381129f8",
+      "size": 465
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1/vm/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "ced6f35a65c03b30a502cd54eb81d97ea53aeec4ddc6167bf35ba8ca81090da9",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1-analysis.json",
+      "sha256": "e9e8f3bca731c54a95d7e5250599a676de7964879e7b25e20ff08faeca872c38",
+      "size": 181271
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/r1-receipt.json",
+      "sha256": "fbf49dcc7b73b639b63804bf94277cc9c3b12d8c4121b078382d69f2e3f20958",
+      "size": 918
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/RUNNING.log",
+      "sha256": "642c46f8f86d6b625e47a751ec9fd6e883b028ec6a90eb5e693ed18e2705b605",
+      "size": 116
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/source.asm",
+      "sha256": "bd5330ff1cb443a9aa76854aef6fecf0a6c10a5b6d29df7ae1140b936084640b",
+      "size": 4732
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/template/86box.cfg",
+      "sha256": "8370a27e663011502a0cd6ede8f43f57cddda4a5104e2493c8df6d6fa7ebb682",
+      "size": 325
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/measurement/template/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "ced6f35a65c03b30a502cd54eb81d97ea53aeec4ddc6167bf35ba8ca81090da9",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/ANALYZING.log",
+      "sha256": "78f1f62c10e77cda832200ee9540d908140c5b7ca08855b5fde8d65d1b7dca34",
+      "size": 133
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/boundaries.txt",
+      "sha256": "aa192274a9d2991c66ac08e2bbadd462066368caf680cb7835dd7cb2fdcb84d8",
+      "size": 54
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/payload.bin",
+      "sha256": "9e7b1cde1c8d510dc1906529da828a318ea75f3526fff995d6be595610229f86",
+      "size": 57376
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/predeclared.json",
+      "sha256": "cfe99cee024aed505f32e6cc8865a94ddfeb22dd4d1aad59a015a20fa66b3a7d",
+      "size": 3263
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/boundaries.jsonl",
+      "sha256": "e945dfe134f728d8bd14acc35b8dce29533b069cdce8ce5ce90e582442df61de",
+      "size": 4236
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/console.txt",
+      "sha256": "f546a5e5305b857196ebbc80ff613bc51731fdf439847eddfd4f4d7c40e0e926",
+      "size": 2335
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/reports/rom/86box.log",
+      "sha256": "33fe8e41a5382dab1ceca04b83b5b4c81080b6069f8992794f5478b9c4def917",
+      "size": 1128
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/reports/rom/checkpoint-30.json",
+      "sha256": "199eb09d4a95e8ac55f8771e36d0b3ddf6f43cc6f62080a6b7be4f43cf064991",
+      "size": 1805
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/reports/rom/guest-ram.bin",
+      "sha256": "adbb582b71cb1b374246b08147144b40a52319af20b8803991e9073e4984480f",
+      "size": 33554432
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/reports/rom/result.json",
+      "sha256": "a1739c483d63bd1e89ff290528d901accfac3a56c51c5bae6ae1a891abd4eb8d",
+      "size": 2210
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/vm/86box.cfg",
+      "sha256": "44c68b66c150cb5006b9da95b3a53ec3184fd06adac1929ce8c93060be1d7d5a",
+      "size": 465
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1/vm/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "7dfbcfc3f94ceec011c847fa524b05ec93be2b9fb9e7215bf2c62e95b967e8e0",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1-analysis.json",
+      "sha256": "77ef5bf44e6a923b9936ac37a30e393a0a004736a198e9ad1613222c844060ed",
+      "size": 3286
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/r1-receipt.json",
+      "sha256": "315c0d471fe6e7aade1cea6caf5cd6f8ebf386e157185d98caca6094f5634945",
+      "size": 916
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/RUNNING.log",
+      "sha256": "a790a0a63cae5d781a96fff3f3af9c3ca8101466606e18b162af080758b12a83",
+      "size": 118
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/source.asm",
+      "sha256": "4114f0f1e196eba31fd7fcb0a90c42eb45d8088012ac56ea504616509e7c526b",
+      "size": 4730
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/template/86box.cfg",
+      "sha256": "8370a27e663011502a0cd6ede8f43f57cddda4a5104e2493c8df6d6fa7ebb682",
+      "size": 325
+    },
+    {
+      "path": "atomic-EA-FLAG-gap19-PIT/qualification/template/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "7dfbcfc3f94ceec011c847fa524b05ec93be2b9fb9e7215bf2c62e95b967e8e0",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/ANALYZING.log",
+      "sha256": "4dfbb2b3e162884e047b8c6f1fd9bd3abc355e8353632ec0bb19051dde0795b6",
+      "size": 302
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/boundaries.txt",
+      "sha256": "fbcc7e1c7b328d39b5c6c4c30d663871d3fc818ae6dc375dcd8156515f3c7cf2",
+      "size": 54
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/payload.bin",
+      "sha256": "835fcc3324fa80d71eb677e7177e82c84c35ce8a707b37147de99d5cf7ce5677",
+      "size": 57376
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/predeclared.json",
+      "sha256": "34b8fdc8d1310600008fe4096e8403479bd78b92c059531ae5d2e77c84eed97a",
+      "size": 70043
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/boundaries.jsonl",
+      "sha256": "b4d34c416811977b3eb7dd970af5807da08073148a6a4b14fc60d8f8c7ab5418",
+      "size": 414951
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/console.txt",
+      "sha256": "c6e39da26694d2ef01603138920194fd13c58e5cf3e95cdf5c5c1cd842352a82",
+      "size": 90722
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/reports/rom/86box.log",
+      "sha256": "f746a4a9deb1f338ff490c988eb634eeb312605f0c04c8f39209b5daba102d4e",
+      "size": 1116
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/reports/rom/checkpoint-30.json",
+      "sha256": "df7305176d09dc2a0dfb1ad5d5baa6d12ee1d6e8bba98b48e4598a479c8672f0",
+      "size": 90200
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/reports/rom/guest-ram.bin",
+      "sha256": "7dd1ca3edd2773954cbb21fe4422a8c2ca03a3506657acfb38525a424191a391",
+      "size": 33554432
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/reports/rom/result.json",
+      "sha256": "74d9dc937766e292225a456a6069d124721fcc2abd3e28b7597bad284e76e0c0",
+      "size": 90601
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/vm/86box.cfg",
+      "sha256": "896a7b53cd0a978c6a313e79c016e5747621cc80545abf20e9e43853fd36068e",
+      "size": 465
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1/vm/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "0a91491b1d363736a6fbe9d9843953d5a598fc7ada0b39d4d185dfd952fc629e",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1-analysis.json",
+      "sha256": "629c02600246c037b9d9bb2d6d9fd859d860f60983579d6b49fd3ea30dad144d",
+      "size": 181566
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/r1-receipt.json",
+      "sha256": "85af3c5491964d06869a65067cdde4238583c73f506af300b5b3012292f650c0",
+      "size": 918
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/RUNNING.log",
+      "sha256": "c823ba38e35e6ccc100229a04165f519dce48879f489774a9f9e08290075a846",
+      "size": 114
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/source.asm",
+      "sha256": "bd5330ff1cb443a9aa76854aef6fecf0a6c10a5b6d29df7ae1140b936084640b",
+      "size": 4732
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/template/86box.cfg",
+      "sha256": "8370a27e663011502a0cd6ede8f43f57cddda4a5104e2493c8df6d6fa7ebb682",
+      "size": 325
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/measurement/template/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "0a91491b1d363736a6fbe9d9843953d5a598fc7ada0b39d4d185dfd952fc629e",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/ANALYZING.log",
+      "sha256": "96343dadec32053df14a983a16e1ddcaec8854dc406a135b09efaa7d59494f81",
+      "size": 132
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/boundaries.txt",
+      "sha256": "aa192274a9d2991c66ac08e2bbadd462066368caf680cb7835dd7cb2fdcb84d8",
+      "size": 54
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/payload.bin",
+      "sha256": "d57400386e741f36501ef331a49660e1412bbf74dd51e36b256006c321bb5f6e",
+      "size": 57376
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/predeclared.json",
+      "sha256": "deca36c85159f9809322e15fbde5834cad7448b25a596b809929d74ba5b414c8",
+      "size": 3226
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/boundaries.jsonl",
+      "sha256": "693e6b89477f49492ea8e4e6a8165f177bddff0acc86f0fb8deb56e1c2b87ec9",
+      "size": 4236
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/console.txt",
+      "sha256": "a36fe8d88db96cc309620bf4754fe630614aebba1821c0cd2ddbdf6c639be1f9",
+      "size": 2333
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/reports/rom/86box.log",
+      "sha256": "22445a6960d2e8d98ba176f5c1a0731a0a3ccafcbcb5141ac38451fc6a76d71a",
+      "size": 1124
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/reports/rom/checkpoint-30.json",
+      "sha256": "b8aad51b7fc1a80d74cb0ebe1abc95199062770cb36132edf8d57e9dcb7abe36",
+      "size": 1805
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/reports/rom/guest-ram.bin",
+      "sha256": "ee62bfc6db7b7774b63b8e8162b0f2a17a3861881c3f2f4ae3a7c949003d6004",
+      "size": 33554432
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/reports/rom/result.json",
+      "sha256": "2cff178a43114bf19ea0e280be916e37dee003f734c687916f0decc0577cec08",
+      "size": 2209
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/vm/86box.cfg",
+      "sha256": "896fab8f4f847344c138283042bcc4d7a6d63a017fec2c52ac3cefda74d1588b",
+      "size": 465
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1/vm/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "de3d313493251425650290438a7943973bee181be463eb7a549268f79fed1d17",
+      "size": 65536
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1-analysis.json",
+      "sha256": "6e49611f7bd92a7b18be165000e1b886051cb59b9a22d1c0bf03b5584ea3294b",
+      "size": 3281
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/r1-receipt.json",
+      "sha256": "0e0cac5f16dfabcdcbb1a3d199d5fe2746925740a1b7c1143d3ddada2c725e7b",
+      "size": 916
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/RUNNING.log",
+      "sha256": "05cc17f258d07b015193658dd7b086bbb6f011e925afc57d8059ba906dac85fb",
+      "size": 116
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/source.asm",
+      "sha256": "4114f0f1e196eba31fd7fcb0a90c42eb45d8088012ac56ea504616509e7c526b",
+      "size": 4730
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/template/86box.cfg",
+      "sha256": "8370a27e663011502a0cd6ede8f43f57cddda4a5104e2493c8df6d6fa7ebb682",
+      "size": 325
+    },
+    {
+      "path": "atomic-EA-FLAG-gap5-PIT/qualification/template/roms/machines/asus386/ASUS_ISA-386C_BIOS.bin",
+      "sha256": "de3d313493251425650290438a7943973bee181be463eb7a549268f79fed1d17",
+      "size": 65536
+    },
+    {
+      "path": "branch-input.json",
+      "sha256": "10f16e501eafa98199b8232b9bbfb9165b0d8ad788d83cab2d3dd2d416b73970",
+      "size": 1092
+    },
+    {
+      "path": "branch_analyze.py",
+      "sha256": "7de62b6036bf7cb8dfa3736585e8094a7dabe8df85b489bc830ff72ee25d0e7f",
+      "size": 5272
+    },
+    {
+      "path": "branch_bank.py",
+      "sha256": "b13c0075c872128f6e7761487989b9faf3dce83a5bdb35ac0117e9340c6c804d",
+      "size": 15041
+    },
+    {
+      "path": "branch_prepare.py",
+      "sha256": "61338cff255441bef7ead754ac8eeaef94eecd16c6038782a69275a04b73a876",
+      "size": 6187
+    },
+    {
+      "path": "branch_run.py",
+      "sha256": "c03a579e8b136a6bfd5c2b79ccdd8ee95ce14d62df98c62233a2e5abc1e154af",
+      "size": 1717
+    },
+    {
+      "path": "candidate.py",
+      "sha256": "3453c83b28ef98de204a942a3c2ebbbc2b4c336f05dd0119498619cec5ce8c8e",
+      "size": 5582
+    },
+    {
+      "path": "coordinator.json",
+      "sha256": "991de5e9e90fc0b5f62d5cb1d2555dd1bdeb6cd87c13bf08a59a052153cf68a8",
+      "size": 130
+    },
+    {
+      "path": "gap19.py",
+      "sha256": "a286afb87f830d1b8f18a46cf9e57a4b2b7a26fe0b81fad077838e2e6309aef4",
+      "size": 13700
+    },
+    {
+      "path": "gap5.py",
+      "sha256": "d42b29274f99cf5284a7e8a1a79f4aa4deb800f061636d252f2a2099af5c41f8",
+      "size": 13654
+    },
+    {
+      "path": "idle.py",
+      "sha256": "9d264723ba56baa582134391a0277f8407eb69c59835743daeed093b45314eb0",
+      "size": 971
+    },
+    {
+      "path": "lab.py",
+      "sha256": "7867fa773b35be0365c2b86648ab80438f41675b2c12eb7d8d351a26001c8086",
+      "size": 2887
+    },
+    {
+      "path": "layout.json",
+      "sha256": "6bd5c48e4268acb7be0c7211005db61774eb8bb14c3b85f259697055332fb858",
+      "size": 9945
+    },
+    {
+      "path": "prepare_bank.py",
+      "sha256": "ffc7be9cdf4904895ded3c7462ba6d970d542be3ff9419f30b93e47b09ad4a09",
+      "size": 3339
+    },
+    {
+      "path": "proofs.json",
+      "sha256": "dd28914f908d8c5651ea5d0318b522cad30b5b17e696b5767ee9617545a09103",
+      "size": 772
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "eaa2e62c3a45181374db34d4f4140af716778fecf7dfeb154c3bc4f4c067d9b6",
+      "size": 1172
+    },
+    {
+      "path": "record.py",
+      "sha256": "03595abceae4c25da1d755d4b045576d6fbd95c85bf76929401ef67f1d2a8113",
+      "size": 1477
+    },
+    {
+      "path": "run_banks.py",
+      "sha256": "9eb094b958a539c5ab84cab6a2df78e908aab01987f8a1ca7775024852459342",
+      "size": 2262
+    },
+    {
+      "path": "SMT/pic_any_base/entry-domain.smt2",
+      "sha256": "78b50bbc67b6de2b5ff29ec650f8ab98362bf8c76ef0b03aeb0b9e115824ab74",
+      "size": 77
+    },
+    {
+      "path": "SMT/pic_any_base/result.json",
+      "sha256": "88ab94c538d3c14e1550ca235cfc02ab7459b320844918304ffb31e66f8beb51",
+      "size": 668
+    },
+    {
+      "path": "SMT/pic_any_base/violation.smt2",
+      "sha256": "aafbe0670cb1eb02fb9be96fede9d1438939fa1e91a1044f160e757b08588a79",
+      "size": 315
+    },
+    {
+      "path": "SMT/prefix19/entry-domain.smt2",
+      "sha256": "015cb1f965b8612240142966b53c07f0b1dc44b05f7d5778417e5d8296872970",
+      "size": 240
+    },
+    {
+      "path": "SMT/prefix19/result.json",
+      "sha256": "c4b054b156cdc756749da4ee2d8359508c5d311a709f6a1195ae2eba81a04e9c",
+      "size": 672
+    },
+    {
+      "path": "SMT/prefix19/violation.smt2",
+      "sha256": "746b4903d88d2c1044e59a2dbe4ec82257e54b234d267296f9a08fa1c602d5cc",
+      "size": 26856
+    },
+    {
+      "path": "SMT/tail19/entry-domain.smt2",
+      "sha256": "f3326332c653586118e1500e66bdfc4f854c25a92f3cf349fe276b0fca6df719",
+      "size": 243
+    },
+    {
+      "path": "SMT/tail19/result.json",
+      "sha256": "e16091014053ece4e514d7109f32c10ab49f806d7d8601ccb6c1716c36f19531",
+      "size": 667
+    },
+    {
+      "path": "SMT/tail19/violation.smt2",
+      "sha256": "ca9f053036409e3facbfc447ceb8bc11f25fc410f2fc9c637f938e9e17a774db",
+      "size": 19352
+    },
+    {
+      "path": "SMT/tail5/entry-domain.smt2",
+      "sha256": "f3326332c653586118e1500e66bdfc4f854c25a92f3cf349fe276b0fca6df719",
+      "size": 243
+    },
+    {
+      "path": "SMT/tail5/result.json",
+      "sha256": "3d2ed060cf934e82999b343fa94bb64edd9034476751769dd813fbe7f8619393",
+      "size": 664
+    },
+    {
+      "path": "SMT/tail5/violation.smt2",
+      "sha256": "1197d8e89dc570643cbdd4278e3c86b6de6e08d91d862abac16087fbe2b9afd9",
+      "size": 19348
+    },
+    {
+      "path": "start.json",
+      "sha256": "28d8ef06f64cf3535d9b32cae65582ec513ec46afd568dbf8b20f2cf24922515",
+      "size": 848
+    },
+    {
+      "path": "xadd-gap19.bin",
+      "sha256": "31a6b2dfe618889108c47c85f412a2dfd7ca0033c157c809a5cc90013ad749ce",
+      "size": 87
+    },
+    {
+      "path": "xadd-gap5.bin",
+      "sha256": "20639c8a0c3471b39132ff4c9965d7e6f1dafd65bafcfd9cffda5b5378b6b2dd",
+      "size": 87
+    }
+  ],
+  "state": "XADD banco ROM finalizado. 4 pruebas SMT, 8 calificaciones y 768 muestras PIT. Medianas gap5 3.012 y 2.996, gap19 8.970 y 9.003 ciclos. No sumar. Pendiente demostrar propiedad de posiciones de pila y validar retornos de gap19. Apartado WIN32K en trabajo independiente, ver branch-status.json. No duplicar bancos ni tocar WORK.",
+  "bytes": 137158842,
+  "excluded": [
+    "audit",
+    "branch-status.json",
+    "contracts",
+    "inline",
+    "preflights",
+    "win32k-redirect-PIT"
+  ],
+  "closure": false,
+  "protected_PE_changed": false
+}

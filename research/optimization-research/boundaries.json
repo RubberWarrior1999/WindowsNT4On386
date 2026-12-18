@@ -1,0 +1,138 @@
+{
+  "time": "2026-12-13T18:50:29.590481+00:00",
+  "lifetimes": {
+    "summary": [
+      {
+        "policy": "address",
+        "results": {
+          "valid": 6,
+          "stale": 10,
+          "rejected": 16,
+          "revoked": 3
+        }
+      },
+      {
+        "policy": "generation_once",
+        "results": {
+          "valid": 6,
+          "stale": 6,
+          "rejected": 20,
+          "revoked": 3
+        }
+      },
+      {
+        "policy": "pinned",
+        "results": {
+          "valid": 11,
+          "revoked": 4,
+          "rejected": 20
+        }
+      },
+      {
+        "policy": "pinned_and_permission",
+        "results": {
+          "valid": 11,
+          "rejected_permission": 4,
+          "rejected": 20
+        }
+      }
+    ],
+    "witnesses": [
+      {
+        "policy": "address",
+        "type": "valid",
+        "events": "RACDFNV"
+      },
+      {
+        "policy": "address",
+        "type": "stale",
+        "events": "RAFCDNV"
+      },
+      {
+        "policy": "address",
+        "type": "rejected",
+        "events": "RFACDNV"
+      },
+      {
+        "policy": "address",
+        "type": "revoked",
+        "events": "FNRAVCD"
+      },
+      {
+        "policy": "generation_once",
+        "type": "valid",
+        "events": "RACDFNV"
+      },
+      {
+        "policy": "generation_once",
+        "type": "stale",
+        "events": "RAFCDNV"
+      },
+      {
+        "policy": "generation_once",
+        "type": "rejected",
+        "events": "RFACDNV"
+      },
+      {
+        "policy": "generation_once",
+        "type": "revoked",
+        "events": "FNRAVCD"
+      },
+      {
+        "policy": "pinned",
+        "type": "valid",
+        "events": "RACDFNV"
+      },
+      {
+        "policy": "pinned",
+        "type": "revoked",
+        "events": "RAFNVCD"
+      },
+      {
+        "policy": "pinned",
+        "type": "rejected",
+        "events": "RFACDNV"
+      },
+      {
+        "policy": "pinned_and_permission",
+        "type": "valid",
+        "events": "RACDFNV"
+      },
+      {
+        "policy": "pinned_and_permission",
+        "type": "rejected_permission",
+        "events": "RAFNVCD"
+      },
+      {
+        "policy": "pinned_and_permission",
+        "type": "rejected",
+        "events": "RFACDNV"
+      }
+    ],
+    "events": "R snapshot generation, A validate/acquire, C consume, D release. F retire only if unpinned, N new generation at same address if retired, V revoke permission. Monotonic generation, no wrap, validation atomic with pin and permissions checked atomically with use only in last model. No NT scheduler or allocator proof."
+  },
+  "direct": [
+    {
+      "site": "0xa00c34f1",
+      "diff": 2,
+      "other_targets": [
+        "0xa0127ffb",
+        "0xa01281e0"
+      ]
+    },
+    {
+      "site": "0xa00c35da",
+      "diff": 1,
+      "other_targets": []
+    },
+    {
+      "site": "0xa00c369e",
+      "diff": 1,
+      "other_targets": []
+    }
+  ],
+  "exclusions": [
+    "Byte mixtures are a conservative negative model, not observed tearing. Even single-byte changes lack an activation guarantee.",
+    "Guard 0xf7319 JE/POPAD/POPFD live until selection. A stale transfer after fusion can skip frame restoration. Quiescence, all incoming edges, CPU selection, cache visibility and rollback remain mandatory."
+  ]
+}

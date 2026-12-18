@@ -1,0 +1,4 @@
+LIBRARY comdlg32.dll
+EXPORTS
+ChooseColorA@4
+CommDlgExtendedError@0

@@ -1,0 +1,51 @@
+Windows NT 4 en Am386DX40 + 387 + 32 MiB: parche experimental v8
+
+Correcciones confirmadas:
+1. Los sitios atomicos admitidos del kernel y NTFS ahora resuelven operandos
+   no residentes o supervisor COW mediante el manejador de paginas nativo de
+   NT. Despues reintentan la instruccion, sin cambiar previamente sus operandos,
+   registros o flags. El codigo de fallo es 2 para ausente y 3 para COW.
+   La v6 no admitia esas paginas del kernel. WIN32K quedaba sin inicializar y
+   posteriormente enviaba un objeto nulo a ObReferenceObjectByPointer,
+   provocando STOP 50 con direccion FFFFFFF0.
+2. WIN32K tiene doce sitios XADD/CMPXCHG y tres BSWAP propios. La v8 admite
+   esos quince sitios con comprobacion de modulo, checksum, RVA y bytes.
+   BSWAP se emula conservando todos los registros ajenos y los flags guardados.
+   Esto permite completar los objetos de inicializacion que aun faltaban
+   tras v7, superando el STOP 1E/C0000005 en A005FF2C.
+
+Se conserva la cobertura anterior: kernel UP/MP, NTFS, nueve variantes de
+instrucciones NTDLL, y las cinco primitivas Interlocked de KERNEL32 en las
+variantes CD y UP instalada. Funciona para una sola CPU y las builds exactas
+verificadas; no constituye soporte general para otras versiones de NT.
+
+Validacion: 5493 casos pasados entre ambos kernels, con resultados/registros,
+flags, limites aritmeticos, ABI, reintento de Exchange, guardas de memoria,
+reubicacion de modulos y paginacion. El shim generado no contiene las
+instrucciones posteriores al 386 que emula.
+
+Prueba real: se cargo el shim v8 exacto en 86Box Am386DX40/387/32 MiB.
+Los objetos de WIN32K antes nulos se inicializaron. CSRSS y Winlogon permanecen
+activos; KiBugCheckData es cero en las capturas verificadas. Estas capturas
+son del sistema ejecutando y no presuponen una instantanea detenida consistente.
+Una prueba de control independiente con 486 en QEMU y discos snapshot llega
+al asistente grafico con la instalacion original, sin modificar sus discos.
+La finalizacion de la fase grafica de instalacion todavia requiere verificarse.
+
+Reproduccion:
+ python kernel_386_v8.py
+ python test_kernel_386_v8.py
+ python test_interlocked_v8.py
+ python make_kernel_386_iso.py --v8
+ python install_kernel_v8.py    (solo VM apagada; no sobreescribe salida existente)
+ python analyze_win32k_paging.py
+ python verify_kernel_v8_runtime.py [etiqueta-de-captura]
+
+Informes: reports/win32k-paging-diagnosis.json, kernel-v8-runtime.json,
+kernel-386-v8-tests.json, kernel-386-v8-interlocked-tests.json.
+
+Disco actual: vm/original-386/disk-386-v8.img.
+Se preservan v7, v6, el disco original y la configuracion anterior.
+El kernel requirio un cluster FAT16 libre adicional. Ambas copias de la FAT
+fueron verificadas; todos los otros bytes del disco se conservaron antes del
+arranque. La ISO v8 conserva la imagen de arranque y los arreglos anteriores.

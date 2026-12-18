@@ -1,0 +1,133 @@
+{
+  "time": "2026-12-13T18:34:42.414331+00:00",
+  "source": "f71403c92277af1c7778141133bab1d832b3279ceb2884bbdb2748a29669415c",
+  "module": "e0cb67065417b53f1592437855a877bf36d78b11c26492e40b003b1732acff07",
+  "ram": "83f45143c4edd2a54b2124c150c8ea188c167cc52c061d31e1e6dbaf63906efc",
+  "models": [
+    {
+      "tag": "zero-length-admitted",
+      "answer": "sat",
+      "witness": "[Length = 0, Offset = 0]"
+    },
+    {
+      "tag": "quarter-index-full",
+      "answer": "unsat",
+      "witness": null
+    },
+    {
+      "tag": "byte-size-all",
+      "answer": "unsat",
+      "witness": null
+    },
+    {
+      "tag": "without-zero-extension",
+      "answer": "sat",
+      "witness": "[Length = 0, Offset = 0]"
+    },
+    {
+      "tag": "base-sub",
+      "answer": "unsat",
+      "witness": null
+    },
+    {
+      "tag": "base-sub-invalid-offset",
+      "answer": "sat",
+      "witness": "[Offset = 2624, VA = 1471809788]"
+    },
+    {
+      "tag": "arbitrary-stack-negative",
+      "answer": "sat",
+      "witness": "[Offset = 2258431920, Length = 81788928]"
+    }
+  ],
+  "variants": [
+    {
+      "bytes": "33c08d53ff8bf28901c1ea0c81e6ff0f00000375f881e700f0ffffc1ee0c6603f28b55f88d34b5200000006689710466894106897910895118668b55fc895914660b55fe66095106",
+      "instructions": 20,
+      "body_bytes": 72,
+      "size_part": 34,
+      "operations": [
+        "xor eax, eax",
+        "lea edx, [ebx - 1]",
+        "mov esi, edx",
+        "mov dword ptr [ecx], eax",
+        "shr edx, 0xc",
+        "and esi, 0xfff",
+        "add esi, dword ptr [ebp - 8]",
+        "and edi, 0xfffff000",
+        "shr esi, 0xc",
+        "add si, dx",
+        "mov edx, dword ptr [ebp - 8]",
+        "lea esi, [esi*4 + 0x20]",
+        "mov word ptr [ecx + 4], si",
+        "mov word ptr [ecx + 6], ax",
+        "mov dword ptr [ecx + 0x10], edi",
+        "mov dword ptr [ecx + 0x18], edx",
+        "mov dx, word ptr [ebp - 4]",
+        "mov dword ptr [ecx + 0x14], ebx",
+        "or dx, word ptr [ebp - 2]",
+        "or word ptr [ecx + 6], dx"
+      ]
+    },
+    {
+      "bytes": "33c08d53ff8bf289018b55f801d6c1ee0c0fb7f681e700f0ffff8d34b5200000006689710466894106897910895118668b55fc895914660b55fe66095106",
+      "instructions": 18,
+      "body_bytes": 62,
+      "size_part": 24,
+      "operations": [
+        "xor eax, eax",
+        "lea edx, [ebx - 1]",
+        "mov esi, edx",
+        "mov dword ptr [ecx], eax",
+        "mov edx, dword ptr [ebp - 8]",
+        "add esi, edx",
+        "shr esi, 0xc",
+        "movzx esi, si",
+        "and edi, 0xfffff000",
+        "lea esi, [esi*4 + 0x20]",
+        "mov word ptr [ecx + 4], si",
+        "mov word ptr [ecx + 6], ax",
+        "mov dword ptr [ecx + 0x10], edi",
+        "mov dword ptr [ecx + 0x18], edx",
+        "mov dx, word ptr [ebp - 4]",
+        "mov dword ptr [ecx + 0x14], ebx",
+        "or dx, word ptr [ebp - 2]",
+        "or word ptr [ecx + 6], dx"
+      ]
+    },
+    {
+      "bytes": "33c08d53ff8bf289018b55f801d6c1ee0c0fb7f629d78d34b5200000006689710466894106897910895118668b55fc895914660b55fe66095106",
+      "instructions": 18,
+      "body_bytes": 58,
+      "size_part": 20,
+      "operations": [
+        "xor eax, eax",
+        "lea edx, [ebx - 1]",
+        "mov esi, edx",
+        "mov dword ptr [ecx], eax",
+        "mov edx, dword ptr [ebp - 8]",
+        "add esi, edx",
+        "shr esi, 0xc",
+        "movzx esi, si",
+        "sub edi, edx",
+        "lea esi, [esi*4 + 0x20]",
+        "mov word ptr [ecx + 4], si",
+        "mov word ptr [ecx + 6], ax",
+        "mov dword ptr [ecx + 0x10], edi",
+        "mov dword ptr [ecx + 0x18], edx",
+        "mov dx, word ptr [ebp - 4]",
+        "mov dword ptr [ecx + 0x14], ebx",
+        "or dx, word ptr [ebp - 2]",
+        "or word ptr [ecx + 6], dx"
+      ]
+    }
+  ],
+  "triples": 705,
+  "input_pairs_from_trace": 645,
+  "arithmetic_boundaries": 60,
+  "ordinary_disjoint_stack_and_header": true,
+  "earliest_common_live_flags": "117B7 OR DX,word ptr [EBP-2]; comparison after 117BB. AF undefined.",
+  "exception_window": "Different arithmetic FLAGS before OR, different EIP for header writes, one omitted stable stack read. No guarantee for faulting or externally inspected intermediate. No unmap, release, pointer or PFN policy changed.",
+  "no_reusable_PE": true,
+  "extreme_lengths_only_test_arithmetic_not_allocation": true
+}

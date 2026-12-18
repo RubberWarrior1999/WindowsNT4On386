@@ -1,0 +1,38 @@
+Windows NT 4 en Am386DX40 + 387 + 32 MiB: parche experimental v12
+
+Estado: arranque real confirmado hasta la pantalla interactiva Setup Options del asistente de Windows NT Workstation, con Next habilitado, sobre Am386DX40 + 387 + 32 MiB. Se superaron Copying Files y Preparing for Installation. Todavia no se acredita el fin de la instalacion.
+
+El reinicio sin BSOD de v9 era solicitado por Winlogon al fallar el lanzamiento del instalador. Una sonda temporal en un clon mostro RegOpenKeyW = ERROR_INVALID_HANDLE. La pagina COW con los identificadores cacheados de ADVAPI32 era compartida entre procesos; los accesos de escritura del kernel en el 386 no disparaban la privatizacion prevista. v10 pide una copia privada a MmAccessFault antes de reintentar un acceso que haya traido una pagina COW de usuario. Las capturas de v10 confirman paginas privadas, identificadores HKLM correctos y setup.exe iniciado.
+
+Despues, WIN32K llamaba a ntoskrnl!InterlockedCompareExchange en 8013E3C8 con ECX=7FFDF0C4, un campo valido del TEB de usuario. El antiguo filtro de atomicos del kernel admitia solo operandos con direcciones de supervisor y producia STOP 1E. v12 admite tambien operandos de usuario dentro de MmUserProbeAddress, comprobando U/S y escritura en PDE/PTE. Mantiene los sitios y bytes exactos, la CPU 386 unica, los limites de RAM y pagina, las comprobaciones de modulo, flags y los reintentos de paginacion/COW nativos. Las direcciones de kernel conservan su politica de paginas de supervisor.
+
+Validacion: 9510 casos cubiertos UP/MP: 5935 regresiones de instrucciones, 1481 accesos desde kernel a paginas de usuario, 504 casos de las cinco funciones Interlocked completas de KERNEL32 y 680 casos de la envoltura nativa COW/ABI. v12 agrega 910 casos de los trece BSWAP de VGA.DLL. Las 7416 pruebas de instrucciones de v11 se heredan al verificar su shim completo sin cambios; se repiten los 504 casos de KERNEL32 entrando por el nuevo dispatcher y los 680 casos COW sobre ambos kernels v12. Unicorn es referencia de semantica, no prueba de soporte fisico 386. ISO/Joliet y la imagen de arranque fueron verificados.
+
+VGA: la version v11 alcanzaba Setup is initializing y caia en VGA.DLL+7E26 (BSWAP EDX). v12 antepone un dispatcher de 832 bytes al manejador anterior, con trece sitios exactos. Identifica VGA.DLL por nombre, checksum, tamano cargado, RVA y bytes. Ejecuta el intercambio de bytes mediante XCHG/ROL del 386; preserva registros ajenos, flags e interrupciones al volver por el marco de NT. No modifica el controlador ni dibuja fuera de NT. Las pruebas verifican todos los sitios, varios registros/datos y rechazos por CPU, modo, nombre, checksum, tamano y bytes incorrectos. El disco v12 es una copia de v8 con el kernel actualizado; los bytes ajenos a la asignacion del kernel, tamanos y FAT se verifican sin cambios. Winlogon es el original, sin sondas ni bloqueo de reinicio.
+
+Disco activo: vm/original-386/disk-386-v12.img
+Configuracion previa: vm/original-386/86box.cfg.before-kernel-v12
+Se conservan el disco de origen v8 y las capturas de fallos anteriores.
+
+Limites: para las builds exactas comprobadas y una CPU 386. La privatizacion anticipada de COW puede consumir mas RAM. No implementa por completo la proteccion de escritura de supervisor del 486. Abrir el asistente no acredita haber completado la instalacion.
+
+Evidencia: reports/386-cow-reboot-diagnosis.json, reports/kernel-v10-stop-diagnosis.json, reports/kernel-386-v12-tests.json, reports/kernel-386-v11-user-operand-tests.json, reports/kernel-386-v12-cow-tests.json, reports/kernel-v12-installed.json. El resultado de arranque esta en reports/kernel-v12-runtime.json: shim y dispatcher exactos, CPU ejecutando NT, KiBugCheckData a cero, dos trabajadores CSR, setup.exe activo, paginas ADVAPI privadas/escribibles e identificadores HKLM de tipo Key correctos. La captura se tomo mientras la VM ejecutaba; no es una instantanea detenida coherente.
+
+Reproduccion (instalar kernel en disco solo con la VM apagada):
+ python kernel_386_v11.py
+ python kernel_386_v12.py
+ python test_kernel_386_v11.py
+ python test_vga_v12.py
+ python test_interlocked_v12.py
+ python test_cow_v12.py
+ python make_kernel_386_iso.py --v12
+ python install_kernel_v12.py
+ python verify_cow_v12_runtime.py [etiqueta-de-captura]
+Los creadores de ISO/disco rechazan sobrescribir resultados existentes.
+
+Referencia Microsoft sobre las comprobaciones historicas de escritura del kernel:
+https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-probeforwrite
+
+ISO: Windows NT 4.0 - 386 kernel v12 experimental.iso
+SHA256: 3cf48d8c30f11c9c5d319a68c83e36dd8b0ace20439df6ef4a7160183d38529d
+Kernel UP SHA256: 68bc421fe4aa1e3cc72eb5a6bda51b811da507b56189f523e0b8a71cec1af357

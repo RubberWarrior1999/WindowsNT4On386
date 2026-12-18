@@ -1,0 +1,1 @@
+mov ecx,15;rep stosd;lea edi,[edi+12];stosd;stosd;stosd;lea edi,[edi+36];stosd;stosd;

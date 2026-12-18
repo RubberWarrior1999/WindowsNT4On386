@@ -1,0 +1,15 @@
+{
+  "research": [
+    "private PIT incl dispatch, arithmetic, helpers, exception and 486",
+    "user DLL edition and ISA census",
+    "XADD synthesis and conditional arithmetic",
+    "CMPXCHG, CAS64 event model",
+    "MDL PFN censored phases",
+    "Pareto, integer planning and validators"
+  ],
+  "closing": [
+    "handoff Sol 420min",
+    "reports",
+    "seal"
+  ]
+}

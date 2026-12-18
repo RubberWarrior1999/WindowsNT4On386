@@ -1,0 +1,19 @@
+{
+  "name": "tail5",
+  "entry_domain": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\tail5\\entry-domain.smt2",
+    "sha256": "f3326332c653586118e1500e66bdfc4f854c25a92f3cf349fe276b0fca6df719",
+    "status": "sat",
+    "witness": "[S30tail_flags = 2]",
+    "unknown_reason": null
+  },
+  "accepted": true,
+  "violation": {
+    "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\session-30min-20261212\\SMT\\tail5\\violation.smt2",
+    "sha256": "1197d8e89dc570643cbdd4278e3c86b6de6e08d91d862abac16087fbe2b9afd9",
+    "status": "unsat",
+    "witness": null,
+    "unknown_reason": null
+  },
+  "status": "PROVED_NONVACUOUS"
+}

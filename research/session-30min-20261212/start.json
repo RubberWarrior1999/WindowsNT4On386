@@ -1,0 +1,25 @@
+{
+  "start_UTC": "2026-12-12T22:49:06+00:00",
+  "close_experiments_UTC": "2026-12-12T23:16:06+00:00",
+  "deadline_UTC": "2026-12-12T23:19:06+00:00",
+  "latest_native_start_UTC": "2026-12-12T23:11:06+00:00",
+  "parent": {
+    "checkpoint": "performance-v59\\checkpoints\\parent2218-verified-gap4-384-positive.json",
+    "sha256": "f3eaedb2af6ae7bde2eda31f33ddc73556a07e298ee9b26a9ecc65a018cb601b",
+    "verified": true
+  },
+  "verified_cas": 41,
+  "preflight": {
+    "parent_v58_bound": 6431404709,
+    "v59_physical_bytes": 70328384,
+    "combined_bound": 6703733093,
+    "free_bytes": 205944680448,
+    "estimate": 200000000,
+    "budget_bytes": 15000000000,
+    "reserve_bytes": 25000000000,
+    "freeze_large_below_bytes": 35000000000
+  },
+  "time_UTC": "2026-12-12T22:53:22.230037+00:00",
+  "protected_PE_write": false,
+  "disks_used": false
+}

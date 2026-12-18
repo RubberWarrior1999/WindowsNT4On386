@@ -1,0 +1,167 @@
+{
+  "files": {
+    "performance-v44\\sources\\win32k.sys": "138e98368fb796e9a88aaa5d6ca6296396e4dcd885d1d1b855c4d94081eb8514",
+    "kernel-386-v15\\win32k.sys.static.json": "a6dbe55264edf300b374003ae9a0f6cb21472358c8f78e8a400fa260b7b235ba",
+    "performance-v58\\selection\\inline-atomic-caller-priority-201535.json": "6e2fe72877c7b2f1e0336ecd0bc73906002711cda5ae257b3cffc7137116b5f5",
+    "performance-v57\\context-domain-profile386-r1\\reports\\run\\guest-ram.bin": "cfb82a7cc234ba729ddeb6ddc2619ab4e0cb5aa7a33dff79c90f969dbbce4605",
+    "performance-v56\\context-LEA\\resident-helper-original.bin": "bc5ba67bc7d32836d74728caf491fce1bfaa328f564e579176d58d4b9e50a491"
+  },
+  "IF_flow": {
+    "entry_IF": 0,
+    "reachable_PC_IF_pairs": 136,
+    "normal_exit": [
+      [
+        "0xf2e4e",
+        0
+      ]
+    ],
+    "STI": [
+      "0xf2ddf",
+      "0xf2e33"
+    ],
+    "CLI": [
+      "0xf2de5",
+      "0xf2e36"
+    ],
+    "if_at_ExRaiseStatus": [
+      0
+    ],
+    "scope": "CFG overapproximation. Both Jcc edges, either IF on normal MM return. No proof of delivery, map changes, fault recovery or no external interference."
+  },
+  "canonical_disk_RAM_same": true,
+  "profile_entries": 70724,
+  "combined_potential_bytes": 20,
+  "installed_changes": 0,
+  "lock_table_RVA": 1213140,
+  "lock_targets_RVA": [
+    "0xc3452",
+    "0xc346f",
+    "0xc3493",
+    "0x1280e0",
+    "0x128160",
+    "0x1281e0"
+  ],
+  "intermediate_NOP_JMP_entries": 40482,
+  "sites": [
+    {
+      "site": 799892,
+      "disp": 0,
+      "src": "edx",
+      "entries": 25025,
+      "entry": 799892,
+      "prefix": 1212538,
+      "post": 1212582,
+      "match": 799897,
+      "mismatch": 799898,
+      "merge": 1212603,
+      "native": 1212625,
+      "skipped": [
+        1212619,
+        1212623
+      ],
+      "full_stub_disk_RAM_sha256": "12d45ada91b0cf8e044ea932e6832794ca8d10a52af27e492ab38ecd756bb056",
+      "full_stub_bytes": 127,
+      "changed_window": [
+        1212603,
+        1212619
+      ],
+      "candidate": "334d2081e1d5080000314d20619deb09"
+    },
+    {
+      "site": 799986,
+      "disp": 4,
+      "src": "ebx",
+      "entries": 21439,
+      "entry": 799985,
+      "prefix": 1212667,
+      "post": 1212711,
+      "match": 799994,
+      "mismatch": 800086,
+      "merge": 1212732,
+      "native": 1212754,
+      "skipped": [
+        1212748,
+        1212752
+      ],
+      "full_stub_disk_RAM_sha256": "d5d390ab5b14f9fc3da15c2f7e0b7e9cb9ec604ac96f09057ad9bbff4095f8ee",
+      "full_stub_bytes": 123,
+      "changed_window": [
+        1212732,
+        1212748
+      ],
+      "candidate": "334d2081e1d5080000314d20619deb0a"
+    },
+    {
+      "site": 800219,
+      "disp": 4,
+      "src": "ebx",
+      "entries": 13736,
+      "entry": 800218,
+      "prefix": 1212795,
+      "post": 1212839,
+      "match": 800227,
+      "mismatch": 800295,
+      "merge": 1212860,
+      "native": 1212882,
+      "skipped": [
+        1212876,
+        1212880
+      ],
+      "full_stub_disk_RAM_sha256": "cbc19b2c4ead10fda5f5b249fda8963d1e1b304a145e59a045d8f80b1f1a9ea5",
+      "full_stub_bytes": 123,
+      "changed_window": [
+        1212860,
+        1212876
+      ],
+      "candidate": "334d2081e1d5080000314d20619deb0a"
+    },
+    {
+      "site": 800415,
+      "disp": 4,
+      "src": "ebx",
+      "entries": 5307,
+      "entry": 800414,
+      "prefix": 1212923,
+      "post": 1212967,
+      "match": 800423,
+      "mismatch": 800473,
+      "merge": 1212988,
+      "native": 1213010,
+      "skipped": [
+        1213004,
+        1213008
+      ],
+      "full_stub_disk_RAM_sha256": "843e7a92b323a42707c1294e617dbc46ee82097ec816672ba62111370986ff0a",
+      "full_stub_bytes": 123,
+      "changed_window": [
+        1212988,
+        1213004
+      ],
+      "candidate": "334d2081e1d5080000314d20619deb0a"
+    },
+    {
+      "site": 799856,
+      "disp": 0,
+      "src": "edx",
+      "entries": 5217,
+      "entry": 799856,
+      "prefix": 1212410,
+      "post": 1212454,
+      "match": 799861,
+      "mismatch": 799862,
+      "merge": 1212475,
+      "native": 1212497,
+      "skipped": [
+        1212491,
+        1212495
+      ],
+      "full_stub_disk_RAM_sha256": "7ee56a46f31b65798a5f5e89c8e0b9569ff463c5127b91b0638c102f990e49e1",
+      "full_stub_bytes": 127,
+      "changed_window": [
+        1212475,
+        1212491
+      ],
+      "candidate": "334d2081e1d5080000314d20619deb09"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+LIBRARY gdi32.dll
+EXPORTS
+BitBlt@36
+GetDeviceCaps@8
+GetNearestColor@8
+GetPixel@12

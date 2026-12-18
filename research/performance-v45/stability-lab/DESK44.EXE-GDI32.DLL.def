@@ -1,0 +1,5 @@
+LIBRARY GDI32.DLL
+EXPORTS
+GetStockObject@4
+Rectangle@20
+TextOutA@20

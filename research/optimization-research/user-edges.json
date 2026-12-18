@@ -1,0 +1,375 @@
+{
+  "time": "2026-12-13T18:43:44.177762+00:00",
+  "images": [
+    {
+      "name": "CSRSRV",
+      "sha": "69251005fdaaffc218568b585ae28b890cc05bf11be1cdeb23ba86565bc1a2cc",
+      "directory": "0x0",
+      "table": null,
+      "locks": []
+    },
+    {
+      "name": "KERNEL32",
+      "sha": "e4ca21e079ebf26cf579f846f505b04d11e8aae0d855552d8ead29c30576ba8f",
+      "directory": "0x45020",
+      "table": "0x5c0dc",
+      "locks": [
+        [
+          "0x5119",
+          "900fc10140c2"
+        ],
+        [
+          "0x512d",
+          "900fc10148c2"
+        ],
+        [
+          "0x5158",
+          "900fb111c20c"
+        ],
+        [
+          "0x5168",
+          "900fc101c208"
+        ],
+        [
+          "0x5c0d0",
+          "900fb11175fa"
+        ]
+      ]
+    },
+    {
+      "name": "NTDLL",
+      "sha": "c2deb1292f08589fd00a7620bd801f154fe0c99169aeecd2b066b487f8efe2b3",
+      "directory": "0x46578",
+      "table": "0x46000",
+      "locks": [
+        [
+          "0x7611",
+          "f0ff42047519"
+        ],
+        [
+          "0x76de",
+          "f0ff4a047d03"
+        ],
+        [
+          "0x7700",
+          "f0ff4a04c204"
+        ],
+        [
+          "0x7716",
+          "f00fb1510475"
+        ],
+        [
+          "0x7745",
+          "f0ff4104ff41"
+        ],
+        [
+          "0x7668",
+          "f0ff4204ff42"
+        ],
+        [
+          "0x768d",
+          "f00fb14a0475"
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "raw": [
+        "0x21cf",
+        "0x21ca"
+      ],
+      "canonical": "0x21cb",
+      "operand": "dword ptr [ebp - 0x10], 0x5ff97870",
+      "reloc": "0x21ce",
+      "resident": "c745f07078f95f",
+      "resolution": "interior of HIGHLOW immediate under procedure decode; alternate entries unproved"
+    },
+    {
+      "raw": [
+        "0x221a",
+        "0x2215"
+      ],
+      "canonical": "0x2216",
+      "operand": "dword ptr [ebp - 8], 0x5ff97870",
+      "reloc": "0x2219",
+      "resident": "c745f87078f95f",
+      "resolution": "interior of HIGHLOW immediate under procedure decode; alternate entries unproved"
+    }
+  ],
+  "operands": [
+    {
+      "site": "0x2179",
+      "cell": "0x7874",
+      "section": ".data",
+      "characteristics": "0xc0000040",
+      "stack_disp": -24,
+      "assembled": "c745e87478f95fb8ffffffff8b4de8f00fc10148",
+      "root_reloc": [],
+      "process": "csrss.exe",
+      "at_snapshot": "03000000"
+    },
+    {
+      "site": "0x21c6",
+      "cell": "0x7874",
+      "section": ".data",
+      "characteristics": "0xc0000040",
+      "stack_disp": -20,
+      "assembled": "c745ec7478f95fb8010000008b4decf00fc10140",
+      "root_reloc": [],
+      "process": "csrss.exe",
+      "at_snapshot": "03000000"
+    },
+    {
+      "site": "0x21da",
+      "cell": "0x7870",
+      "section": ".data",
+      "characteristics": "0xc0000040",
+      "stack_disp": -16,
+      "assembled": "c745f07078f95fb8010000008b4df0f00fc10140",
+      "root_reloc": [],
+      "process": "csrss.exe",
+      "at_snapshot": "03000000"
+    },
+    {
+      "site": "0x2211",
+      "cell": "0x7874",
+      "section": ".data",
+      "characteristics": "0xc0000040",
+      "stack_disp": -12,
+      "assembled": "c745f47478f95fb8ffffffff8b4df4f00fc10148",
+      "root_reloc": [],
+      "process": "csrss.exe",
+      "at_snapshot": "03000000"
+    }
+  ],
+  "k32_first_block": [
+    [
+      [
+        "0x5c0a0",
+        "9c",
+        "pushfd",
+        ""
+      ],
+      [
+        "0x5c0a1",
+        "803d00c0f57701",
+        "cmp",
+        "byte ptr [0x77f5c000], 1"
+      ],
+      [
+        "0x5c0a8",
+        "7409",
+        "je",
+        "0x5c0b3"
+      ],
+      [
+        "0x5c0aa",
+        "7719",
+        "ja",
+        "0x5c0c5"
+      ],
+      [
+        "0x5c0ac",
+        "e85fffffff",
+        "call",
+        "0x5c010"
+      ],
+      [
+        "0x5c0b1",
+        "ebee",
+        "jmp",
+        "0x5c0a1"
+      ],
+      [
+        "0x5c0b3",
+        "9d",
+        "popfd",
+        ""
+      ],
+      [
+        "0x5c0b4",
+        "8b4c2404",
+        "mov",
+        "ecx, dword ptr [esp + 4]"
+      ],
+      [
+        "0x5c0b8",
+        "8b542408",
+        "mov",
+        "edx, dword ptr [esp + 8]"
+      ],
+      [
+        "0x5c0bc",
+        "89d0",
+        "mov",
+        "eax, edx"
+      ],
+      [
+        "0x5c0be",
+        "8701",
+        "xchg",
+        "dword ptr [ecx], eax"
+      ],
+      [
+        "0x5c0c0",
+        "39c0",
+        "cmp",
+        "eax, eax"
+      ],
+      [
+        "0x5c0c2",
+        "c20800",
+        "ret",
+        "8"
+      ]
+    ],
+    [
+      [
+        "0x5c110",
+        "9c",
+        "pushfd",
+        ""
+      ],
+      [
+        "0x5c111",
+        "803d00c0f57701",
+        "cmp",
+        "byte ptr [0x77f5c000], 1"
+      ],
+      [
+        "0x5c118",
+        "740c",
+        "je",
+        "0x5c126"
+      ],
+      [
+        "0x5c11a",
+        "7707",
+        "ja",
+        "0x5c123"
+      ],
+      [
+        "0x5c11c",
+        "e8effeffff",
+        "call",
+        "0x5c010"
+      ],
+      [
+        "0x5c121",
+        "ebee",
+        "jmp",
+        "0x5c111"
+      ],
+      [
+        "0x5c123",
+        "9d",
+        "popfd",
+        ""
+      ],
+      [
+        "0x5c124",
+        "ebda",
+        "jmp",
+        "0x5c100"
+      ],
+      [
+        "0x5c126",
+        "55",
+        "push",
+        "ebp"
+      ],
+      [
+        "0x5c127",
+        "89e5",
+        "mov",
+        "ebp, esp"
+      ],
+      [
+        "0x5c129",
+        "57",
+        "push",
+        "edi"
+      ],
+      [
+        "0x5c12a",
+        "ff7514",
+        "push",
+        "dword ptr [ebp + 0x14]"
+      ],
+      [
+        "0x5c12d",
+        "ff7510",
+        "push",
+        "dword ptr [ebp + 0x10]"
+      ],
+      [
+        "0x5c130",
+        "ff750c",
+        "push",
+        "dword ptr [ebp + 0xc]"
+      ],
+      [
+        "0x5c133",
+        "6800a56c38",
+        "push",
+        "0x386ca500"
+      ],
+      [
+        "0x5c138",
+        "f9",
+        "stc",
+        ""
+      ],
+      [
+        "0x5c139",
+        "ff1578c0f377",
+        "call",
+        "dword ptr [0x77f3c078]"
+      ],
+      [
+        "0x5c13f",
+        "7216",
+        "jb",
+        "0x5c157"
+      ],
+      [
+        "0x5c141",
+        "8b4d0c",
+        "mov",
+        "ecx, dword ptr [ebp + 0xc]"
+      ],
+      [
+        "0x5c144",
+        "8b5510",
+        "mov",
+        "edx, dword ptr [ebp + 0x10]"
+      ],
+      [
+        "0x5c147",
+        "394514",
+        "cmp",
+        "dword ptr [ebp + 0x14], eax"
+      ],
+      [
+        "0x5c14a",
+        "8b7dfc",
+        "mov",
+        "edi, dword ptr [ebp - 4]"
+      ],
+      [
+        "0x5c14d",
+        "89ec",
+        "mov",
+        "esp, ebp"
+      ],
+      [
+        "0x5c14f",
+        "5d",
+        "pop",
+        "ebp"
+      ]
+    ]
+  ],
+  "scope": "Disk HIGHLOW and resident byte witness. Stack slot and destination disjoint assumed. No proof of PTE permissions, lifetime, alternate entries, or execution."
+}

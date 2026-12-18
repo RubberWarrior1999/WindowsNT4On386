@@ -1,0 +1,10 @@
+LIBRARY ntoskrnl.exe
+EXPORTS
+ExAllocatePool@8
+ExFreePool@4
+I386StaticPrepareWrite@16
+ZwAllocateVirtualMemory@24
+ZwClose@4
+ZwCreateFile@44
+ZwFreeVirtualMemory@16
+ZwWriteFile@36
